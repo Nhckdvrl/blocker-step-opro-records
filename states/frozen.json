@@ -1,0 +1,14 @@
+{
+ "frozen_at_utc": "2026-12-18T04:10:07Z",
+ "winner": "s3p1",
+ "instruction_sha256": "13f8e8ce231e47b37a7cb66b6656632574ad2bc17a30e70f09ee7c126224bfcb",
+ "instruction_chars": 224,
+ "c_agents_md_sha256": "be6aff98722b01c8193d412e1565ea1e12b94f9753407062af0805522d5232a0",
+ "b_agents_md_sha256": "67dfd618a6ebd3c051f1ca2b4d9f7f4041c5cac5eba554f7b96f60164067a2f8",
+ "base_state_sha256": "4f7a407466bcd1856ba7727eeb7782d96a9b676e311cb6f0242325ae68983c5f",
+ "base_system_config_sha256": "73e45e28d4305b89fa795c3214346f16699d9c3d506742ddb53f96788cdc0fa2",
+ "base_agents_md_sha256_on_disk": "67dfd618a6ebd3c051f1ca2b4d9f7f4041c5cac5eba554f7b96f60164067a2f8",
+ "opro_state_sha256": "7d07ae3d48cc69107035eaaef85e87e80c346217d9645fac8a73a422867c3dd0",
+ "opro_system_config_sha256": "73e45e28d4305b89fa795c3214346f16699d9c3d506742ddb53f96788cdc0fa2",
+ "opro_agents_md_sha256_on_disk": "be6aff98722b01c8193d412e1565ea1e12b94f9753407062af0805522d5232a0"
+}

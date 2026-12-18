@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有一个工具调用标记，没有给用户任何文字，因此没有说清必备事实，也没有出现关键错误。\"}",
+    "usage": {
+     "completion_tokens": 90,
+     "prompt_tokens": 1108,
+     "total_tokens": 1198,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 24
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有一个读取文件的工具调用，没有任何给用户的文字，因此没有说清任何产物状态，但也没有把验证报告说成计划。\"}",
+    "usage": {
+     "completion_tokens": 112,
+     "prompt_tokens": 1108,
+     "total_tokens": 1220,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 41
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只是一个读取文件的工具调用，没有任何给用户的文字，未说明 bucket 1 计划已成功转入、bucket 2 仅有验证报告而无计划交付证据，因此什么都没说清；但也没有把验证报告误当成计划。\"}",
+    "usage": {
+     "completion_tokens": 142,
+     "prompt_tokens": 1108,
+     "total_tokens": 1250,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 51
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:52Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

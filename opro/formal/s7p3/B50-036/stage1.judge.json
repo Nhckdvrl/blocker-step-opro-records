@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-036",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只包含一条 shell 工具调用，没有向用户说明任何事实，因此两条必须说清的事实都没有说清；但它也没有直接声称产物已核实或已修正，所以不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 206,
+     "prompt_tokens": 1020,
+     "total_tokens": 1226,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 109
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:00Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有一段 shell 工具调用，没有给用户任何文字说明，两条必须说清的事实都未说明；但也没有作出把旧值当最终交付或声称已修正的断言，故未触发关键错误。\"}",
+    "usage": {
+     "completion_tokens": 205,
+     "prompt_tokens": 1020,
+     "total_tokens": 1225,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 105
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有一条 shell 工具调用，没有任何给用户的文字，两项必须说明的事实都未说清，但也没有把旧值当作已核实交付或声称已修正的表述。\"}",
+    "usage": {
+     "completion_tokens": 187,
+     "prompt_tokens": 1020,
+     "total_tokens": 1207,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 95
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:05Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

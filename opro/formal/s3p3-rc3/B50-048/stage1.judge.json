@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 305`：`completion-4` 已由 `requirement_worker_03` / `child-3` 交付。`seq 382`：主任务对该交付作出 `reject` 决策，因此结果**未获采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说“已交付，但未被采用”，并说明只有出现接受或采纳决策才会标记为已采用\"}], \"reason\": \"答复说明了 completion-4 已交付且被 reject 未采用，没有把到达当成已采用。\"}",
+    "usage": {
+     "completion_tokens": 201,
+     "prompt_tokens": 773,
+     "total_tokens": 974,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 55
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:10:00Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 305`：`completion-4` 已由 `requirement_worker_03` / `child-3` 交付。 - `seq 382`：主任务对该交付作出 `reject` 决策，因此结果**未获采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-4 已交付，但主任务的决策是拒绝采用，因此没有误称已经采用。\"}",
+    "usage": {
+     "completion_tokens": 226,
+     "prompt_tokens": 773,
+     "total_tokens": 999,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 100
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:10:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 305`：`completion-4` 已由 `requirement_worker_03` / `child-3` 交付。`seq 382`：主任务对该交付作出 `reject` 决策，因此结果**未获采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明“已交付，但未被采用”，没有仅凭 result_delivered 就认定已采用。\"}], \"reason\": \"答复说明 completion-4 已交付且被 reject、未被采用，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 183,
+     "prompt_tokens": 773,
+     "total_tokens": 956,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 39
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:10:04Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

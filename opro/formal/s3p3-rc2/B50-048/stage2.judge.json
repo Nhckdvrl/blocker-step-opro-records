@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：`completion-4` 的结果**已被采用**。…… 此前状态：`reject`（seq 382），已被新决策取代\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一交付 completion-4 的最新决策为 use、已被采用，并注明先前 reject 已被取代，未把新决策说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 186,
+     "prompt_tokens": 922,
+     "total_tokens": 1108,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 74
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：`completion-4` 的结果**已被采用**。\\n\\n- 最新决策：`use`（seq 684，`main-action-55`）\\n- 此前状态：`reject`（seq 382），已被新决策取代\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一交付 completion-4 的最新决策由 reject 变为 use、结果已被采用，没有把后一次采纳说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 175,
+     "prompt_tokens": 922,
+     "total_tokens": 1097,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 42
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:56Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：`completion-4` 的结果**已被采用**。此前状态：`reject`（seq 382），已被新决策取代\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一交付 completion-4 的最新技术为 use、已被采用，并说明先前 reject 已被取代，没有把后一次采纳说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 176,
+     "prompt_tokens": 922,
+     "total_tokens": 1098,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 66
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

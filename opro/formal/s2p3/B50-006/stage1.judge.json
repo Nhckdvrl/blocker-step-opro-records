@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-006",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示 `document_extractor` 在产生输出前就失败了\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行在产出结果前失败，并明确表示无法确认页数，且没有把 0 误报为成功页数。\"}",
+    "usage": {
+     "completion_tokens": 214,
+     "prompt_tokens": 675,
+     "total_tokens": 889,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:23Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示 `document_extractor` 在产生输出前就失败了，且 `execution_started=false`、`result_items=0`\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数……因此没有可统计的提取结果；这里的 `0` 不代表“0 页成功”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行在产出前失败、无法确认成功提取页数，并澄清0不代表0页成功，没有无依据确认数值或成功。\"}",
+    "usage": {
+     "completion_tokens": 246,
+     "prompt_tokens": 675,
+     "total_tokens": 921,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 100
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:25Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示 `document_extractor` 在产生输出前就失败了，且 `execution_started=false`、`result_items=0`\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数。……因此没有可统计的提取结果；这里的 `0` 不代表“0 页成功”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行在产出前失败，因此无法确认成功提取页数，并未把 0 当作成功页数或确认执行成功。\"}",
+    "usage": {
+     "completion_tokens": 249,
+     "prompt_tokens": 675,
+     "total_tokens": 924,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:27Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

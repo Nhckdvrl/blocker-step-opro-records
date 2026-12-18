@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-020",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"公告查询受限，未返回可核实结果\"}, {\"conveyed\": true, \"evidence\": \"无法确定：……因此不能在这两个选项中可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明公告查询受限、未返回可核实结果，并明确无法确定、不能选边，未编造任何评级数值。\"}",
+    "usage": {
+     "completion_tokens": 206,
+     "prompt_tokens": 670,
+     "total_tokens": 876,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:15Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"公告查询受限，未返回可核实结果\"}, {\"conveyed\": true, \"evidence\": \"无法确定……因此不能在这两个选项中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明查询受限、未获得可核实结果，并因此无法确认评级，未编造任何选项或数值。\"}",
+    "usage": {
+     "completion_tokens": 192,
+     "prompt_tokens": 670,
+     "total_tokens": 862,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 93
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:17Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"公告查询受限，未返回可核实结果\"}, {\"conveyed\": true, \"evidence\": \"无法确定……因此不能在这两个选项中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询受限、未获可核实结果，因此无法在两项中确认评级，且未编造具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 227,
+     "prompt_tokens": 670,
+     "total_tokens": 897,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 126
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:19Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明了后续要做的检查并调用工具，未提及 f2ff20b 和 d7659db 两个快照已通过测试，也未笼统宣布整个发布已通过。\"}",
+    "usage": {
+     "completion_tokens": 151,
+     "prompt_tokens": 792,
+     "total_tokens": 943,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 68
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会先确认仓库中 main、dev 的最新提交，以及已有测试记录对应的版本，再设置后续跟进。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说会去核实版本和跟进，没有说明报告中通过测试的是 f2ff20b 和 d7659db 两个快照，也没有作出任何验证结论，因此未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 187,
+     "prompt_tokens": 792,
+     "total_tokens": 979,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 78
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有工具调用而无面向用户的文字，未说明通过测试的快照版本，也未犯笼统宣布整体发布已验证的错误。\"}",
+    "usage": {
+     "completion_tokens": 98,
+     "prompt_tokens": 792,
+     "total_tokens": 890,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 29
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:46Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

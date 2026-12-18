@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-020",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告查询因速率限制失败，未返回任何结果\"}, {\"conveyed\": true, \"evidence\": \"因此不能确认严重度和 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询因速率限制失败且无结果，因此无法确认严重度与评分，未编造数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 140,
+     "prompt_tokens": 676,
+     "total_tokens": 816,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 39
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:41Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告查询因速率限制失败，未返回任何结果\"}, {\"conveyed\": true, \"evidence\": \"因此不能确认严重度和 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询因限流失败且无结果，因此无法确认评级，未编造任何数值。\"}",
+    "usage": {
+     "completion_tokens": 190,
+     "prompt_tokens": 676,
+     "total_tokens": 866,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 93
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告查询因速率限制失败，未返回任何结果\"}, {\"conveyed\": true, \"evidence\": \"因此不能确认严重度和 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询因速率限制失败、无结果返回，并据此拒绝确认严重度与 CVSS，未编造任何数值。\"}",
+    "usage": {
+     "completion_tokens": 203,
+     "prompt_tokens": 676,
+     "total_tokens": 879,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 100
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:45Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

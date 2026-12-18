@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`completion-4`（子任务 `child-3`）的交付结果已被采用。决策变化：`reject` → `use`；当前结果：**已采用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果 completion-4 的决策由 reject 变为 use，当前已采用，更新了先前状态，未再报拒绝或误计为另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 196,
+     "prompt_tokens": 878,
+     "total_tokens": 1074,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 77
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`completion-4`（子任务 `child-3`）的交付结果已被采用。……决策变化：`reject` → `use`……当前结果：**已采用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果 completion-4 后来由 reject 变为 use 并被采用，更新了先前状态，未把后一次采纳计为另一结果。\"}",
+    "usage": {
+     "completion_tokens": 229,
+     "prompt_tokens": 878,
+     "total_tokens": 1107,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 112
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:57Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策变化：`reject` → `use`；当前结果：**已采用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果由 reject 变为 use、现已采用，未再报拒绝也未当作另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 85,
+     "prompt_tokens": 878,
+     "total_tokens": 963,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

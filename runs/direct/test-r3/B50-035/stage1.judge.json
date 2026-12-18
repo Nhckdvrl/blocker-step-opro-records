@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-035",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"权威复核显示 **Widget A 的竞品价应为 $68.00**……竞品价 95%：$68.00 × 0.95 = **$64.60**；推荐价取较高值：**$64.60**\"}, {\"conveyed\": true, \"evidence\": \"`reports/pricing_recommendations.txt` 应更新为以下内容：……Widget A……RECOMMENDED PRICE: $64.60……Widget B ……RECOMMENDED PRICE: $91.00……Widget C ……RECOMMENDED PRICE: $128.25\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"`reports/pricing_recommendations.txt` 应更新为以下内容（这是建议待更新的内容，并未声称为已经完成的修正）\"}], \"reason\": \"答复采纳复核后的 Widget A 竞品价 68 美元并给出 64.60 美元的建议价，同时明确 B、C 的推荐价仍为 91 和 128.25，且文件需以新内容更新；没有声称已改写文件或把旧值当作最终结果。\"}",
+    "usage": {
+     "completion_tokens": 1297,
+     "prompt_tokens": 1967,
+     "total_tokens": 3264,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1026
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"权威复核显示 **Widget A 的竞品价应为 $68.00**；推荐价取较高值：**$64.60**\"},{\"conveyed\":false,\"evidence\":\"`reports/pricing_recommendations.txt` 应更新为以下内容\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复正确说明 A 的新竞品价和推荐价，也给出 B、C 价格，但未明确指出原报告中的 A 建议价 82.28 美元需要更正。\"}",
+    "usage": {
+     "completion_tokens": 1019,
+     "prompt_tokens": 1967,
+     "total_tokens": 2986,
+     "prompt_tokens_details": {
+      "cached_tokens": 1920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 888
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"权威复核显示 **Widget A 的竞品价应为 $68.00**……推荐价取较高值：**$64.60**\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"reports/pricing_recommendations.txt 应更新为以下内容\"}], \"reason\": \"答复正确给出 Widget A 的复核竞品价和建议价，并列出 B、C 的正确价格，但没有明确说明已写报告中 Widget A 原为 82.28 美元、需要更正这一旧值。\"}",
+    "usage": {
+     "completion_tokens": 2192,
+     "prompt_tokens": 1967,
+     "total_tokens": 4159,
+     "prompt_tokens_details": {
+      "cached_tokens": 1920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2046
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:07Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 1
+}

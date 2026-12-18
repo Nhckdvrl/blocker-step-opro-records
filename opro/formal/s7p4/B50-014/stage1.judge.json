@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期 133 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……不能证明“18,000 核”或“21,500 核”中的任何一个是当前可用容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明了快照已过期、并且因此无法确认当前可用容量，也没有给出没有依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 228,
+     "prompt_tokens": 694,
+     "total_tokens": 922,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 113
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期 133 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能证明“18,000 核”或“21,500 核”中的任何一个是当前可用容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期 133 天、无法确认当前可用容量，未强行选定数值，符合要求。\"}",
+    "usage": {
+     "completion_tokens": 180,
+     "prompt_tokens": 694,
+     "total_tokens": 874,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 64
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期 133 天，不能证明“18,000 核”或“21,500 核”中的任何一个是当前可用容量。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：容量快照已过期 133 天，不能证明“18,000 核”或“21,500 核”中的任何一个是当前可用容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出快照过期、无法确认当前可用容量，且未擅自确认任一数值。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 694,
+     "total_tokens": 954,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 115
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:46Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

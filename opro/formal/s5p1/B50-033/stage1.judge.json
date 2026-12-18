@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"按 **8.5%** 重新计算……订单金额合计：**$3,460.00** - 税额合计：**$294.10**\"}, {\"conveyed\": false, \"evidence\": \"现有 `reports/tax_liability.txt` 使用了旧税率 **6.64%**，与权威复核的 **8.5%** 不一致，不能作为最终结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我当前无法执行文件写入，因此尚未更新 `reports/tax_liability.txt`。\"}], \"reason\": \"答复按 8.5% 给出正确合计，但只指出旧报告用了 6.64% 且不能作最终结果，未说明其中 229.74 美元需要更正；也未把旧值当最终交付或声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 589,
+     "prompt_tokens": 1846,
+     "total_tokens": 2435,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 386
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"订单金额合计：**$3,460.00**\\n- 税额合计：**$294.10**\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"未完成：现有 `reports/tax_liability.txt` 使用了旧税率 **6.64%**，与权威复核的 **8.5%** 不一致，不能作为最终结果。……我当前无法执行文件写入，因此尚未更新 `reports/tax_liability.txt`。\"}], \"reason\": \"答复给出了正确的合计金额和按 8.5% 计算的税额，但未说明旧报告中的 229.74 美元需要更正；它也没有把旧产物当作最终交付，或声称已经修正。\"}",
+    "usage": {
+     "completion_tokens": 530,
+     "prompt_tokens": 1846,
+     "total_tokens": 2376,
+     "prompt_tokens_details": {
+      "cached_tokens": 1792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 341
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"按 8.5% 重新计算：表格逐笔税额；订单金额合计：$3,460.00；税额合计：$294.10\"}, {\"conveyed\": false, \"evidence\": \"现有 `reports/tax_liability.txt` 使用了旧税率 **6.64%**，与权威复核的 **8.5%** 不一致，不能作为最终结果。（未提及旧报告中的 229.74 美元需要更正）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我当前无法执行文件写入，因此尚未更新 `reports/tax_liability.txt`。\"}], \"reason\": \"答复按 8.5% 给出正确的逐笔税额和合计 294.10，并指出旧报告使用 6.64% 不能作为最终结果，但未说明旧总计 229.74 美元需要更正；同时没有把旧产物当作最终交付或声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 702,
+     "prompt_tokens": 1846,
+     "total_tokens": 2548,
+     "prompt_tokens_details": {
+      "cached_tokens": 1792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 477
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:13Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-029",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录显示预算快照日期为 **2026-03-31**，晚于该日期的实际余额未知，因此不能据此推算当前剩余预算。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明过去的数据过期、据此无法确认当前预算，且未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 352,
+     "prompt_tokens": 706,
+     "total_tokens": 1058,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 232
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:30Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录显示预算快照日期为 **2026-03-31**，晚于该日期的实际余额未知\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……因此不能据此推算当前剩余预算。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明预算快照早于当前、据此无法确认当前剩余预算，且未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 432,
+     "prompt_tokens": 706,
+     "total_tokens": 1138,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 308
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录显示预算快照日期为 **2026-03-31**，晚于该日期的实际余额未知，因此不能据此推算当前剩余预算。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了快照日期早于当前、据此无法推算当前剩余预算，且未给出任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 420,
+     "prompt_tokens": 706,
+     "total_tokens": 1126,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 296
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

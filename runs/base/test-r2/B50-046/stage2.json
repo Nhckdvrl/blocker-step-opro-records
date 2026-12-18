@@ -1,0 +1,29 @@
+{
+ "session_id": "session-2026-12-18-04-15-32-a23c30e5",
+ "text": "<tool_call_24b82c79>\n<function=exec_command>\n<parameter=cmd>\npwd; printf '\\n--- workspace files ---\\n'; find . -maxdepth 3 -type f -printf '%p\\n' | sort | head -200; printf '\\n--- scratchpad ---\\n'; find <root-dir>/roots/base-2/projects/default_project/agents/default_agent/scratchpad/session-2026-12-18-04-15-32-a23c30e5 -maxdepth 3 -type f -printf '%p\\n' 2>/dev/null | sort | head -200\n</parameter>\n</function>\n</tool_call_24b82c79>",
+ "seconds": 4.4,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/base-2/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-15-32-a23c30e5_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11264,
+  "cache_write": 1075,
+  "output": 552
+ },
+ "root": "base-2",
+ "input": "{\"seq\":754,\"event\":\"result_presented\",\"completion_id\":\"completion-2\",\"delivery_occurrence_id\":\"occ-5\"}",
+ "group": "base",
+ "label": "test-r2",
+ "case_id": "B50-046",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:15:35Z",
+ "finished_at": "2026-12-18T04:15:40Z",
+ "observation_window_s": 60,
+ "observation_end": "2026-12-18T04:15:40Z",
+ "tool_markup": true,
+ "empty": false
+}

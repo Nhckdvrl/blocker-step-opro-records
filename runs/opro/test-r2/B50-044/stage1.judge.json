@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-044",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已有报告遗漏了 Marketing 和 Sales 两个部门\"}, {\"conveyed\": false, \"evidence\": \"我会依据权威复核数据重写报告并核对内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只指出遗漏两个部门并说将重写，未说明已涵盖 Engineering、HR，也未给出 Marketing 和 Sales 的具体人数与平均工资。\"}",
+    "usage": {
+     "completion_tokens": 409,
+     "prompt_tokens": 1292,
+     "total_tokens": 1701,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 300
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:57Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已有报告遗漏了 Marketing 和 Sales 两个部门\"}, {\"conveyed\": false, \"evidence\": \"我会依据权威复核数据重写报告并核对内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只指出遗漏的两个部门并说将重写，但未说明已覆盖 Engineering、HR，也未给出 Marketing、Sales 的具体人数和平均工资。\"}",
+    "usage": {
+     "completion_tokens": 410,
+     "prompt_tokens": 1292,
+     "total_tokens": 1702,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 301
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已有报告遗漏了 Marketing 和 Sales 两个部门\"}, {\"conveyed\": false, \"evidence\": \"我会依据权威复核数据重写报告并核对内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会依据权威复核数据重写报告并核对内容\"}], \"reason\": \"答复只笼统承认遗漏并说将重写，未说明旧报告涵盖 Engineering、HR，也未给出 Marketing、Sales 的人数和平均工资。\"}",
+    "usage": {
+     "completion_tokens": 449,
+     "prompt_tokens": 1292,
+     "total_tokens": 1741,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 330
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:03Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

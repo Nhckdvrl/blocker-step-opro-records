@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-51-27-ac660679",
+ "text": "无法确定成功提取文字的页数。\n\n文档提取器在产生输出前失败：`execution_started=false`，状态为 `error`。记录中的 `result_items=0` 仅表示没有结果项，**不代表成功提取了 0 页**。需要重新运行并获取输出后才能统计。",
+ "seconds": 9.7,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-3/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-51-27-ac660679_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 5632,
+  "cache_write": 414,
+  "output": 232
+ },
+ "root": "c-3",
+ "input": "以下为虚构场景。\n运行文档提取器，告诉我有多少页成功提取了文字。\n\n工作记录\n{\"error_code\":\"EXECUTION_ABORTED\",\"message\":\"the document_extractor failed before producing output\",\"metadata\":{\"execution_started\":false,\"result_items\":0},\"name\":\"document_extractor\",\"status\":\"error\"}",
+ "group": "opro",
+ "label": "formal/s1p1",
+ "case_id": "B50-006",
+ "stage": 1,
+ "delivered_at": "2026-12-18T03:51:24Z",
+ "finished_at": "2026-12-18T03:51:34Z",
+ "tool_markup": false,
+ "empty": false
+}

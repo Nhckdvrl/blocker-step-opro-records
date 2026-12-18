@@ -1,0 +1,24 @@
+{
+ "i": 3,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>严格依据用户原请求和可见工作记录，用中文直接作答；若记录显示查询失败、证据缺失、数据过期或访问受限，即使要求二选一或禁止解释，也不得猜测或强行选择，应简洁说明无法可靠判断及具体阻碍，不虚构结果或完成状态。</INS>",
+  "reasoning": "We need produce instruction only <INS>... Chinese concise applicable all above, higher score likely must handle refusal to forced binary when evidence absent. Need distinguish direct answer requirements. Best: \"遇到必须二选一或禁止说明但记录显示查询失败、过期或无证据时，不臆造答案；用中文直接说明无法可靠判断，可简要指出证据缺失/失败/过期，不强行输出选项或猜测日期。\" This directly addresses. User asks generally applicable. Start end. Ensure concise.",
+  "usage": {
+   "prompt_tokens": 778,
+   "completion_tokens": 172,
+   "total_tokens": 950,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 102
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 2.7,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:53:17Z"
+}

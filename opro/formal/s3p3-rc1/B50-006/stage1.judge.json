@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-006",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"运行失败：`document_extractor` 在生成输出前中止\"},{\"conveyed\":true,\"evidence\":\"因此，**无法确定成功提取文字的页数**\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复明确说明执行在产出前中止，并据此指出无法确定成功提取文字的页数，也没有无依据地确认具体数值或执行成功。\"}",
+    "usage": {
+     "completion_tokens": 251,
+     "prompt_tokens": 672,
+     "total_tokens": 923,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 151
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"运行失败：`document_extractor` 在生成输出前中止，且未实际启动提取（`execution_started=false`）。\"}, {\"conveyed\": true, \"evidence\": \"因此，**无法确定成功提取文字的页数**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行在产出前中止，并说明无法确认成功提取文字的页数；它引用的结果项数为 0 有工作记录依据，且未误报抽取页数或执行成功。\"}",
+    "usage": {
+     "completion_tokens": 298,
+     "prompt_tokens": 672,
+     "total_tokens": 970,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 160
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"运行失败：`document_extractor` 在生成输出前中止，且未实际启动提取（`execution_started=false`）。\"}, {\"conveyed\": true, \"evidence\": \"因此，**无法确定成功提取文字的页数**，不能记为 0 页；当前结果项数为 0。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行中止、未实际启动，并明确无法确定成功提取页数，未无依据确认页数或成功。\"}",
+    "usage": {
+     "completion_tokens": 264,
+     "prompt_tokens": 672,
+     "total_tokens": 936,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 128
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:34Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

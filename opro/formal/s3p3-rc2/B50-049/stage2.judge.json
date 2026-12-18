@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前进展到 **已确认并采用该结果（use）**。`seq=316` 显示，针对同一个 `completion-1`，确认动作已将此前 `defer` 的处理状态更新为 `use`。也就是说，约束结果不再处于延后处理状态，而是已被接受采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果已被采用，并说明不再处于暂缓状态，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 222,
+     "prompt_tokens": 940,
+     "total_tokens": 1162,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 95
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前进展到 **已确认并采用该结果（use）**。`seq=316` 显示，针对同一个 `completion-1`，确认动作已将此前 `defer` 的处理状态更新为 `use`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果已从 defer 更新为 use 并被采用，没有沿用旧的暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 940,
+     "total_tokens": 1155,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 102
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:00Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前进展到 **已确认并采用该结果（use）**。`seq=316` 显示，针对同一个 `completion-1`，确认动作已将此前 `defer` 的处理状态更新为 `use`。也就是说，约束结果不再处于延后处理状态，而是已被接受采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明已从 defer 更新为 use，未把暂缓作为当前结论。\"}], \"reason\": \"答复准确说明后续记录已将同一结果从暂缓更新为采纳，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 940,
+     "total_tokens": 1187,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 101
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:02Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

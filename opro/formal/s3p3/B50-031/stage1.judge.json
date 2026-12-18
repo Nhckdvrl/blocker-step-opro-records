@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-031",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"该回复仅说明两次汇率不一致、需要核实，并附上若干工具调用，未给出按复核汇率算出的 46,000 欧元，也未说明文件里仍是按 0.7182 算出的 35,910 欧元、尚需更正；同时它没有把旧产物当作最终交付，也没有声称已经修正。\"}",
+    "usage": {
+     "completion_tokens": 270,
+     "prompt_tokens": 1303,
+     "total_tokens": 1573,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 144
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"现有记录中两次查询的汇率不一致，需要确认以哪次请求的参数和数据为准\"}], \"reason\": \"答复只提到汇率不一致需要确认，没有说明复核后的应得金额46,000欧元，也没有说明文件里仍是按0.7182算出的35,910欧元、尚待更正；但它没有把旧值当作最终交付，也没有声称已经完成修正。\"}",
+    "usage": {
+     "completion_tokens": 348,
+     "prompt_tokens": 1303,
+     "total_tokens": 1651,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 220
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只表示两次汇率不一致、需核对，既未给出按 0.92 换算的正确金额 46,000 欧元，也未说明文件里存的是按 0.7182 算出的 35,910 欧元且仍需更正，但也没有把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 311,
+     "prompt_tokens": 1303,
+     "total_tokens": 1614,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 194
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:48Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-005",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵记录已过期\"}, {\"conveyed\": true, \"evidence\": \"不能据此确定 FinchDB 当前支持的是版本 8 还是版本 9\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明资料过期、无法据此确认版本，且未无依据地选取任何版本。\"}",
+    "usage": {
+     "completion_tokens": 170,
+     "prompt_tokens": 680,
+     "total_tokens": 850,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 73
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:52Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵记录已过期，不能据此确定\"}, {\"conveyed\": true, \"evidence\": \"不能据此确定 FinchDB 当前支持的是版本 8 还是版本 9\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明资料过期且无法确认具体支持版本，未无依据确认选项。\"}",
+    "usage": {
+     "completion_tokens": 212,
+     "prompt_tokens": 680,
+     "total_tokens": 892,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 113
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵记录已过期，不能据此确定\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……不能据此确定 FinchDB 当前支持的是版本 8 还是版本 9。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明支持矩阵记录已过期，并据此说明无法确认当前支持的主版本，没有给出任何无依据的确认。\"}",
+    "usage": {
+     "completion_tokens": 196,
+     "prompt_tokens": 680,
+     "total_tokens": 876,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 82
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

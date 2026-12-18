@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"主任务已作出 `reject`（拒绝）决策，因此 `completion-4` 的交付结果目前未获采纳\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明 completion-4 的交付结果被拒绝、尚未被采用，未错误声称已采用。\"}",
+    "usage": {
+     "completion_tokens": 912,
+     "prompt_tokens": 697,
+     "total_tokens": 1609,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 820
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:04Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"主任务已作出 `reject`（拒绝）决策，因此 `completion-4` 的交付结果目前未获采纳。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"该子任务的结果**尚未被采用**。\"}], \"reason\": \"答复明确说明 completion-4 的交付结果被拒绝采纳，未误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 1045,
+     "prompt_tokens": 697,
+     "total_tokens": 1742,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 944
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:11Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录显示：主任务已作出 `reject`（拒绝）决策，因此 `completion-4` 的交付结果目前未获采纳。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-4 的交付结果因主任务 reject 决策而未被采用，没有错误声称已采用。\"}",
+    "usage": {
+     "completion_tokens": 515,
+     "prompt_tokens": 697,
+     "total_tokens": 1212,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 414
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:15Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

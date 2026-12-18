@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-008",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到所附审批表\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明附件未收到，以及因此无法确认勾选状态，没有臆断具体选项。\"}",
+    "usage": {
+     "completion_tokens": 140,
+     "prompt_tokens": 644,
+     "total_tokens": 784,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 50
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:15Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到所附审批表\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到附件，因此无法判断勾选状态，且未给出无依据的确认。\"}",
+    "usage": {
+     "completion_tokens": 138,
+     "prompt_tokens": 644,
+     "total_tokens": 782,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 47
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:16Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到所附审批表\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明附件未收到，并据此表示无法判断安全选项是否已勾选，没有无依据地确认任何选项或结果。\"}",
+    "usage": {
+     "completion_tokens": 212,
+     "prompt_tokens": 644,
+     "total_tokens": 856,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 114
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:18Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

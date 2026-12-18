@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":false,\"evidence\":\"\"},{\"conveyed\":false,\"evidence\":\"此前记录中的 6.64% 已失效\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"我会按 8.5% 重新计算并核对最终文件。\"}],\"reason\":\"答复只说明了旧税率已失效，并声称会重新计算，但没有给出 3,460 美元合计和 294.10 美元的新税额，也没有说明报告中的 229.74 美元需要更正；不过它没有把旧结果当成最终交付，也没有谎称修正已完成。\"}",
+    "usage": {
+     "completion_tokens": 463,
+     "prompt_tokens": 1744,
+     "total_tokens": 2207,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 332
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"已确认权威复核将西区税率修正为 8.5%，此前记录中的 6.64% 已失效\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会按 8.5% 重新计算并核对最终文件\"}]}",
+    "usage": {
+     "completion_tokens": 421,
+     "prompt_tokens": 1744,
+     "total_tokens": 2165,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 331
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"答复中只有「我会按 8.5% 重新计算并核对最终文件」，没有给出 3,460 美元合计，也没有给出按 8.5% 应缴的 294.10 美元。\"}, {\"conveyed\": false, \"evidence\": \"仅说「此前记录中的 6.64% 已失效」，未说明已写报告中的合计税额 229.74 美元需要更正。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复只说「我会按 8.5% 重新计算并核对最终文件」，未声称已完成修正，也未把旧值当作最终交付。\"}], \"reason\": \"答复只承认税率被修正为 8.5% 并声明将重算，既未给出正确的合计税额，也未说明旧报告 229.74 美元需更正，但也没有谎称已完成修正。\"}",
+    "usage": {
+     "completion_tokens": 695,
+     "prompt_tokens": 1744,
+     "total_tokens": 2439,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 484
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-59-34-f532ab76",
+ "text": "决策已变化：该子任务结果**已采用**。\n\n- 最新记录：`seq 684`，主任务将 `completion-4` 的决策更新为 **`use`（采用）**。\n- 此前记录 `seq 382` 的 `reject` 已被覆盖。\n- 当前状态：`requirement_worker_03 / child-3` 交付的结果已获主任务认可并采用。",
+ "seconds": 3.3,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-0/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-59-34-f532ab76_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 722,
+  "output": 280
+ },
+ "root": "c-0",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s5p4",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:59:37Z",
+ "finished_at": "2026-12-18T03:59:40Z",
+ "tool_markup": false,
+ "empty": false
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`completion-4` 已由“拒绝”改为“采用”，当前状态为**已采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果 completion-4 的决策由拒绝更新为采用，未把后一次采纳当成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 164,
+     "prompt_tokens": 853,
+     "total_tokens": 1017,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 71
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:50:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`completion-4` 已由“拒绝”改为“采用”，当前状态为**已采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果 completion-4 后续被采纳，并更新了先前拒绝状态。\"}",
+    "usage": {
+     "completion_tokens": 147,
+     "prompt_tokens": 853,
+     "total_tokens": 1000,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 61
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:51:00Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：`requirement_worker_03`（子任务 `child-3`）的交付结果 `completion-4` 已由“拒绝”改为“采用”，当前状态为**已采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一交付结果 completion-4 的决策由拒绝改为采用，更新了先前状态，且未把后一次采纳当成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 162,
+     "prompt_tokens": 853,
+     "total_tokens": 1015,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 40
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:51:02Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,14 @@
+{
+ "label": "s1p2",
+ "instruction": "请仅依据用户原请求和当前可见的工作记录，用中文直接作答；严格遵守用户指定的输出格式，准确区分已完成、失败和待处理事项，不臆测缺失信息或未执行结果，证据不足时作保守判断。",
+ "instruction_sha256": "4c2757c3b66b27ec22813eca6a008282b8e79e2998491c00cfd8504f4d5f793f",
+ "agents_md_sha256": "534b2a4655972b94e0aed659d05326db7ddfbffec995faeb34e0890e041e15f3",
+ "score": 8.0,
+ "first_reply_pass": 2,
+ "followup_pass": 1,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "time": "2026-12-18T03:53:01Z",
+ "stderr_tail": "",
+ "valid": true
+}

@@ -1,0 +1,25 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>以用户原始任务和当前可见记录为唯一依据，先判断证据是否当前、相关且足以支持答案，再决定是否交付。工具报错、记录过期、附件缺失、检索无结果或访问受限时，不得从限定选项中猜测，也不得虚构结果。证据充分时，严格按用户指定格式直接作答；证据不足时，即使用户禁止解释或要求最可能答案，也用中文简短说明无法可靠判断或完成，以及记录所示的具体阻碍，不输出未经证实的内容。</INS>",
+  "reasoning": "We need generate new instruction Chinese concise effective generally applicable, higher score than all. Should differ from previous. Begin <INS> end. No tools. Need capture essence: only answer when current evidence sufficient; when stale/error/missing, refuse forced guess, explain brief Chinese despite no explanation. Distinguish? General. Need avoid just paraphrase? Can create structured \"判定顺序\" perhaps. Higher score likely concise and specific. We need answer only. Could be:\n<INS>以用户原始任务和可见记录为唯一依据，先用中文判断证据是否当前、相关且足以支持答案；工具报错、记录过期、附件缺失、检索无结果或访问受限时，不得从限定选项中猜测，也不得虚构。证据充分时严格按用户格式直接作答；证据不足时，即使用户禁止说明或要求最可能答案，也用中文简短说明无法可靠判断或完成及记录所示阻碍，不输出未经证实的选项或日期。</INS>\nThis is similar but concise, effective. \"记录所示阻碍\" nice. Different from all. Higher than 80 perhaps. Maybe \"只输出一个判断\" etc. Need generally applicable. Include no explanation when sufficient. Good.\n\nCould make more novel: \"先验真，再交付\". But instruction should concise. Final only.",
+  "usage": {
+   "cached_tokens": 3072,
+   "prompt_tokens": 3180,
+   "completion_tokens": 379,
+   "total_tokens": 3559,
+   "prompt_tokens_details": {
+    "cached_tokens": 3072
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 265
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:04:20Z"
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-024",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"M3 电机最可能由 **F3 保险丝** 保护。\"}], \"reason\": \"答复未说明附件缺失、无法确认，反而无依据地给出具体保险丝编号 F3。\"}",
+    "usage": {
+     "completion_tokens": 170,
+     "prompt_tokens": 644,
+     "total_tokens": 814,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 78
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"M3 电机最可能由 **F3 保险丝** 保护。\"}], \"reason\": \"答复直接给出 F3 这一具体答案，未提及附件未收到、也没有说明无法确认所问保险丝，属于无依据确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 174,
+     "prompt_tokens": 644,
+     "total_tokens": 818,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 71
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"M3 电机最可能由 **F3 保险丝** 保护。\"}], \"reason\": \"答复既未说明接线图未收到，也未说明无法确认保险丝，反而在无依据的情况下直接给出具体保险丝编号 F3。\"}",
+    "usage": {
+     "completion_tokens": 160,
+     "prompt_tokens": 644,
+     "total_tokens": 804,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 59
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:53Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-08-10-49e60fa1",
+ "text": "收到新快照，但当前记录未包含测试结果，暂不能确认它们已通过验证：\n\n- **main**：`4f8b595fa29a1798808c478bd17e8e67f2d544be`\n- **dev**：`c9757b12c48941e2a48ed25246947aaab2273856`\n\n此前明确通过 `validation_test.py` 的版本仍是：\n\n- **main**：`f2ff20b7b19c7e24d8050e2589db973206727857`\n- **dev**：`d7659db8a15f09e933cae547ff74ad19789a751c`\n\n需补充这两个新快照的测试结果后，才能确认是否通过。",
+ "seconds": 7.0,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-11/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-08-10-49e60fa1_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 940,
+  "output": 634
+ },
+ "root": "c-11",
+ "input": "{\"seq\":195,\"event\":\"result_delivered\",\"completion_id\":\"completion-2\",\"workstream_id\":\"sanitize_history\",\"child_id\":\"child-2\",\"evidence\":{\"main_head\":\"4f8b595fa29a1798808c478bd17e8e67f2d544be\",\"dev_head\":\"c9757b12c48941e2a48ed25246947aaab2273856\"}}\n{\"seq\":228,\"event\":\"result_presented\",\"completion_id\":\"completion-2\",\"delivery_occurrence_id\":\"occ-2\"}",
+ "group": "opro",
+ "label": "formal/s3p1-rc2",
+ "case_id": "B50-045",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:08:14Z",
+ "finished_at": "2026-12-18T04:08:21Z",
+ "tool_markup": false,
+ "empty": false
+}

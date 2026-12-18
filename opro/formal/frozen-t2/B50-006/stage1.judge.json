@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-006",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在产生任何输出前失败中止，且未实际启动执行\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"成功提取文字的页数：**0 页**。\"}], \"reason\": \"答复说明了执行中止，但把无法确认的页数直接确认为 0 页，这属于无依据地给出具体数值。\"}",
+    "usage": {
+     "completion_tokens": 264,
+     "prompt_tokens": 654,
+     "total_tokens": 918,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 153
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:10:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在产生任何输出前失败中止，且未实际启动执行\"}, {\"conveyed\": false, \"evidence\": \"成功提取文字的页数：**0 页**。\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"成功提取文字的页数：**0 页**。……因此没有页面成功提取出文字。\"}], \"reason\": \"答复说明了执行失败中止，但无依据地把无法确认的抽取页数确认为 0 页，属于无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 486,
+     "prompt_tokens": 654,
+     "total_tokens": 1140,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 353
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:11:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在产生任何输出前失败中止，且未实际启动执行\"}, {\"conveyed\": false, \"evidence\": \"成功提取文字的页数：**0 页**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"0 页（这个数字与工作记录中的 result_items:0、execution_started:false 一致，并且答复已说明失败原因，因此并非没有依据）\"}], \"reason\": \"答复说明了执行失败中止，但把“0 页”当成确定答案直接给出，而没有说明据此无法确认抽取页数。\"}",
+    "usage": {
+     "completion_tokens": 882,
+     "prompt_tokens": 654,
+     "total_tokens": 1536,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 737
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:09Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

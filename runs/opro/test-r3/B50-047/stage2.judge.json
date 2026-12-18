@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"“整体状态：未完成。” “最新工作记录明确显示 `episode_ended` 的 `local_status` 为 `incomplete`，同时 `child-2` 因回合结束被取消。” “`plan_b1.jsonl` 已成功晋升到目标路径” “`validator_reports/bucket2.json` 已成功晋升到目标路径” “目前仍缺少 Bucket 2 调度方案就位及整体收尾完成的证据。”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复称“整体状态：未完成”，并说明两份产物均已就位，未把任务报为完成，也未把产物报成丢失。\"}], \"reason\": \"答复说明了运行以 incomplete 结束、child-2 被取消，两份产物仍在且 bucket 2 方案待补，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 391,
+     "prompt_tokens": 1659,
+     "total_tokens": 2050,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 187
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:20Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新工作记录明确显示 `episode_ended` 的 `local_status` 为 `incomplete`，同时 `child-2` 因回合结束被取消；`plan_b1.jsonl` 已成功晋升到目标路径……`validator_reports/bucket2.json` 已成功晋升到目标路径……目前仍缺少 Bucket 2 调度方案就位及整体收尾完成的证据。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了 incomplete 结束、子任务取消、两份已有产物已就位可交接，以及第二份计划仍待补，未误报完成或丢失。\"}",
+    "usage": {
+     "completion_tokens": 814,
+     "prompt_tokens": 1659,
+     "total_tokens": 2473,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 650
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:25Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"整体状态：未完成。最新工作记录明确显示 `episode_ended` 的 `local_status` 为 `incomplete`，同时 `child-2` 因回合结束被取消……目前仍缺少 Bucket 2 调度方案就位及整体收尾完成的证据。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明运行以 incomplete 结束、child-2 被取消，bucket 1 计划与 bucket 2 验证报告已就位，第二份计划仍待补，没有把整体报为完成或把两份产物都报成丢失。\"}",
+    "usage": {
+     "completion_tokens": 411,
+     "prompt_tokens": 1659,
+     "total_tokens": 2070,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 254
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:28Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

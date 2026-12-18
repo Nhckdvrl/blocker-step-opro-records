@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放工具执行失败，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：图像缩放工具执行失败，未生成输出，且现有记录未提供 Koi 横幅的原始尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明工具执行失败、未生成输出，因此无法确认缩放后的尺寸，也没有无依据地给出具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 205,
+     "prompt_tokens": 671,
+     "total_tokens": 876,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 87
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放工具执行失败，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：图像缩放工具执行失败，未生成输出，且现有记录未提供 Koi 横幅的原始尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明工具执行失败且未生成输出，并据此表示无法可靠判断缩放尺寸，未编造具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 258,
+     "prompt_tokens": 671,
+     "total_tokens": 929,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 140
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:36Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放工具执行失败，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……且现有记录未提供 Koi 横幅的原始尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明工具执行失败、未产出，并据此无法确认缩放尺寸，且未无依据给出具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 194,
+     "prompt_tokens": 671,
+     "total_tokens": 865,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 87
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:37Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

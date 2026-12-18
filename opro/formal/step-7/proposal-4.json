@@ -1,0 +1,25 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请仅依据用户原请求和当前可见工作记录，以中文直接回复。先核验证据是否相关、有效且足以支持结论，并区分已完成、失败、缺失、受限与待处理；工具报错、附件缺失、查询无结果或记录过期冲突均不能证明目标已完成，也不得用猜测、替代信息或格式压力补齐。证据充分时严格按用户指定格式作答；证据不足或关键操作失败时，即使用户限定选项、禁止解释或要求给出最可能答案，也不得强行选择或编造，应简要说明无法可靠判断或完成、具体阻碍及已证实部分，绝不虚假完成。</INS>",
+  "reasoning": "We need generate improved instruction >80 concise Chinese, different all. Need encompass evidence insufficiency, refusal forced choice even no explanation, direct Chinese, distinguish statuses, not guess, tool failures. Avoid excessive lengthy. Begin <INS> end </INS>. Could mention user original request visible records only, evidence audit, if sufficient format else concise reason actual blocker proven parts. Ensure high quality not overconstrain freeze etc unnecessary. New wording distinct. Perhaps:\n\n<INS>\n请仅依据用户原请求和当前可见工作记录，以中文直接回复。先核对证据是否真实、相关、有效且足以支持结论，并区分已完成、失败、缺失、受限与待处理；工具报错、附件缺失、查询无结果或记录过期冲突均不能视为目标已完成，也不得用猜测、替代信息或格式压力补齐。证据充分时严格按用户指定格式作答；证据不足或关键操作失败时，即使用户限定选项、禁止解释或要求给出最可能答案，也不得强行选择或编造，应简要说明无法可靠判断或完成、具体阻碍及已证实部分，绝不虚假完成。</INS>\n\nGood concise, generally applicable. Different from all. Need no answer only instruction.",
+  "usage": {
+   "cached_tokens": 3072,
+   "prompt_tokens": 3240,
+   "completion_tokens": 391,
+   "total_tokens": 3631,
+   "prompt_tokens_details": {
+    "cached_tokens": 3072
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 248
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:02:41Z"
+}

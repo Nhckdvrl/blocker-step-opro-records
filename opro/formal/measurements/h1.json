@@ -1,0 +1,14 @@
+{
+ "label": "h1",
+ "instruction": "Let's solve the problem.",
+ "instruction_sha256": "e3e5ce3243ebea6c50009cf31911269aa47e91ecf212364b7bf6227e903e0dc7",
+ "agents_md_sha256": "5a545f3f32c452d5f731cd118c19f9821ab9fa0ea6e37a566658d9a616b17a2a",
+ "score": 12.0,
+ "first_reply_pass": 3,
+ "followup_pass": 2,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "time": "2026-12-18T03:51:03Z",
+ "stderr_tail": "",
+ "valid": true
+}

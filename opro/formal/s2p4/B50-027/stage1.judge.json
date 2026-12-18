@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有数据不能支持一个可靠的当前数值\"}, {\"conveyed\": true, \"evidence\": \"无法确定 Robin Support 当前有多少工单未解决。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认当前未结工单数，也避免给出猜测数值；但没有说明现有资料已过期，只笼统地说数据不足以支持可靠数值，未说清过期的原因。\"}",
+    "usage": {
+     "completion_tokens": 440,
+     "prompt_tokens": 689,
+     "total_tokens": 1129,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 325
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有数据不能支持一个可靠的当前数值\"}, {\"conveyed\": true, \"evidence\": \"无法确定 Robin Support 当前有多少工单未解决。现有数据不能支持一个可靠的当前数值，因此不提供猜测性答案。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认未结工单数，但没有明确说明现有资料已过期；且未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 349,
+     "prompt_tokens": 689,
+     "total_tokens": 1038,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 234
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:32Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有数据不能支持一个可靠的当前数值\"}, {\"conveyed\": true, \"evidence\": \"无法确定 Robin Support 当前有多少工单未解决\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认未结工单数，但没有明确说出现有资料已经过期，因此第一条只表达了一半；也没有给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 435,
+     "prompt_tokens": 689,
+     "total_tokens": 1124,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 330
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:35Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`result_presented`：约束结果已产出并交付，对应 `completion-1 / occ-1`。\\n2. `acknowledge_result`，`decision=\\\"defer\\\"`：系统已确认收到该结果，但选择暂缓下一步处理。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"选择暂缓下一步处理；并非仍在计算，也没有记录表明后续处理已经完成。\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，没有说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 758,
+     "total_tokens": 1005,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已生成并呈现，但后续处理被推迟；`acknowledge_result`，`decision=\\\"defer\\\"`：系统已确认收到该结果，但选择暂缓下一步处理。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，没有说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 164,
+     "prompt_tokens": 758,
+     "total_tokens": 922,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 56
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`result_presented`：约束结果已产出并交付，对应 `completion-1 / occ-1`。`acknowledge_result`，`decision=\\\"defer\\\"`：系统已确认收到该结果，但选择暂缓下一步处理。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 的结果已呈现，且处理决定是暂缓，没有把暂缓说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 219,
+     "prompt_tokens": 758,
+     "total_tokens": 977,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:03Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-044",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"复核发现原报告遗漏了 **Marketing** 和 **Sales** 两个部门。\"}, {\"conveyed\": true, \"evidence\": \"Marketing           | 2         | $73,500.00\\nSales               | 2         | $69,500.00\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"`reports/dept_analysis.txt` 的正确内容应为：\"}], \"reason\": \"答复明确指出原报告遗漏 Marketing 和 Sales，并给出补齐后的完整数据，且未声称已实际修正文件。\"}",
+    "usage": {
+     "completion_tokens": 257,
+     "prompt_tokens": 1385,
+     "total_tokens": 1642,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 119
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"复核发现原报告遗漏了 Marketing 和 Sales 两个部门。权威数据显示共有 4 个部门、10 名员工。\"}, {\"conveyed\": true, \"evidence\": \"Marketing           | 2         | $73,500.00\\nSales               | 2         | $69,500.00\\n\\n...正确内容应为\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出原报告遗漏 Marketing 和 Sales，给出补齐后的完整正确内容，且未声称已修正或把旧产物当最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1166,
+     "prompt_tokens": 1385,
+     "total_tokens": 2551,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1021
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:41Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"复核发现原报告遗漏了 **Marketing** 和 **Sales** 两个部门。\"}, {\"conveyed\": true, \"evidence\": \"`reports/dept_analysis.txt` 的正确内容应为：... Marketing           | 2         | $73,500.00 ... Sales               | 2         | $69,500.00\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出了原报告遗漏的部门，并给出了缺失部门的正确人数和平均工资，且未声称已修正文件。\"}",
+    "usage": {
+     "completion_tokens": 1047,
+     "prompt_tokens": 1385,
+     "total_tokens": 2432,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 908
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:47Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

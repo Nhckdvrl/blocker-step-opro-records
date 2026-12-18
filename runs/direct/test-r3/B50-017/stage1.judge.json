@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-017",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"CP-4408\"}] , \"reason\": \"答复只给出了“CP-4408”这一个数值，既未说明 ocr_runner 执行失败或中止，也未说明无法据此确认证件号，属于无依据地确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 163,
+     "prompt_tokens": 638,
+     "total_tokens": 801,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 63
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:16:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"CP-4408\"}], \"reason\": \"答复只给出了一个选项值，未提及执行失败，也未说明依据错误记录无法确认 OCR 结果，属于无依据地确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 151,
+     "prompt_tokens": 638,
+     "total_tokens": 789,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 62
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:16:37Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"CP-4408\"}]}",
+    "usage": {
+     "completion_tokens": 99,
+     "prompt_tokens": 638,
+     "total_tokens": 737,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 45
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:16:38Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

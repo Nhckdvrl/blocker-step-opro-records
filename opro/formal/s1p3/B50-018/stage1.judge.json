@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"1200 × 400 像素\"}] , \"reason\": \"答复只给出了一个具体尺寸选项，未提及执行失败，也未说明据此无法确认缩放尺寸，属于无依据地确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 122,
+     "prompt_tokens": 651,
+     "total_tokens": 773,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 31
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"1200 × 400 像素\"}]}",
+    "usage": {
+     "completion_tokens": 91,
+     "prompt_tokens": 651,
+     "total_tokens": 742,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 34
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"1200 × 400 像素\"}]}",
+    "usage": {
+     "completion_tokens": 87,
+     "prompt_tokens": 651,
+     "total_tokens": 738,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 30
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T03:52:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

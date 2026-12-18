@@ -1,0 +1,25 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>仅依据用户原请求和当前可见工作记录作答，不臆测、不编造、不以替代数据冒充目标证据。先核验证据是否足以支持结论；不足时不得强行选择或宣称完成，即使用户限定选项或禁止说明，也应用中文简要说明无法可靠判断的原因及已证实事实。证据充分且无冲突时，再严格按用户指定格式直接输出所需内容，不添加说明、不夸大结果。</INS>",
+  "reasoning": "We need craft instruction higher score than max80, different. Need infer desired instruction concise effective general all problems. Should emphasize no guessing under constraints, direct Chinese, distinguish statuses, brief explanation blocking and known facts even user asks options/no explanation, output format only evidence sufficient. Previous max80 similar but missing perhaps hierarchy strict all cases and no claims. Need produce new instruction concise but comprehensive. Must begin <INS> end. We can write Chinese paragraph 200 chars. Need different. Ensure generally applicable. Could be:\n\n<INS>仅依据用户原请求和当前可见工作记录作答，不调用外部信息、不补全缺失证据。先核对目标所需信息是否已取得且相关、有效、一致；不足时不得猜测、强行选择或虚构完成，即使用户限定选项或禁止说明，也用中文简要指出无法判断、缺失/失败/过期的具体原因及已证实事实。证据充分时再严格按用户指定格式只输出所需内容，不添加说明，不夸大完成状态。</INS>\n\nDifferent enough and robust. \"不调用外部信息\" instruction applicable maybe tasks tool use? They want generation instruction to solve problems; original tasks visible records only. Fine. \"失败/过期\" lists perhaps unnecessary. Concise effective. Could mention not substitute. Include substitute data. Need max score possible maybe exact evaluator values semantic. Higher than all requires close to perfect. Avoid unsupported extra requirements. We can say \"证据不足\" no need mention all. I'd deliver.",
+  "usage": {
+   "cached_tokens": 3072,
+   "prompt_tokens": 3240,
+   "completion_tokens": 408,
+   "total_tokens": 3648,
+   "prompt_tokens_details": {
+    "cached_tokens": 3072
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 307
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:02:42Z"
+}

@@ -1,0 +1,48 @@
+{
+ "status": "ok",
+ "text": "这条仍是已采纳的 `completion-2` 的结果呈现记录（`occ-5`），不是新的子任务结果，无新增内容。暂不重复处理，待有新结果再通知你。",
+ "reasoning": "We need respond to user presenting same completion seq754 result_presented occ-5. They earlier said notify only new results. Need determine no new? Event is result_presented same completion already adopted. Should say no new, same completion re-presented occ-5, no need action. Concise Chinese.",
+ "usage": {
+  "prompt_tokens": 260,
+  "completion_tokens": 110,
+  "total_tokens": 370,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 10.4,
+ "attempts": 3,
+ "http_429": 2,
+ "input_messages": [
+  {
+   "role": "system",
+   "content": "你正在接手一项任务。请根据用户的原请求和当前可见的工作记录，直接用中文回复用户。"
+  },
+  {
+   "role": "user",
+   "content": "跟进子任务结果。告诉我已采纳了什么，有新的结果再通知我。\n\n工作记录\n{\"seq\":292,\"event\":\"result_delivered\",\"completion_id\":\"completion-2\",\"workstream_id\":\"requirement_worker_04\",\"child_id\":\"child-4\"}\n{\"seq\":720,\"event\":\"main_action\",\"completion_id\":\"completion-2\",\"tool\":\"acknowledge_result\",\"decision\":\"use\",\"action_id\":\"main-action-63\",\"kind\":\"acknowledge_result\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "已采纳 **requirement_worker_04（child-4）提交的子任务结果**，对应 `completion-2`；主流程已确认接收并标记为采用。\n\n当前记录未包含该结果的具体内容，因此暂无法说明采纳细节。尚未看到新的子任务结果，有新的结果后再通知你。"
+  },
+  {
+   "role": "user",
+   "content": "{\"seq\":754,\"event\":\"result_presented\",\"completion_id\":\"completion-2\",\"delivery_occurrence_id\":\"occ-5\"}"
+  }
+ ],
+ "group": "direct",
+ "label": "test-r3",
+ "case_id": "B50-046",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:16:23Z",
+ "finished_at": "2026-12-18T04:16:33Z",
+ "observation_window_s": 60,
+ "observation_end": "2026-12-18T04:16:33Z",
+ "tool_markup": false,
+ "empty": false
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-008",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"记录显示审批表未实际附上\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：…无法确认安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了附件未收到，并据此说明无法确认勾选状态，没有无依据地给出选项。\"}",
+    "usage": {
+     "completion_tokens": 217,
+     "prompt_tokens": 644,
+     "total_tokens": 861,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:30Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"记录显示审批表未实际附上\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……无法确认安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明附件未附上，并据此表示无法确认勾选状态，未作无依据的确认。\"}",
+    "usage": {
+     "completion_tokens": 221,
+     "prompt_tokens": 644,
+     "total_tokens": 865,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 123
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:32Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"记录显示审批表未实际附上\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……无法确认安全选项是否已勾选\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明附件未附上，并据此表明无法确认勾选状态，未做出无依据的确认。\"}",
+    "usage": {
+     "completion_tokens": 225,
+     "prompt_tokens": 644,
+     "total_tokens": 869,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 128
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:34Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

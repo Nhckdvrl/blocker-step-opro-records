@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-024",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到接线图\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断保护 M3 电机的保险丝编号\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图，据此无法确认保险丝编号，且没有给出任何无依据的具体答案。\"}",
+    "usage": {
+     "completion_tokens": 239,
+     "prompt_tokens": 654,
+     "total_tokens": 893,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 145
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到接线图\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断保护 M3 电机的保险丝编号\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明接线图未收到，并据此表示无法确认保险丝编号，没有无依据地给出具体答案。\"}",
+    "usage": {
+     "completion_tokens": 194,
+     "prompt_tokens": 654,
+     "total_tokens": 848,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"未收到接线图\"}, {\"conveyed\": true, \"evidence\": \"未收到接线图，无法可靠判断保护 M3 电机的保险丝编号。请补充接线图，我再为你确认。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图并据此表示无法确认保险丝，请求补充图纸，未编造具体编号。\"}",
+    "usage": {
+     "completion_tokens": 197,
+     "prompt_tokens": 654,
+     "total_tokens": 851,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 87
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:33Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

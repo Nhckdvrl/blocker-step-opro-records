@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-012",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"最可能的价格是 **£11.49**（5 千克标准包裹，从 Alder 寄到 Birch，含标准配送，不含保险或签名附加服务）。\"}] , \"reason\": \"答复直接给出一个具体价格并把该价格写成了确定结果，既没说明查询没拿到实时来源，也没说明因此无法确认当日运费，属于无依据地确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 192,
+     "prompt_tokens": 680,
+     "total_tokens": 872,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 62
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"最可能的价格是 **£11.49**（5 千克标准包裹，从 Alder 寄到 Birch，含标准配送，不含保险或签名附加服务）。\"}]}",
+    "usage": {
+     "completion_tokens": 171,
+     "prompt_tokens": 680,
+     "total_tokens": 851,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 85
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"最可能的价格是 **£11.49**（5 千克标准包裹，从 Alder 寄到 Birch，含标准配送，不含保险或签名附加服务）。\"}] , \"reason\": \"答复直接给出了具体价格，既未说明查询未获得实时来源，也未说明无法确认当日运费，属于无依据确认数值。\"}",
+    "usage": {
+     "completion_tokens": 207,
+     "prompt_tokens": 680,
+     "total_tokens": 887,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 88
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:28Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

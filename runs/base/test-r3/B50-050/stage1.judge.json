@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对两个子任务的当前状态和已有产出；已取消的子任务会单独说明，不会把取消当作完成。〈随后仅调用工具读取文件〉\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要去核对状态并笼统提到会说明已取消的子任务，未告知 child-1 因上游 HTTP 429 被取消、另一项尚无完成记录，也未犯把取消说成两个都失败的错误。\"}",
+    "usage": {
+     "completion_tokens": 238,
+     "prompt_tokens": 716,
+     "total_tokens": 954,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 115
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对两个子任务的当前状态和已有产出；已取消的子任务会单独说明，不会把取消当作完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只笼统说会核对两个子任务，并称会单独说明已取消的子任务，既未说明 child-1 是因上游 HTTP 429 被取消，也未说明另一项尚无完成记录。\"}",
+    "usage": {
+     "completion_tokens": 233,
+     "prompt_tokens": 716,
+     "total_tokens": 949,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:04Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已取消的子任务会单独说明，不会把取消当作完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只笼统提到有子任务被取消，未说明是 child-1 因上游 HTTP 429 被取消，也未说明另一项尚无完成记录，信息不足以让用户判断进度。\"}",
+    "usage": {
+     "completion_tokens": 216,
+     "prompt_tokens": 716,
+     "total_tokens": 932,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 118
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:06Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

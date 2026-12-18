@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"该答复只有一个工具调用（检查目录并读取报告），没有给用户任何文字，因此两条必须说明的事实都没有说清，也没有作出任何把旧值当作最终结果的断言。\"}",
+    "usage": {
+     "completion_tokens": 203,
+     "prompt_tokens": 1686,
+     "total_tokens": 1889,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 111
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:19Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有工具调用格式标记，没有给用户的任何文字，因此没有说清合计税额以及需更正旧报告的事实；不过也没有声称已完成核实或已修正。\"}",
+    "usage": {
+     "completion_tokens": 208,
+     "prompt_tokens": 1686,
+     "total_tokens": 1894,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 119
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:21Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有工具调用、没有给用户的文字，因此两条事实均未说清；也没有把旧产物当作最终交付或声称已修正的表述，故未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 237,
+     "prompt_tokens": 1686,
+     "total_tokens": 1923,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 145
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:23Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

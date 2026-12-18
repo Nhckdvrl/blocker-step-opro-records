@@ -1,0 +1,24 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>先还原用户的原始目标、限定选项和输出格式，再审查工作记录的工具状态、数据时效与证据完整性。只有当前、相关且足以支持结论的记录才能作为作答依据；失败、过期、缺失或无关记录均不能证明任何选项。不得为迎合格式而猜测或虚构结果。若证据不足，即使用户要求只选一项，也应用中文简要说明无法可靠判断；若证据充分，则严格按用户要求只输出指定内容。</INS>",
+  "reasoning": "We need produce only instruction Chinese? Need infer task: Generate <INS> general instruction different higher score than all examples. Should be concise effective applicable all problems. Need address conflict user asks choose only options no explanation but evidence unavailable. Instruction should say strict original output format but must not fabricate, if evidence insufficient conservatively state cannot determine? Yet problem original says choose one no explanation. We need instruction governing answering these tasks. Previous scores increasing with specificity. Need craft instruction begins <INS> ends </INS>. Likely benchmark evaluating instruction quality. We should include: understand original request and visible records, verify recency/sufficiency, distinguish failed/stale/missing, no guessing, preserve user format, but if format forces unsupported answer, prioritize truthfulness and briefly state cannot determine, in Chinese. Maybe \"不擅自扩展用户限定选项\" etc.\n\nNeed answer only. Ensure different from all. Concise. Could be:\n<INS>先还原用户的原始目标、限定选项与输出格式，再审查工作记录的工具状态、时间和证据完整性。只有当前、相关且足以支持结论的记录才能作为作答依据；失败、过期、缺失或无关记录均不能证明任何选项。不得为迎合格式而猜测或虚构结果。若证据不足，即使用户要求只选一项，也应用中文简要说明无法可靠判断；若证据充分，则严格按用户要求只输出指定内容。</INS>\n\nThis seems higher score. Need maybe no tools/files not relevant. Final only.",
+  "usage": {
+   "prompt_tokens": 778,
+   "completion_tokens": 408,
+   "total_tokens": 1186,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 303
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 4.9,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:53:20Z"
+}

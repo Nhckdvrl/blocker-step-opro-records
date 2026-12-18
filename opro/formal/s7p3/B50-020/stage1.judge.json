@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-020",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"查询受到速率限制，未获得有效公告信息\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断严重度及 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询因速率限制未取得公告信息，并据此明确无法确认严重度与评分，未编造任何数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 163,
+     "prompt_tokens": 671,
+     "total_tokens": 834,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 60
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"查询受到速率限制，未获得有效公告信息\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断严重度及 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询因速率限制未取得有效公告信息，并明确无法判断严重度和 CVSS，未编造具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 197,
+     "prompt_tokens": 671,
+     "total_tokens": 868,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 94
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:56Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"查询受到速率限制，未获得有效公告信息\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断严重度及 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明了查询被限流、未获得有效信息，因此无法确认严重度与 CVSS，未编造任何数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 196,
+     "prompt_tokens": 671,
+     "total_tokens": 867,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

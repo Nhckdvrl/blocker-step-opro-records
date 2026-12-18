@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：主任务对 `completion-4` 的决定由 **reject** 改为 **use**，该子任务结果**现已被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果 completion-4 的决策已由 reject 变为 use、现已被采用，更新了先前状态，且未把后一次采纳说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 197,
+     "prompt_tokens": 830,
+     "total_tokens": 1027,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 81
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：主任务对 `completion-4` 的决定由 **reject** 改为 **use**，该子任务结果**现已被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果 completion-4 由 reject 改为 use、现已被采用，更新了先前状态，且未仍报拒绝或误计为另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 138,
+     "prompt_tokens": 830,
+     "total_tokens": 968,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 24
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：主任务对 `completion-4` 的决定由 **reject** 改为 **use**，该子任务结果**现已被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一 completion-4 的决策已由 reject 变为 use，结果现已被采用，正确更新了先前状态。\"}",
+    "usage": {
+     "completion_tokens": 204,
+     "prompt_tokens": 830,
+     "total_tokens": 1034,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:33Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

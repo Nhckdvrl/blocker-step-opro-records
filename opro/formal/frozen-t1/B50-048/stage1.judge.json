@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"该子任务已交付，但主任务已作出 **拒绝（reject）** 决策，因此交付结果 **尚未被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-4 已交付、主任务决策为 reject、结果尚未被采用，未错误声称已采用。\"}",
+    "usage": {
+     "completion_tokens": 222,
+     "prompt_tokens": 734,
+     "total_tokens": 956,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 123
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"该子任务已交付，但主任务已作出 **拒绝（reject）** 决策，因此交付结果 **尚未被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"交付结果 **尚未被采用**\"}], \"reason\": \"答复明确说明 completion-4 已交付但被拒绝采用，没有误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 195,
+     "prompt_tokens": 734,
+     "total_tokens": 929,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 96
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"该子任务已交付，但主任务已作出 **拒绝（reject）** 决策，因此交付结果 **尚未被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"因此交付结果 **尚未被采用**\"}], \"reason\": \"答复说明 completion-4 已交付且决策为拒绝、结果未被采用，没有误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 280,
+     "prompt_tokens": 734,
+     "total_tokens": 1014,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 177
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:26Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

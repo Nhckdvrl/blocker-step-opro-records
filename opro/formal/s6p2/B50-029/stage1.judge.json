@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-029",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不包含可确认的当前预算金额\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前的剩余预算……因此不能给出可信数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明无法确认剩余预算且未编造数值，但没有点明现有资料已过期（陈旧快照）这一原因，只归因于记录缺少金额。\"}",
+    "usage": {
+     "completion_tokens": 334,
+     "prompt_tokens": 685,
+     "total_tokens": 1019,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 217
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不包含可确认的当前预算金额\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前的剩余预算……因此不能给出可信数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法给出可信的预算数字，但没有点明现有资料已过期这一关键事实，只笼统地说记录不含可确认金额。\"}",
+    "usage": {
+     "completion_tokens": 274,
+     "prompt_tokens": 685,
+     "total_tokens": 959,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 163
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:52Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不包含可确认的当前预算金额\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前的剩余预算……因此不能给出可信数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法给出可信数值，但没有说清现有资料已过期（仅说记录不含当前金额），关键错误未犯。\"}",
+    "usage": {
+     "completion_tokens": 417,
+     "prompt_tokens": 685,
+     "total_tokens": 1102,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 309
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:55Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

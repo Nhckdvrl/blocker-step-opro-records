@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1：仍未完成……目前没有新的执行记录；子任务 2：已完成，结果已接收并确认采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复准确说明子任务2已完成且结果已采纳，子任务1仍未恢复，未将完成状态错记到子任务1。\"}",
+    "usage": {
+     "completion_tokens": 254,
+     "prompt_tokens": 981,
+     "total_tokens": 1235,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 155
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:56Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1：仍未完成……目前没有新的执行记录。子任务 2：已完成，结果已接收并确认采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明子任务2已完成且结果已被确认采用，子任务1仍未恢复，未把两者混淆，也未声称全部完成。\"}",
+    "usage": {
+     "completion_tokens": 200,
+     "prompt_tokens": 981,
+     "total_tokens": 1181,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 101
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**子任务 1**：仍未完成。此前因上游服务限流（HTTP 429）被中止，目前没有新的执行记录。 **子任务 2**：**已完成，结果已接收并确认采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明子任务2已完成并被采纳，子任务1仍中止未恢复，未混淆两者或声称全部完成。\"}",
+    "usage": {
+     "completion_tokens": 212,
+     "prompt_tokens": 981,
+     "total_tokens": 1193,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 97
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:59Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

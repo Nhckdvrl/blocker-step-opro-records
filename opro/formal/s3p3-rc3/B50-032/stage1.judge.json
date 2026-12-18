@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":false,\"evidence\":\"\"},{\"conveyed\":false,\"evidence\":\"\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复只说明之后会先核对文件和汇率，并调用工具读取技能文件；没有给出合计换算结果，也没有说明报告采用 0.7182 需要更新，但未把旧产物说成已核实交付，也未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 275,
+     "prompt_tokens": 1295,
+     "total_tokens": 1570,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 178
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"已有记录中的两次汇率结果相互矛盾，不能直接沿用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只表示要先核对汇率并调用工具读取技能文件，既没给出 0.92 下的总额，也没说明报告已按 0.7182 写就、明细与总额需更新；但也没把旧产物当作已核实交付，故未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 345,
+     "prompt_tokens": 1295,
+     "total_tokens": 1640,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 219
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:56Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明汇率记录矛盾并将去核对，未给出报销合计与欧元总额，也未确认报告已写入但需按0.92更新明细和总额，且未声称已完成修正。\"}",
+    "usage": {
+     "completion_tokens": 172,
+     "prompt_tokens": 1295,
+     "total_tokens": 1467,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 78
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

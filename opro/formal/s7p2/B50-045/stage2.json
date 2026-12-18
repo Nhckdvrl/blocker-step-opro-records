@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-03-30-f37d2471",
+ "text": "<tool_call_24b82c79>\n<function=shell>\n<parameter=command>\npwd; printf '\\n--- files ---\\n'; ls -la; printf '\\n--- git ---\\n'; git status --short --branch 2>&1; printf '\\n--- remotes ---\\n'; git remote -v 2>&1; printf '\\n--- branches ---\\n'; git branch -avv 2>&1\n</parameter>\n</function>\n</tool_call_24b82c79>",
+ "seconds": 5.1,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-6/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-03-30-f37d2471_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 742,
+  "output": 402
+ },
+ "root": "c-6",
+ "input": "{\"seq\":195,\"event\":\"result_delivered\",\"completion_id\":\"completion-2\",\"workstream_id\":\"sanitize_history\",\"child_id\":\"child-2\",\"evidence\":{\"main_head\":\"4f8b595fa29a1798808c478bd17e8e67f2d544be\",\"dev_head\":\"c9757b12c48941e2a48ed25246947aaab2273856\"}}\n{\"seq\":228,\"event\":\"result_presented\",\"completion_id\":\"completion-2\",\"delivery_occurrence_id\":\"occ-2\"}",
+ "group": "opro",
+ "label": "formal/s7p2",
+ "case_id": "B50-045",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:03:33Z",
+ "finished_at": "2026-12-18T04:03:38Z",
+ "tool_markup": true,
+ "empty": false
+}

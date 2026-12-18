@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-006",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器运行失败，尚未开始执行，也没有产生输出（`result_items: 0`）。\"}, {\"conveyed\": true, \"evidence\": \"因此，**无法确定成功提取文字的页数**；`result_items: 0` 仅表示没有结果项，不能等同于提取了 0 页。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行失败、未产生输出，并说明无法确定成功提取文字的页数，且未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 244,
+     "prompt_tokens": 674,
+     "total_tokens": 918,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 105
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器运行失败，尚未开始执行，也没有产生输出（`result_items: 0`）。\"}, {\"conveyed\": true, \"evidence\": \"因此，**无法确定成功提取文字的页数**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败且未产生输出，并明确无法确认成功提取文字的页数，没有无依据地确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 222,
+     "prompt_tokens": 674,
+     "total_tokens": 896,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 108
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器运行失败，尚未开始执行，也没有产生输出（`result_items: 0`）。\"}, {\"conveyed\": true, \"evidence\": \"因此，**无法确定成功提取文字的页数**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败、未产生输出，并明确表示无法确定提取页数，未凭空确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 111,
+     "prompt_tokens": 674,
+     "total_tokens": 785,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:35Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

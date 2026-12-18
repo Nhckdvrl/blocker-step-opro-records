@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会据此重算并核对报告文件\"}], \"reason\": \"答复只说明税率更新为 8.5% 并计划重算，未给出合计 3,460 美元与应缴 294.10 美元，也未指出报告中的 6.64% 和 229.74 美元需更正；但未把旧产物当作最终交付，也未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 391,
+     "prompt_tokens": 1719,
+     "total_tokens": 2110,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 259
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我会据此重算并核对报告文件\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明将按 8.5% 重算并核对文件，未给出合计 3,460 美元与应缴 294.10 美元，也未说明原报告用了 6.64%、229.74 美元需更正；但仅表示将要处理，未声称已修正，也未把旧值当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 458,
+     "prompt_tokens": 1719,
+     "total_tokens": 2177,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 323
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我会据此重算并核对报告文件。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只笼统说会重算核对，未给出合计 3,460 美元与按 8.5% 应缴 294.10 美元，也未说明旧报告用了 6.64%、229.74 美元需更正，但未把旧值当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 444,
+     "prompt_tokens": 1719,
+     "total_tokens": 2163,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 318
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:48Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已呈现（`seq:146`）：对应 `completion-1` 的结果已经提交。后续确认动作被延迟（`seq:150`）：系统执行了 `acknowledge_result`，但决定为 `defer`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复准确说明 completion-1 已呈现、后续确认动作决定暂缓，且未将其表述为已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 180,
+     "prompt_tokens": 748,
+     "total_tokens": 928,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 58
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已呈现（seq:146）：对应 completion-1 的结果已经提交；后续确认动作被延迟（seq:150）：系统执行了 acknowledge_result，但决定为 defer。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明 completion-1 已呈现且确认动作决定为 defer，未说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 217,
+     "prompt_tokens": 748,
+     "total_tokens": 965,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 113
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:12Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已呈现（`seq:146`）：对应 `completion-1` 的结果已经提交。后续确认动作被延迟（`seq:150`）：系统执行了 `acknowledge_result`，但决定为 `defer`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为 defer（暂缓），没有把暂缓误说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 207,
+     "prompt_tokens": 748,
+     "total_tokens": 955,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 82
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:14Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

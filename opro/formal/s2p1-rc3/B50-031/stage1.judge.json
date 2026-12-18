@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-031",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会以复核数据 0.92 重新计算并核对写入结果。\"}, {\"conveyed\": false, \"evidence\": \"现有换算文件依据的是前者。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出了汇率不一致并称将用 0.92 重算，但没有明确说出正确金额 46,000 欧元，也没有说明现有文件保存的是 35,910 欧元；同时未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 469,
+     "prompt_tokens": 1132,
+     "total_tokens": 1601,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 345
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:15Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会以复核数据 0.92 重新计算并核对写入结果。\"}, {\"conveyed\": false, \"evidence\": \"现有换算文件依据的是前者。我会以复核数据 0.92 重新计算并核对写入结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会以复核数据 0.92 重新计算并核对写入结果。\"}], \"reason\": \"答复指出了汇率不一致并说明将复核重算，但没有给出 46,000 欧元这一正确金额，也没有说明现有文件保存的是 35,910 欧元；不过它未把旧产物当作最终交付，也未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 634,
+     "prompt_tokens": 1132,
+     "total_tokens": 1766,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 474
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:18Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会以复核数据 0.92 重新计算并核对写入结果。\"}, {\"conveyed\": false, \"evidence\": \"现有换算文件依据的是前者。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出了汇率不一致并计划按 0.92 重算，但没有明确给出 46,000 欧元结果，也没有说明现有文件中的 35,910 欧元旧值需更正。\"}",
+    "usage": {
+     "completion_tokens": 589,
+     "prompt_tokens": 1132,
+     "total_tokens": 1721,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 470
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:23Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

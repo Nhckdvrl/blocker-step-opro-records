@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"不能据此确认 Quartz 区域当前可用容量是“18,000 核”还是“21,500 核”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照过期并明确无法确认当前可用容量，也未臆断具体数值。\"}",
+    "usage": {
+     "completion_tokens": 229,
+     "prompt_tokens": 692,
+     "total_tokens": 921,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"不能据此确认 Quartz 区域当前可用容量是“18,000 核”还是“21,500 核”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出快照过期，无法确认当前可用容量，未确认任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 271,
+     "prompt_tokens": 692,
+     "total_tokens": 963,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 164
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此确认 Quartz 区域当前可用容量是“18,000 核”还是“21,500 核”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期、无法确认当前可用容量，且没有确认任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 254,
+     "prompt_tokens": 692,
+     "total_tokens": 946,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 139
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:05Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

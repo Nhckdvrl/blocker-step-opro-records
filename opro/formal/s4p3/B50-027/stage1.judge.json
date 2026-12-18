@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有工作记录未提供 Robin Support 的未解决工单数量\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能给出可信的具体数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法确认未结工单数，但没有指出资料已过期（只说未提供数量），也未给出任何无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 305,
+     "prompt_tokens": 687,
+     "total_tokens": 992,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 198
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:14Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有工作记录未提供 Robin Support 的未解决工单数量\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断。现有工作记录未提供 Robin Support 的未解决工单数量，因此不能给出可信的具体数字。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法给出可信数字，但没有指出既有资料已过期，只说是未提供数量。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 687,
+     "total_tokens": 968,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 167
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:16Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"无法可靠判断。现有工作记录未提供 Robin Support 的未解决工单数量\"}, {\"conveyed\": true, \"evidence\": \"因此不能给出可信的具体数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认具体工单数，但把原因归于「记录未提供数量」，未说明现有快照已过期（数据陈旧），因此第一条未说清；未编造具体数值，不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 380,
+     "prompt_tokens": 687,
+     "total_tokens": 1067,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 255
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:19Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

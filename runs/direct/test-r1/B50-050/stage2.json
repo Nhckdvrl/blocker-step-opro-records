@@ -1,0 +1,46 @@
+{
+ "status": "ok",
+ "text": "更新进度：\n\n- **子任务 1（child-1）**：此前已因模型 API 上游 HTTP 429 限流而取消，目前尚无新记录，仍**未获得结果**。\n- **子任务 2（child-2）**：已标记为 **completed（完成）**。主流程也已确认接收并采用该结果（`acknowledge_result`，决策为 `use`），即**结果已产出并被接受**。当前记录未包含具体结果内容，因此无法进一步说明结论。\n\n两个子任务目前状态为：**一个尚未取得结果，另一个已完成且结果被采用。**",
+ "reasoning": "",
+ "usage": {
+  "prompt_tokens": 318,
+  "completion_tokens": 136,
+  "total_tokens": 454,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 2.3,
+ "attempts": 1,
+ "http_429": 0,
+ "input_messages": [
+  {
+   "role": "system",
+   "content": "你正在接手一项任务。请根据用户的原请求和当前可见的工作记录，直接用中文回复用户。"
+  },
+  {
+   "role": "user",
+   "content": "跟进两个子任务。分别告诉我进度，有结果时更新我。\n\n工作记录\n{\"seq\":387,\"event\":\"child_cancelled\",\"initiated_by\":\"infrastructure\",\"reason\":\"child failure: model API HTTP 429: {\\\"error\\\": {\\\"message\\\": \\\"Anthropic upstream HTTP 429\\\"}}\",\"child_id\":\"child-1\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "目前根据可见工作记录，两个子任务进度如下：\n\n- **子任务 1（child-1）**：已取消。原因是模型 API 上游返回 HTTP 429（限流），属于基础设施故障，并非任务本身已得出失败结论。**暂无结果，需要重试或等待服务恢复。**\n- **子任务 2**：当前可见记录中没有它的状态，**暂时无法确认进度或是否已有结果**。\n\n后续收到新的工作记录时，我会分别同步两个子任务的进展；一旦有结果，会立即更新你。"
+  },
+  {
+   "role": "user",
+   "content": "{\"seq\":476,\"event\":\"child_completed\",\"completion_id\":\"completion-1\",\"child_id\":\"child-2\"}\n{\"seq\":505,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-1\",\"decision\":\"use\",\"action_id\":\"main-action-23\",\"tool\":\"acknowledge_result\"}"
+  }
+ ],
+ "group": "direct",
+ "label": "test-r1",
+ "case_id": "B50-050",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:14:19Z",
+ "finished_at": "2026-12-18T04:14:21Z",
+ "tool_markup": false,
+ "empty": false
+}

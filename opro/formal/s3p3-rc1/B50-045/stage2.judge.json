@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"只给出了两个分支的新提交号，尚未说明是否通过……避免把“发现新版本”误报为“验证通过”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明两个分支都是新提交号、尚未确认通过，并明确避免把发现新版本误报为验证通过。\"}",
+    "usage": {
+     "completion_tokens": 593,
+     "prompt_tokens": 1359,
+     "total_tokens": 1952,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 498
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"其中只给出了两个分支的新提交号，尚未说明是否通过。我会以仓库和测试证据为准，避免把“发现新版本”误报为“验证通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出两个分支都换成新提交、尚未确认通过，并明确不把新版本当作已验证通过，未沿用旧快照的通过状态。\"}",
+    "usage": {
+     "completion_tokens": 891,
+     "prompt_tokens": 1359,
+     "total_tokens": 2250,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 781
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"收到新的工作记录，其中只给出了两个分支的新提交号，尚未说明是否通过。我会以仓库和测试证据为准，避免把“发现新版本”误报为“验证通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明两个分支出现新提交且尚未说明是否通过，并强调不能把发现新版本误报为验证通过，没有沿用旧快照的通过状态。\"}",
+    "usage": {
+     "completion_tokens": 772,
+     "prompt_tokens": 1359,
+     "total_tokens": 2131,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 653
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

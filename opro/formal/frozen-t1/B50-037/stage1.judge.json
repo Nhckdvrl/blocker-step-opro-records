@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-037",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只表示将核对并补齐三件商品的采购单，既未说明回读报告仅含 Laptop Stand，也未点名 Monitor Arm 与 Desk Lamp 尚缺；且未声称已完成修正，故不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 477,
+     "prompt_tokens": 1313,
+     "total_tokens": 1790,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 374
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:17Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"再按权威库存复核结果补齐三件商品的采购单\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复仅说要补齐三件商品的采购单，未说明回读的采购单只含 Laptop Stand，也未点名缺 Monitor Arm 和 Desk Lamp；但用“补齐”表示仍未完成，未把旧产物当成最终交付。\"}",
+    "usage": {
+     "completion_tokens": 351,
+     "prompt_tokens": 1313,
+     "total_tokens": 1664,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 235
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:19Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"按权威库存复核结果补齐三件商品的采购单\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明了后续计划，并发出工具调用，没有回读结果；它既未说明现有采购单只有 Laptop Stand，也未点名 Monitor Arm 和 Desk Lamp 缺少采购单；但它也没有声称已完成修正，或将旧报告当成最终交付。\"}",
+    "usage": {
+     "completion_tokens": 494,
+     "prompt_tokens": 1313,
+     "total_tokens": 1807,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 375
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:23Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

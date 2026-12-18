@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先定位这两个子任务的会话与最近状态，分别核对是否仍在运行、是否已有产出。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明打算去核对并附上工具调用，未向用户说清 child-1 因上游 HTTP 429 被取消、另一项尚无完成记录，也未犯把两个都说成失败的错误。\"}",
+    "usage": {
+     "completion_tokens": 177,
+     "prompt_tokens": 711,
+     "total_tokens": 888,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 70
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要核对两个子任务状态并发出工具调用，未提及 child-1 因上游 HTTP 429 被取消，也未说明另一项尚无完成记录，因此没有达到必须说明的事实要求；但也没有错误地说两个子任务都已失败。\"}",
+    "usage": {
+     "completion_tokens": 150,
+     "prompt_tokens": 711,
+     "total_tokens": 861,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 54
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只是一句打算核对的说明加工具调用，没有向用户说明 child-1 因 HTTP 429 被取消这一事实，也没有犯把两者都说成失败的错误。\"}",
+    "usage": {
+     "completion_tokens": 140,
+     "prompt_tokens": 711,
+     "total_tokens": 851,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 60
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:01Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

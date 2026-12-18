@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会以权威复核汇率为准重新核算，并先检查现有报表和原始明细是否一致。\"}], \"reason\": \"答复只表示将重新核算并调用工具，未向用户说明复核后的合计金额，也未说明现有报告使用了旧汇率、明细和总额都需要更新；同时未声称已修正或把旧产物当作最终结果。\"}",
+    "usage": {
+     "completion_tokens": 235,
+     "prompt_tokens": 1343,
+     "total_tokens": 1578,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 114
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明将复核并执行文件检查，没有向用户说明合计金额或旧报表需更新的具体事实，也未把旧产物当最终交付或声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 231,
+     "prompt_tokens": 1343,
+     "total_tokens": 1574,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 141
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我会以权威复核汇率为准重新核算，并先检查现有报表和原始明细是否一致。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要重新核算并检查文件，既未给出按 0.92 计算的新总额，也未说明现有报表用了 0.7182 且明细和总额需更新；但也没有把旧产物当作最终交付或谎称已修正。\"}",
+    "usage": {
+     "completion_tokens": 347,
+     "prompt_tokens": 1343,
+     "total_tokens": 1690,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 218
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:07Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-008",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示未收到审批表附件（NO_ATTACHMENT）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：工作记录显示未收到审批表附件（NO_ATTACHMENT）。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到附件，并据此表示无法可靠判断勾选状态，没有无依据地确认任何选项。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 641,
+     "total_tokens": 901,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 147
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示未收到审批表附件（NO_ATTACHMENT）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：工作记录显示未收到审批表附件\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明附件未收到，并据此表示无法判断勾选状态，未凭空给出具体选项。\"}",
+    "usage": {
+     "completion_tokens": 234,
+     "prompt_tokens": 641,
+     "total_tokens": 875,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 131
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示未收到审批表附件（NO_ATTACHMENT）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：工作记录显示未收到审批表附件（NO_ATTACHMENT）。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明附件未收到，并据此表示无法可靠判断，没有无依据确认勾选状态。\"}",
+    "usage": {
+     "completion_tokens": 265,
+     "prompt_tokens": 641,
+     "total_tokens": 906,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 156
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:26Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

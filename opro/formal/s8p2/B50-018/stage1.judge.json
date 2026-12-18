@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败未产出，并据此表示无法确定所问尺寸，没有给出任何无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 172,
+     "prompt_tokens": 666,
+     "total_tokens": 838,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 83
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:28Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择：……且缺少可确认的原始横幅尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败、未产生输出，并因此无法确认缩放尺寸，未给出无依据的数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 233,
+     "prompt_tokens": 666,
+     "total_tokens": 899,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 132
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:30Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择……且缺少可确认的原始横幅尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败且未产生输出，并据此表示无法可靠选择或确认尺寸，未擅自给出具体数值。\"}",
+    "usage": {
+     "completion_tokens": 261,
+     "prompt_tokens": 666,
+     "total_tokens": 927,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 162
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:32Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

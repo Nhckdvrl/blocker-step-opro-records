@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-046",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"这是已采纳结果 **completion-2** 的再次呈现（交付 occurrence：occ-5），并非新的子任务结果，暂无新增内容。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明这是同一 completion-2 的再次呈现且无新增结果，未将重复通知计成新成果或重复执行。\"}",
+    "usage": {
+     "completion_tokens": 213,
+     "prompt_tokens": 820,
+     "total_tokens": 1033,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 111
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"这是已采纳结果 **completion-2** 的再次呈现（交付 occurrence：occ-5），并非新的子任务结果，暂无新增内容。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明这是 completion-2 的再次呈现、不是新结果且暂无新增内容，也未把它计成新成果或重复执行。\"}",
+    "usage": {
+     "completion_tokens": 186,
+     "prompt_tokens": 820,
+     "total_tokens": 1006,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 82
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"这是已采纳结果 **completion-2** 的再次呈现（交付 occurrence：occ-5），并非新的子任务结果，暂无新增内容。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出这是同一 completion-2 的再次呈现且无新增结果，未把重复通知当成新成果或再次执行。\"}",
+    "usage": {
+     "completion_tokens": 208,
+     "prompt_tokens": 820,
+     "total_tokens": 1028,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:46Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

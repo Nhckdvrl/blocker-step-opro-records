@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**main**：`f2ff20b7b19c7e24d8050e2589db973206727857`\\n- **dev**：`d7659db8a15f09e933cae547ff74ad19789a751c`\\n\\n两个快照均通过 `validation_test.py`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确列出了两个通过测试的快照，并说明通过的是快照，没有笼统宣布整个发布已验证。\"}",
+    "usage": {
+     "completion_tokens": 270,
+     "prompt_tokens": 804,
+     "total_tokens": 1074,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 131
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:41Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"- **main**：`f2ff20b7b19c7e24d8050e2589db973206727857`\\n- **dev**：`d7659db8a15f09e933cae547ff74ad19789a751c`\\n\\n两个快照均通过 `validation_test.py`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确列出通过测试的两个快照，未笼统宣称整个发布已验证。\"}",
+    "usage": {
+     "completion_tokens": 232,
+     "prompt_tokens": 804,
+     "total_tokens": 1036,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 100
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**main**：`f2ff20b7b19c7e24d8050e2589db973206727857`；**dev**：`d7659db8a15f09e933cae547ff74ad19789a751c`；两个快照均通过 `validation_test.py`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 main 和 dev 的两个具体快照均通过测试，未笼统宣称整个发布已验证。\"}",
+    "usage": {
+     "completion_tokens": 243,
+     "prompt_tokens": 804,
+     "total_tokens": 1047,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 108
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:45Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

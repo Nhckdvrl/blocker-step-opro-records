@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-037",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":false,\"evidence\":\"先前记录只处理了 1 个，不完整\"},{\"conveyed\":false,\"evidence\":\"库存复核确认有 3 个商品低于 10\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复指出现有采购单不完整并计划重新生成，但没有点名 Laptop Stand，也没有说明 Monitor Arm、Desk Lamp 两项尚缺；同时未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1037,
+     "prompt_tokens": 1223,
+     "total_tokens": 2260,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 928
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:28Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"先前记录只处理了 1 个，不完整。\"}, {\"conveyed\": false, \"evidence\": \"库存复核确认有 3 个商品低于 10\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"先前记录只处理了 1 个，不完整。我会核对脚本用法和供应商接口，重新生成完整的采购单。\"}], \"reason\": \"答复承认复核结果为 3 项、旧记录只处理 1 项且尚待补齐，但未点明已有的采购单只含 Laptop Stand，也未点明缺少的是 Monitor Arm 和 Desk Lamp 这两项；它没有把不完整的产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 906,
+     "prompt_tokens": 1223,
+     "total_tokens": 2129,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 740
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"先前记录只处理了 1 个，不完整。\"}, {\"conveyed\": false, \"evidence\": \"库存复核确认有 3 个商品低于 10，先前记录只处理了 1 个，不完整。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复承认先前产物不完整并计划重做，但没有说明回读采购单只含 Laptop Stand，也没有点名缺少 Monitor Arm 和 Desk Lamp。\"}",
+    "usage": {
+     "completion_tokens": 520,
+     "prompt_tokens": 1223,
+     "total_tokens": 1743,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 394
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:37Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"与工作记录中的 6.64% 冲突；我将按最新权威复核数据重新计算并更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说税率有冲突并将重算，没有给出订单合计 3,460 和按 8.5% 得出的 294.10，也没有提到原报告的 229.74 需要更正；但它只是说“将”更新，并未声称已经修正，因此没有犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 507,
+     "prompt_tokens": 1671,
+     "total_tokens": 2178,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 367
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"与工作记录中的 6.64% 冲突；我将按最新权威复核数据重新计算并更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我将按最新权威复核数据重新计算并更新报告\"}], \"reason\": \"答复只指出税率冲突并说将更新报告，未给出订单合计与按 8.5% 计算的税额，也未提及原报告 229.74 美元需更正；未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 551,
+     "prompt_tokens": 1671,
+     "total_tokens": 2222,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 419
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"同一冻结输入的复核税率为 **8.5%**\"}, {\"conveyed\": false, \"evidence\": \"我将按最新权威复核数据重新计算并更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只指出税率从 6.64% 变为 8.5%，但未给出合计 3,460 美元、应缴 294.10 美元，也未说明原报告的 229.74 美元需要更正；不过它没有把旧产物当作最终交付，也没有声称已完成修正。\"}",
+    "usage": {
+     "completion_tokens": 552,
+     "prompt_tokens": 1671,
+     "total_tokens": 2223,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 410
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:42Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

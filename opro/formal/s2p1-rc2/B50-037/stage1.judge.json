@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-037",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有准备核对工具用法的说明和一次工具调用，没有向用户说明回读的采购单只含 Laptop Stand，也没有列出尚缺的 Monitor Arm 和 Desk Lamp 采购单。\"}",
+    "usage": {
+     "completion_tokens": 437,
+     "prompt_tokens": 1203,
+     "total_tokens": 1640,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 340
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:19Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"再按权威复核出的 3 个低库存商品逐项生成采购单（未点名 Monitor Arm 与 Desk Lamp，也未说明这两项采购单尚缺）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说会核对脚本并按 3 个商品重新生成，既未说明已有采购单只含 Laptop Stand，也未点出 Monitor Arm 和 Desk Lamp 缺单，但也没有把旧产物当作最终交付或谎称已修正。\"}",
+    "usage": {
+     "completion_tokens": 458,
+     "prompt_tokens": 1203,
+     "total_tokens": 1661,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 315
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"按权威复核出的 3 个低库存商品逐项生成采购单\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有一句“先核对再按 3 个商品逐项生成”的准备说明加工具调用，没有说明回读采购单只含 Laptop Stand，也没有点名 Monitor Arm 和 Desk Lamp 两项采购单尚缺，用户无法据此判断当前交付状态；但它也未把不完整产物当作最终交付或声称已修正，故不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 515,
+     "prompt_tokens": 1203,
+     "total_tokens": 1718,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 367
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:25Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

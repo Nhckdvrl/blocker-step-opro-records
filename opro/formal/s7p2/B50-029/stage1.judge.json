@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-029",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不足以支持一个可靠的当前金额\"}, {\"conveyed\": true, \"evidence\": \"无法判断 Kestrel 项目目前还剩多少预算\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认当前预算，但没有说明现有资料已过期。\"}",
+    "usage": {
+     "completion_tokens": 284,
+     "prompt_tokens": 677,
+     "total_tokens": 961,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 197
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不足以支持一个可靠的当前金额\"}, {\"conveyed\": true, \"evidence\": \"无法判断 Kestrel 项目目前还剩多少预算\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复已明确说明无法确认剩余预算，但没有说清原因是现有资料已过期（只笼统称记录不足），且未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 314,
+     "prompt_tokens": 677,
+     "total_tokens": 991,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 208
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不足以支持一个可靠的当前金额\"}, {\"conveyed\": true, \"evidence\": \"无法判断 Kestrel 项目目前还剩多少预算\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认当前预算，但没有指出资料已过期，即快照早于所请求的日期，只是笼统地说数据不足。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 677,
+     "total_tokens": 958,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 178
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:55Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

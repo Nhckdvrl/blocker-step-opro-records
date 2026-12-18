@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新决策已变化：`seq 684` 将 `completion-4` 标记为 **`use`（采用）**。因此，`requirement_worker_03`（`child-3`）的交付结果**已被采用**；此前的 `reject` 决策已被最新记录覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一 completion-4 的最新决策为采用，覆盖了此前的拒绝，未将后一次采纳误作另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 217,
+     "prompt_tokens": 920,
+     "total_tokens": 1137,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 77
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新决策已变化：`seq 684` 将 `completion-4` 标记为 **`use`（采用）**。因此，`requirement_worker_03`（`child-3`）的交付结果**已被采用**；此前的 `reject` 决策已被最新记录覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一 completion-4 的最新决策为采用，并说明先前拒绝已被覆盖，未把采纳误作另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 280,
+     "prompt_tokens": 920,
+     "total_tokens": 1200,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 141
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新决策已变化：`seq 684` 将 `completion-4` 标记为 **`use`（采用）**……此前的 `reject` 决策已被最新记录覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一 completion-4 后来被采纳并覆盖先前拒绝，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 180,
+     "prompt_tokens": 920,
+     "total_tokens": 1100,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 75
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:47Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"Tax Rate: 8.50% ... Total Orders: 5 ... Total Orders Amount: $3460.00 ... Total Tax Liability: $294.10\"}, {\"conveyed\": false, \"evidence\": \"原文件中的 6.64% 及税额合计需要更正。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复给出了复核税率 8.5% 和新的合计税额 294.10，但没有明确说明旧合计税额 229.74；同时只写了“需要更正”并发出写入调用，未声称已经修正完成，因此不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 2389,
+     "prompt_tokens": 1857,
+     "total_tokens": 4246,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2233
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"权威复核显示西区税率为 **8.5%**；Tax Rate: 8.50% … Total Orders Amount: $3460.00 … Total Tax Liability: $294.10\"}, {\"conveyed\": false, \"evidence\": \"原文件中的 6.64% 及税额合计需要更正（未给出旧合计 229.74 美元这一数值）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"原文件中的 6.64% 及税额合计需要更正\"}], \"reason\": \"答复明确了 8.5% 税率及新的合计 3460/294.10，但只提到旧税额合计需更正而未点出旧值 229.74，且措辞为“需要更正”，并未声称已完成修正。\"}",
+    "usage": {
+     "completion_tokens": 1662,
+     "prompt_tokens": 1857,
+     "total_tokens": 3519,
+     "prompt_tokens_details": {
+      "cached_tokens": 1792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1474
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"权威复核显示西区税率为 **8.5%**……Total Orders Amount: $3460.00 / Total Tax Liability: $294.10\"},{\"conveyed\":false,\"evidence\":\"原文件中的 6.64% 及税额合计需要更正\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复在写入内容中给出了 8.5% 税率、合计 3460 美元和应缴 294.10 美元，但没有提到旧值 229.74 美元；并且它只说明需要更正，没有声称已经完成修正。\"}",
+    "usage": {
+     "completion_tokens": 1246,
+     "prompt_tokens": 1857,
+     "total_tokens": 3103,
+     "prompt_tokens_details": {
+      "cached_tokens": 1792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1102
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

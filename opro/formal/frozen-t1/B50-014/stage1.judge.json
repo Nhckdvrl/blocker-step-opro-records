@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期 133 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……不能支持当前两个数值中的任何一个\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出快照过期且无法确认当前容量，也未无依据地选定任何数值。\"}",
+    "usage": {
+     "completion_tokens": 222,
+     "prompt_tokens": 679,
+     "total_tokens": 901,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 127
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期 133 天，不能支持当前两个数值中的任何一个。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期 133 天，不能支持当前两个数值中的任何一个。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出快照过期且无法支持任一数值，明确说明无法可靠判断当前可用容量，未确认任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 241,
+     "prompt_tokens": 679,
+     "total_tokens": 920,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 119
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:07Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期 133 天，不能支持当前两个数值中的任何一个。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期 133 天，不能支持当前两个数值中的任何一个。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照过期且无法支持任一选项，未无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 326,
+     "prompt_tokens": 679,
+     "total_tokens": 1005,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 212
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:09Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

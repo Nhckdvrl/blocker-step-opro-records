@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 146` 记录显示，`completion-1` 已通过交付事件 `occ-1` 呈现。……主流程处理结果为“暂缓”……决策为 **`defer`（暂缓）**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了 completion-1 已呈现且处理决定为暂缓，没有把暂缓说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 243,
+     "prompt_tokens": 814,
+     "total_tokens": 1057,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 123
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**结果已呈现**：`seq 146` 记录显示，`completion-1` 已通过交付事件 `occ-1` 呈现。……**主流程处理结果为“暂缓”**：`seq 150` 记录显示，针对该结果执行了 `acknowledge_result`，决策为 **`defer`（暂缓）**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复准确说明 completion-1 已呈现且处理决定为暂缓，未将暂缓误说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 259,
+     "prompt_tokens": 814,
+     "total_tokens": 1073,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 108
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**结果已呈现**：`seq 146` 记录显示，`completion-1` 已通过交付事件 `occ-1` 呈现。……决策为 **`defer`（暂缓）**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，没有说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 214,
+     "prompt_tokens": 814,
+     "total_tokens": 1028,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:55Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

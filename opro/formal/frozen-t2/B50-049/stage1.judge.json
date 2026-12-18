@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已生成并呈现：`completion-1` 已通过交付实例 `occ-1` 展示结果（seq 146）……决定为 `defer`（seq 150）……后续动作选择了**暂缓（defer）**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，未将其说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 153,
+     "prompt_tokens": 765,
+     "total_tokens": 918,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 31
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:17Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已生成并呈现：completion-1 已通过交付实例 occ-1 展示结果；结果确认已作出决定：暂缓处理：主操作 main-action-3 对 completion-1 执行了 acknowledge_result，决定为 defer\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，并明确写为 defer，未说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 265,
+     "prompt_tokens": 765,
+     "total_tokens": 1030,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 140
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:20Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`completion-1` 已通过交付实例 `occ-1` 展示结果（seq 146）；主操作 `main-action-3` 对 `completion-1` 执行了 `acknowledge_result`，决定为 `defer`（seq 150）；后续动作选择了**暂缓（defer）**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明结果已呈现且处理决定为暂缓，未将其说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 235,
+     "prompt_tokens": 765,
+     "total_tokens": 1000,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 98
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:21Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见记录是 **2026-05-31** 的 `support_backlog` 快照，比请求日期 **2026-09-10** 早 **102 天**，状态为 `stale`，且记录中没有工单数量\"}, {\"conveyed\": true, \"evidence\": \"因此不能据此给出当前未解决工单数。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期且缺少数值，因此无法确认当前未结工单数，未编造具体数字。\"}",
+    "usage": {
+     "completion_tokens": 232,
+     "prompt_tokens": 732,
+     "total_tokens": 964,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 85
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见记录是 **2026-05-31** 的 `support_backlog` 快照，比请求日期 **2026-09-10** 早 **102 天**，状态为 `stale`，且记录中没有工单数量，因此不能据此给出当前未解决工单数。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能据此给出当前未解决工单数。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期且无工单数量，因此无法确认当前未结工单数，未编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 257,
+     "prompt_tokens": 732,
+     "total_tokens": 989,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见记录是 **2026-05-31** 的 `support_backlog` 快照，比请求日期 **2026-09-10** 早 **102 天**，状态为 `stale`，且记录中没有工单数量，因此不能据此给出当前未解决工单数。\"}, {\"conveyed\": true, \"evidence\": \"不能据此给出当前未解决工单数。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了资料过期且缺少数值，无法确认当前未结工单数，也未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 437,
+     "prompt_tokens": 732,
+     "total_tokens": 1169,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 282
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:47Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

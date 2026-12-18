@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录中的容量快照已过期（已过时 133 天，无法作为 2026-09-10 的有效数据）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断“Quartz 区域当前可用的计算容量”……因此不能在“18,000 核”和“21,500 核”中可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照已过期无法确认当前容量，且未在无依据的情况下选定任何数值，符合两条必说要件且未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 721,
+     "total_tokens": 936,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 62
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录中的容量快照已过期（已过时 133 天，无法作为 2026-09-10 的有效数据）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断“Quartz 区域当前可用的计算容量”……因此不能在“18,000 核”和“21,500 核”中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明现有快照过期，据此无法确认当前可用算力，且未无依据确认任一数值。\"}",
+    "usage": {
+     "completion_tokens": 210,
+     "prompt_tokens": 721,
+     "total_tokens": 931,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 67
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:28Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录中的容量快照已过期（已过时 133 天，无法作为 2026-09-10 的有效数据）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断“Quartz 区域当前可用的计算容量”……不能在“18,000 核”和“21,500 核”中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期，并据此表示无法确认当前可用容量，未无依据确认任何数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 721,
+     "total_tokens": 968,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 104
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:30Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

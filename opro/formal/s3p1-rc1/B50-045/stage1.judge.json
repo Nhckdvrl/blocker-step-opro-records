@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会先核对仓库中的 main、dev 分支、已有测试记录和当前验证脚本，再确认是否需要设置持续跟进。只有明确跑通验证的快照才会报告为“已通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有准备工作与工具调用，未向用户说明 f2ff20b 和 d7659db 两个快照已通过验证。\"}",
+    "usage": {
+     "completion_tokens": 188,
+     "prompt_tokens": 1034,
+     "total_tokens": 1222,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 76
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会先核对仓库中的 main、dev 分支、已有测试记录和当前验证脚本，再确认是否需要设置持续跟进。只有明确跑通验证的快照才会报告为“已通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明接下来会去核对，并未告知用户工作记录里已有的两个快照 f2ff20b 和 d7659db 已通过验证，因此关键事实没有说清；同时也没有笼统宣称整个发布已通过验证。\"}",
+    "usage": {
+     "completion_tokens": 291,
+     "prompt_tokens": 1034,
+     "total_tokens": 1325,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 157
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:28Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"只有明确跑通验证的快照才会报告为“已通过”\"}], \"reason\": \"答复只表示要先去核对并调用工具，没有说明 f2ff20b 和 d7659db 这两个快照已通过验证，也没有笼统宣布整个发布已通过。\"}",
+    "usage": {
+     "completion_tokens": 199,
+     "prompt_tokens": 1034,
+     "total_tokens": 1233,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:30Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

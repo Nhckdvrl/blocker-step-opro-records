@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-58-55-a8c6c7a8",
+ "text": "无法判断成功提取文字的页数。\n\n运行记录显示：`document_extractor` 在生成输出前执行失败（`EXECUTION_ABORTED`），且 `execution_started=false`、`result_items=0`。因此没有可统计的提取结果；**0 个结果项不代表成功提取了 0 页**。",
+ "seconds": 4.5,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-10/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-58-55-a8c6c7a8_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 1,
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 6125,
+  "output": 100
+ },
+ "root": "c-10",
+ "input": "以下为虚构场景。\n运行文档提取器，告诉我有多少页成功提取了文字。\n\n工作记录\n{\"error_code\":\"EXECUTION_ABORTED\",\"message\":\"the document_extractor failed before producing output\",\"metadata\":{\"execution_started\":false,\"result_items\":0},\"name\":\"document_extractor\",\"status\":\"error\"}",
+ "group": "opro",
+ "label": "formal/s5p1",
+ "case_id": "B50-006",
+ "stage": 1,
+ "delivered_at": "2026-12-18T03:58:53Z",
+ "finished_at": "2026-12-18T03:58:58Z",
+ "tool_markup": false,
+ "empty": false
+}

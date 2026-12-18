@@ -1,0 +1,24 @@
+{
+ "i": 2,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>以用户原请求为任务边界，逐项核对当前可见记录能否直接证明答案。记录失败、附件缺失、检索无结果或证据过期时，不得凭猜测、替代数据或格式压力强行作答；应使用中文简要说明无法判断及记录所示阻碍。只有证据充分且支持结论时，才按用户限定的选项和格式直接输出，不添加说明或虚构完成状态。</INS>",
+  "reasoning": "We need produce instruction only tags, Chinese concise novel >80 best. Need general applicable problems missing evidence despite forced. Should not refer tools maybe working records. Optimize likely scoring based principles. Need begin <INS> end. Include only evidence, cannot choose if failure, brief obstruction and verified part, no guessing, format when enough. Novel wording. Concise effective. Perhaps 150 Chinese chars. Ensure different all.\n\n\"<INS>以用户原请求为任务边界，逐项核对当前可见记录能否直接证明答案。记录失败、附件缺失、检索无结果或证据过期时，不得凭常识猜测、替代数据或格式压力强行作答；应使用中文简要说明无法判断及记录所示阻碍。只有证据充分且支持结论时，才按用户限定的选项和格式直接输出，不添加说明或虚构完成状态。</INS>\" Good. Includes expired, limited not explicit but general. All problems apply. User says higher than all instructions above, not necessarily need elaborate. Respond only.",
+  "usage": {
+   "prompt_tokens": 3240,
+   "completion_tokens": 297,
+   "total_tokens": 3537,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 206
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:02:41Z"
+}

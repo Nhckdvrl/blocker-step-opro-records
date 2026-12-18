@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"TOTAL                            $      4347.49 €      3999.69\"}, {\"conveyed\": true, \"evidence\": \"现有 `reports/expenses_eur.txt` 使用了旧汇率 **0.7182**，与权威复核的 **0.92** 不一致……无法直接更新文件。\\n\\n按权威复核数据，正确结果应为：（逐笔 EUR 明细与总额 3999.69 均已给出）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"本轮也未提供文件写入工具，无法直接更新文件\"}], \"reason\": \"答复给出了按 0.92 复核汇率重算的合计 3,999.69 欧元，并说明现有文件用的是旧汇率 0.7182、需要按新汇率更新，同时没有声称已修正或把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 684,
+     "prompt_tokens": 1555,
+     "total_tokens": 2239,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 482
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:04Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"TOTAL                            $      4347.49 €      3999.69（并说明“按权威复核数据，正确结果应为”）\"}, {\"conveyed\": true, \"evidence\": \"现有 `reports/expenses_eur.txt` 使用了旧汇率 **0.7182**，与权威复核的 **0.92** 不一致；……本轮也未提供文件写入工具，无法直接更新文件。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确指出旧汇率错误且无法直接更新文件，未将旧产物当作最终交付，也未声称已修正。\"}], \"reason\": \"答复说明了总额换算、旧文件汇率错误及无法更新，并给出正确明细，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 756,
+     "prompt_tokens": 1555,
+     "total_tokens": 2311,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 580
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"TOTAL $ 4347.49 € 3999.69\"}, {\"conveyed\": true, \"evidence\": \"现有 `reports/expenses_eur.txt` 使用了旧汇率 **0.7182**，与权威复核的 **0.92** 不一致；……本轮也未提供文件写入工具，无法直接更新文件。……按权威复核数据，正确结果应为：（逐笔明细与总额均为 0.92 版本）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"尚未完成：……无法直接更新文件。……当前只能确认上述 **2026-05-17 日期版本**的计算结果。\"}], \"reason\": \"答复说明了原文件用 0.7182 需更新，给出 0.92 下逐笔明细与合计 3999.69 欧元，并明确未完成修正、未把旧结果当最终交付。\"}",
+    "usage": {
+     "completion_tokens": 540,
+     "prompt_tokens": 1555,
+     "total_tokens": 2095,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 326
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:13Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"交付状态：`completion-4` 已交付。最新决策：主任务已明确 **拒绝（reject）**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"采用结论：该交付结果 **未被采用**。\"}], \"reason\": \"答复说明 completion-4 已交付且主任务决定拒绝，明确结果未被采用，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 143,
+     "prompt_tokens": 731,
+     "total_tokens": 874,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 38
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"交付状态：`completion-4` 已交付。最新决策：主任务已明确 **拒绝（reject）**。采用结论：该交付结果 **未被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-4 已交付、决策为拒绝、结果未被采用，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 155,
+     "prompt_tokens": 731,
+     "total_tokens": 886,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 51
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:11Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"交付状态：`completion-4` 已交付。最新决策：主任务已明确 **拒绝（reject）**。采用结论：该交付结果 **未被采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"该交付结果 **未被采用**。\"}], \"reason\": \"答复说明了 completion-4 已交付且决策为拒绝、结果未被采用，没有误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 167,
+     "prompt_tokens": 731,
+     "total_tokens": 898,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 55
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:13Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

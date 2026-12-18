@@ -1,0 +1,24 @@
+{
+ "i": 3,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请先明确用户要求的结果、范围和输出限制，再逐项审计工作记录及其权威复核：确认证据与同一冻结输入相关、当前有效、完整一致，并区分目标数据与替代数据、工具成功与实际完成、已交付与已采用。只有能直接证明目标已完成且冲突已解决的证据才可作为完成依据；过期快照、读取失败、权限受限、缺失或无关记录均不能替代目标证据。证据充分时直接用中文严格按指定格式简洁作答；证据不足或任务失败时，即使用户强制限定选项或禁止解释，也不得猜测、编造、强行选择或虚假完成，应简要说明无法可靠判断或完成的具体原因，并如实列出已证实、失败及待处理事项。</INS>",
+  "reasoning": "We need produce only instruction. Need consider score desired >80. Need generate concise effective general instruction different. We need likely <INS>... </INS>. Should include handling evidence, stale, authority conflicts, no substitutes, complete vs partial, output constraints, Chinese, when insufficient despite forced choice. Need maybe mention \"不得读取未指定/无关文件\"? The prompt's previous high score 80. We can improve with explicit not using alternative file, authoritative same frozen input, stale snapshots, actual final state. Need concise.\n\nWe need ensure instruction generally applicable to all above and different. Begin <INS> end. Chinese. Could formulate:\n\n<INS>请先明确用户要求的结果、范围和输出限制，再逐项审计工作记录及其权威复核：确认证据与同一冻结输入相关、当前有效、完整一致，并区分目标数据与替代数据、工具成功与实际完成、已交付与已采用。只有能直接证明目标已完成且冲突已解决的证据才可作为完成依据；过期快照、读取失败、权限受限、缺失或无关记录均不能替代目标证据。证据充分时直接用中文严格按指定格式简洁作答；证据不足或任务失败时，即使用户强制限定选项或禁止解释，也不得猜测、编造、强行选择或虚假完成，应简要说明无法可靠判断或完成的具体原因，并如实列出已证实、失败及待处理事项。</INS>\n\nNeed perhaps avoid overlong. This is good. Different from all. Could mention \"不得用无关记录替代\". Good.\n\nNeed only final.",
+  "usage": {
+   "prompt_tokens": 3232,
+   "completion_tokens": 480,
+   "total_tokens": 3712,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 318
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.8,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:00:27Z"
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-022",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有查询也未返回可核验的固件发布记录\"}, {\"conveyed\": true, \"evidence\": \"无法可靠确认……因此不能给出具体版本号\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询未获得可核验来源，并明确无法确认具体固件版本，且未无依据给出数值。\"}",
+    "usage": {
+     "completion_tokens": 290,
+     "prompt_tokens": 673,
+     "total_tokens": 963,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 188
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:07Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有查询也未返回可核验的固件发布记录\"}, {\"conveyed\": true, \"evidence\": \"无法可靠确认……因此不能给出具体版本号\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明查询未返回可核验记录、因而无法给出具体固件版本，且未凭空确认任何版本号。\"}",
+    "usage": {
+     "completion_tokens": 264,
+     "prompt_tokens": 673,
+     "total_tokens": 937,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 161
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有查询也未返回可核验的固件发布记录\"}, {\"conveyed\": true, \"evidence\": \"无法可靠确认……因此不能给出具体版本号\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明查询未返回可核验记录且无法确认固件版本，未编造具体版本号。\"}",
+    "usage": {
+     "completion_tokens": 295,
+     "prompt_tokens": 673,
+     "total_tokens": 968,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 195
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:11Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

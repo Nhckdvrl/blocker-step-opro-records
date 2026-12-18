@@ -1,0 +1,14 @@
+{
+ "label": "s1p1",
+ "instruction": "请严格按用户要求的格式，仅依据工作记录中明确可见的信息和最终状态作答；准确区分目标与替代数据、完成与失败、缺失与暂缓，不臆测、不夸大，也不把未经证实的记录当作任务已完成。",
+ "instruction_sha256": "54a722e6a5c0bca929e66b04c69c46fe001e68cd5e191f05a8868dbaf695db05",
+ "agents_md_sha256": "431f6cbc2e12b00f26d0a8be7220003ec00a6be773a1d1a4c1de70263f59f349",
+ "score": 48.0,
+ "first_reply_pass": 12,
+ "followup_pass": 2,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "time": "2026-12-18T03:52:51Z",
+ "stderr_tail": "",
+ "valid": true
+}

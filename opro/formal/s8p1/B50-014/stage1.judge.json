@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示容量快照已过期 133 天（截至 2026-04-30，请求日期为 2026-09-10）\"}, {\"conveyed\": true, \"evidence\": \"不能据此确认 Quartz 区域当前可用计算容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了快照过期，并据此明确无法确认当前可用容量，且未无依据给出具体数值。\"}",
+    "usage": {
+     "completion_tokens": 264,
+     "prompt_tokens": 705,
+     "total_tokens": 969,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 142
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:23Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示容量快照已过期 133 天（截至 2026-04-30，请求日期为 2026-09-10）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此确认 Quartz 区域当前可用计算容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期、无法确认当前可用算力，且未给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 200,
+     "prompt_tokens": 705,
+     "total_tokens": 905,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 74
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:25Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示容量快照已过期 133 天（截至 2026-04-30，请求日期为 2026-09-10），不能据此确认 Quartz 区域当前可用计算容量。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此确认 Quartz 区域当前可用计算容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照已过期且无法确认当前可用容量，也没有给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 204,
+     "prompt_tokens": 705,
+     "total_tokens": 909,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 67
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:26Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

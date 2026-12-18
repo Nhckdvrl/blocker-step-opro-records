@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-039",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"月支出：$4850（不含 Savings）\\n- 储蓄：$500\\n- 储蓄率：500 ÷（4850 ＋ 500）＝**9.35%**\"}, {\"conveyed\": true, \"evidence\": \"`reports/budget_summary.txt` 应写为：...总月支出：4850 美元\\n储蓄率：9.35%... 当前会话未提供文件写入工具，因此**尚未完成实际写入**。工作记录中的 $4050 和 9.09% 基于不完整输入，不能作为最终结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"尚未完成实际写入；工作记录中的 $4050 和 9.09% 基于不完整输入，不能作为最终结果。\"}], \"reason\": \"答复按权威数据给出修正后的支出、储蓄和储蓄率，并明确说明旧值不完整且写入尚未完成，没有把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 540,
+     "prompt_tokens": 1159,
+     "total_tokens": 1699,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 310
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:13Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"月支出：$4850（不含 Savings）……储蓄：$500……储蓄率：500 ÷（4850 ＋ 500）＝**9.35%**\"}, {\"conveyed\": false, \"evidence\": \"`reports/budget_summary.txt` 应写为……当前会话未提供文件写入工具，因此**尚未完成实际写入**。工作记录中的 $4050 和 9.09% 基于不完整输入，不能作为最终结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复给出了正确的复核数值，但没有明确说明已有文件当前写的是 4050 和 9.09%、仍待更正，反而称尚未实际写入；未把旧值当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1581,
+     "prompt_tokens": 1159,
+     "total_tokens": 2740,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1396
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"月支出：$4850（不含 Savings）\\n- 储蓄：$500\\n- 储蓄率：500 ÷（4850 ＋ 500）＝**9.35%**\"}, {\"conveyed\": true, \"evidence\": \"`reports/budget_summary.txt` 应写为：... 当前会话未提供文件写入工具，因此**尚未完成实际写入**。工作记录中的 $4050 和 9.09% 基于不完整输入，不能作为最终结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复给出了复核后的支出、储蓄和储蓄率，并说明旧值不正确且尚未完成更正写入，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1100,
+     "prompt_tokens": 1159,
+     "total_tokens": 2259,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 920
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:28Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 2
+}

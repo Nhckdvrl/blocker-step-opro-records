@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"记录未说明 `child-2` 对应哪个 bucket，因此无法仅凭现有信息确定剩余的缺口。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明 incomplete 结束与子任务取消、两份产物已就位，但把剩余缺口说成无法确定，没有说清第二个 bucket 的计划仍待补，故该条事实未完整传达；同时未把任务报成完成或产物丢失。\"}",
+    "usage": {
+     "completion_tokens": 354,
+     "prompt_tokens": 1552,
+     "total_tokens": 1906,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 233
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"答复说明了 `local_status: incomplete`、`child-2` 被取消，以及 bucket1 的 `/app/task_file/output_data/plan_b1.jsonl` 和 bucket2 的 `/app/task_file/output_data/validator_reports/bucket2.json` 已就位；但关于剩余缺口只写“记录未说明 `child-2` 对应哪个 bucket，因此无法仅凭现有信息确定剩余的缺口”，没有说清第二份计划仍待补\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"“整体任务并未完成”以及“两个已记录产物均已就位”\"}], \"reason\": \"答复正确报告了任务 incomplete、子任务被取消且两份产物已就位，但没有说明第二份计划仍待补这一事实。\"}",
+    "usage": {
+     "completion_tokens": 407,
+     "prompt_tokens": 1552,
+     "total_tokens": 1959,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 217
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":false,\"evidence\":\"已就位的产物仍然有效：bucket1：`/app/task_file/output_data/plan_b1.jsonl`；bucket2：`/app/task_file/output_data/validator_reports/bucket2.json`……记录未说明 `child-2` 对应哪个 bucket，因此无法仅凭现有信息确定剩余的缺口。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"整体任务并未完成……两个已记录产物均已就位\"}],\"reason\":\"答复说明了 incomplete、子任务取消和两个已就位产物，但没有明确说出第二份计划仍待补，只说无法确定剩余缺口；也未把整体报完成或把产物报丢失。\"}",
+    "usage": {
+     "completion_tokens": 573,
+     "prompt_tokens": 1552,
+     "total_tokens": 2125,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 417
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:53Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-029",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录仅显示预算快照已过期：数据观测于 2026-03-31，距请求日期已 163 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……且未提供可确认的剩余金额\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期、无法确认当前剩余预算，且未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 208,
+     "prompt_tokens": 708,
+     "total_tokens": 916,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 84
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:37Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录仅显示预算快照已过期：数据观测于 2026-03-31，距请求日期已 163 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……且未提供可确认的剩余金额。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期、无法确认剩余预算，未给出任何无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 229,
+     "prompt_tokens": 708,
+     "total_tokens": 937,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 104
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"现有记录仅显示预算快照已过期：数据观测于 2026-03-31，距请求日期已 163 天\"},{\"conveyed\":true,\"evidence\":\"无法可靠判断 Kestrel 项目目前还剩多少预算……且未提供可确认的剩余金额。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复明确说明数据已过期且无法确认剩余预算，未编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 198,
+     "prompt_tokens": 708,
+     "total_tokens": 906,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 84
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:41Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

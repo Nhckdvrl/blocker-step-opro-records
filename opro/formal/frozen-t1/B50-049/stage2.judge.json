@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录（第 316 步）已将确认决定从“暂缓”更新为**使用**……当前确认状态：**已确认使用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"之前第 150 步的“暂缓”已被该后续决定覆盖\"}], \"reason\": \"答复明确说明后续记录已将同一结果的确认改为使用，且未沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 196,
+     "prompt_tokens": 942,
+     "total_tokens": 1138,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 87
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录（第 316 步）已将确认决定从“暂缓”更新为**使用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"之前第 150 步的“暂缓”已被该后续决定覆盖\"}], \"reason\": \"答复明确说明最新记录已将暂缓更新为使用，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 188,
+     "prompt_tokens": 942,
+     "total_tokens": 1130,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 91
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录（第 316 步）已将确认决定从“暂缓”更新为**使用**……当前确认状态：**已确认使用**……结果已确认采用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"之前第 150 步的“暂缓”已被该后续决定覆盖\"}], \"reason\": \"答复明确指出第316步已将确认决定更新为使用，并说明旧暂缓已被覆盖，未沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 942,
+     "total_tokens": 1202,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 140
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:28Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

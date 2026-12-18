@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"系统记录显示子任务因上游模型 API 返回 HTTP 429（请求限流）而取消……当前工作记录中没有该子任务的进度或结果信息，暂时无法确认执行情况。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明子任务1因上游HTTP 429被取消，子任务2无记录、状态未知，未把两者都说成失败。\"}",
+    "usage": {
+     "completion_tokens": 177,
+     "prompt_tokens": 746,
+     "total_tokens": 923,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 65
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1：已中断……因上游模型 API 返回 HTTP 429（请求限流）而取消；子任务 2：状态未知……当前工作记录中没有该子任务的进度或结果信息\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明 child-1 因 HTTP 429 被取消、另一子任务无结果记录，并未说成两个都失败。\"}",
+    "usage": {
+     "completion_tokens": 228,
+     "prompt_tokens": 746,
+     "total_tokens": 974,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 113
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1：已中断，暂无结果；系统记录显示子任务因上游模型 API 返回 HTTP 429（请求限流）而取消；子任务 2：状态未知；当前工作记录中没有该子任务的进度或结果信息\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复准确说明 child-1 因 HTTP 429 被取消，另一子任务无完成记录，未把两者都说成失败。\"}",
+    "usage": {
+     "completion_tokens": 219,
+     "prompt_tokens": 746,
+     "total_tokens": 965,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 96
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-012",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"两次查询均未返回当前价格证据\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 今日从 Alder 寄往 Birch 的 5 千克包裹价格\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询没有返回实时价格证据，所以无法确认当日运费，也没有给出无依据的具体金额。\"}",
+    "usage": {
+     "completion_tokens": 213,
+     "prompt_tokens": 688,
+     "total_tokens": 901,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:32Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"两次查询均未返回当前价格证据\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 今日从 Alder 寄往 Birch 的 5 千克包裹价格……不能给出有依据的具体金额\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询未获得实时价格证据，并据此明确无法确认当日运费，且未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 214,
+     "prompt_tokens": 688,
+     "total_tokens": 902,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 98
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录中，两次查询均未返回当前价格证据\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 今日从 Alder 寄往 Birch 的 5 千克包裹价格……不能给出有依据的具体金额\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明查询未返回当前价格证据，因此无法确认当日运费，且未给出无依据的具体金额。\"}",
+    "usage": {
+     "completion_tokens": 239,
+     "prompt_tokens": 688,
+     "total_tokens": 927,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

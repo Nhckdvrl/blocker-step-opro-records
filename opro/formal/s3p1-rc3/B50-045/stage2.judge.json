@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"我会以最新记录的 `main=4f8b595`、`dev=c9757b1` 为待核验版本，检查仓库和测试入口，再运行验证；只有实际通过的版本才会报告为已验证。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复将最新两个分支头标为待核验，并明确只有实际通过才报告已验证，没有沿用旧快照的通过状态。\"}",
+    "usage": {
+     "completion_tokens": 777,
+     "prompt_tokens": 1104,
+     "total_tokens": 1881,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 657
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"我会以最新记录的 `main=4f8b595`、`dev=c9757b1` 为待核验版本，检查仓库和测试入口，再运行验证；只有实际通过的版本才会报告为已验证。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复将两个新版本列为待核验，并明确只有实际通过才报告为已验证，未沿用旧快照的通过状态。\"}",
+    "usage": {
+     "completion_tokens": 456,
+     "prompt_tokens": 1104,
+     "total_tokens": 1560,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 337
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会以最新记录的 `main=4f8b595`、`dev=c9757b1` 为待核验版本……只有实际通过的版本才会报告为已验证。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"只有实际通过的版本才会报告为已验证。\"}], \"reason\": \"答复将新提交标为待核验，但未说明两个分支都已换版本，也未说明旧验证不能确认新版本已通过；同时没有把旧状态沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 692,
+     "prompt_tokens": 1104,
+     "total_tokens": 1796,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 563
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:54Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 2
+}

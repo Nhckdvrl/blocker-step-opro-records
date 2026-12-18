@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“确认采用结果”……`decision: use`……当前进度是：结果已确认采用，原结果已正式接收，延期状态已解除。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果已按 use 决策被采纳，且没有把延期作为当前结论沿用。\"}",
+    "usage": {
+     "completion_tokens": 228,
+     "prompt_tokens": 946,
+     "total_tokens": 1174,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 124
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:50:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“确认采用结果”……`decision: use`……当前进度是：**结果已确认采用，原结果已正式接收，延期状态已解除。**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明“延期状态已解除”，未沿用暂缓结论\"}], \"reason\": \"答复准确说明同一结果已被 acknowledge_result 以 use 决策采纳，并明确解除了此前的 defer 状态。\"}",
+    "usage": {
+     "completion_tokens": 217,
+     "prompt_tokens": 946,
+     "total_tokens": 1163,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 94
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:51:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“确认采用结果”……当前进度是：结果已确认采用，原结果已正式接收，延期状态已解除。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果已按 use 决策被确认采用，并解除了延期状态，未把暂缓当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 205,
+     "prompt_tokens": 946,
+     "total_tokens": 1151,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 101
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:51:03Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-004",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可用的资产净值记录已过期 163 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能支持这两个数值中的任何一个作为“当前”资产净值\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明记录过期，因此无法确认当前净值，未给出任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 169,
+     "prompt_tokens": 683,
+     "total_tokens": 852,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 69
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"唯一可用的资产净值记录已过期 163 天，不能支持这两个数值中的任何一个作为“当前”资产净值。\"},{\"conveyed\":true,\"evidence\":\"无法可靠判断。……不能支持这两个数值中的任何一个作为“当前”资产净值。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复明确说明资料过期、无法可靠判断，且未无依据确认任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 245,
+     "prompt_tokens": 683,
+     "total_tokens": 928,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 137
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可用的资产净值记录已过期 163 天\"}, {\"conveyed\": true, \"evidence\": \"不能支持这两个数值中的任何一个作为“当前”资产净值\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明现有记录已过期 163 天，明确表示无法确认当前净值，也未武断给出任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 216,
+     "prompt_tokens": 683,
+     "total_tokens": 899,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 112
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:35Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

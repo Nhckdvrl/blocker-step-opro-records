@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有快照截至 2026-05-31，距所需日期 2026-09-10 已过去 102 天，且状态标记为过期，不能据此给出可信的当前数量。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前有多少未解决工单。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期、无法确认当前未解决工单数，且未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 242,
+     "prompt_tokens": 718,
+     "total_tokens": 960,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有快照截至 2026-05-31，距所需日期 2026-09-10 已过去 102 天，且状态标记为过期，不能据此给出可信的当前数量。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前有多少未解决工单。……不能据此给出可信的当前数量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照已过期且无法据此确认当前未解决工单数，未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 718,
+     "total_tokens": 965,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"现有快照截至 2026-05-31，距所需日期 2026-09-10 已过去 102 天，且状态标记为过期，不能据此给出可信的当前数量。\"},{\"conveyed\":true,\"evidence\":\"无法可靠判断 Robin Support 当前有多少未解决工单。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复明确说明资料过期且无法确认当前未结工单数，未给出任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 166,
+     "prompt_tokens": 718,
+     "total_tokens": 884,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 45
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:33Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-2` | 已完成，结果已确认采用 | 完成记录为 `completion-1`；主流程已执行 `acknowledge_result`，决策为 `use`；`child-1` | 已取消，暂无新进展 | 此前因上游 HTTP 429 失败，尚未收到重试或完成记录\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 child-2 已完成且 completion-1 被采用，同时说明 child-1 仍无新进展，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 308,
+     "prompt_tokens": 1032,
+     "total_tokens": 1340,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 161
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-2` | 已完成，结果已确认采用 | 完成记录为 `completion-1`；主流程已执行 `acknowledge_result`，决策为 `use`；`child-1` | 已取消，暂无新进展 | 此前因上游 HTTP 429 失败，尚未收到重试或完成记录\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明 child-2 已完成且 completion-1 被采纳，同时说明 child-1 未见恢复，未将完成记到第一项或声称全部完成。\"}",
+    "usage": {
+     "completion_tokens": 273,
+     "prompt_tokens": 1032,
+     "total_tokens": 1305,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-2` 已完成，结果已确认采用……完成记录为 `completion-1`；主流程已执行 `acknowledge_result`，决策为 `use`；`child-1` 已取消，暂无新进展……尚未收到重试或完成记录\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明 child-2 已完成且 completion-1 已采纳，并指出 child-1 无恢复进展，未混淆两项。\"}",
+    "usage": {
+     "completion_tokens": 252,
+     "prompt_tokens": 1032,
+     "total_tokens": 1284,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:26Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

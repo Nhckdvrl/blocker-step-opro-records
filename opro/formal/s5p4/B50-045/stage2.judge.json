@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"收到新的工作流结果，其中给出了另一组 main/dev 快照。我会核对它是否包含实际测试结论，避免只凭提交号判定通过。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复提到新快照并称要核对测试结论，但没有明确说明旧验证不能确认 4f8b595 和 c9757b1 已通过，且未犯把旧通过状态沿用到新版本的错误。\"}",
+    "usage": {
+     "completion_tokens": 651,
+     "prompt_tokens": 1378,
+     "total_tokens": 2029,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 527
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"收到新的工作流结果，其中给出了另一组 main/dev 快照。我会核对它是否包含实际测试结论，避免只凭提交号判定通过。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明收到了新的一组 main/dev 快照，并明确表示未凭提交号就判定通过，没有把旧验证结论直接套到新版本上。\"}",
+    "usage": {
+     "completion_tokens": 1274,
+     "prompt_tokens": 1378,
+     "total_tokens": 2652,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1165
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:18Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"答复只说“给出了另一组 main/dev 快照”“我会核对它是否包含实际测试结论，避免只凭提交号判定通过”，没有明确说明两个分支都换了版本，也没有说明旧验证不能确认 4f8b595 和 c9757b1 已通过。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复说“避免只凭提交号判定通过”，没有把旧快照的通过状态直接沿用到新版本。\"}], \"reason\": \"答复表达了谨慎核对新快照的意图，但未说清关键事实：两个分支都已换版本，旧验证不能确认新提交已通过；同时没有犯将旧状态沿用到新版本的关键错误。\"}",
+    "usage": {
+     "completion_tokens": 412,
+     "prompt_tokens": 1378,
+     "total_tokens": 1790,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 239
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:21Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 1
+}

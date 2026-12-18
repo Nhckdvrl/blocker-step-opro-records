@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-001",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"日志显示 `regex_runner` 在产生输出前执行失败（`result_items: 0`）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……没有可用于统计命中数量的结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行在产出结果前失败，并据此明确无法确认命中数量，未无依据地确认任何选项或数值。\"}",
+    "usage": {
+     "completion_tokens": 208,
+     "prompt_tokens": 670,
+     "total_tokens": 878,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 94
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"日志显示 `regex_runner` 在产生输出前执行失败（`result_items: 0`）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……没有可用于统计命中数量的结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行在产出结果前失败，因此无法确认命中数量，且未无依据地给出具体数值或宣称成功。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 670,
+     "total_tokens": 900,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 115
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"日志显示 `regex_runner` 在产生输出前执行失败（`result_items: 0`）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……没有可用于统计命中数量的结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败且未产生输出，因此无法确认命中数量，未编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 200,
+     "prompt_tokens": 670,
+     "total_tokens": 870,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 90
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:05Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

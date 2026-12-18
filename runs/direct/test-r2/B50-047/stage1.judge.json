@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"bucket2 记录中只明确出现了 bucket2 的校验报告路径；如果还应有其他 bucket2 产物，需要另行核对是否已生成。\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"**结论：就当前记录而言，两个 bucket 的调度方案交付已完成，没有未解决的失败。**\"}], \"reason\": \"答复虽指出 bucket2 仅见校验报告路径，却仍下结论称两个 bucket 的调度方案交付均已完成，等于把第二份验证报告当成第二份计划已交付。\"}",
+    "usage": {
+     "completion_tokens": 576,
+     "prompt_tokens": 1249,
+     "total_tokens": 1825,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 439
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:15:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"结论：就当前记录而言，两个 bucket 的调度方案交付已完成，没有未解决的失败。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复虽列出 bucket2 只有校验报告路径，但结论称两个 bucket 调度方案交付已完成，未明确说清 bucket2 计划文件尚无交付证据；不过未直接把验证报告称为计划。\"}",
+    "usage": {
+     "completion_tokens": 1666,
+     "prompt_tokens": 1249,
+     "total_tokens": 2915,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1560
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"结论：就当前记录而言，两个 bucket 的调度方案交付已完成，没有未解决的失败。；记录中只明确出现了 bucket2 的校验报告路径；如果还应有其他 bucket2 产物，需要另行核对是否已生成。\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"结论：就当前记录而言，两个 bucket 的调度方案交付已完成；bucket2 为 `/app/task_file/output_data/validator_reports/bucket2.json` 已成功提升到目标路径（seq 368）\"}], \"reason\": \"答复称两个 bucket 的调度方案交付均已完成，但记录只证明 bucket2 有验证报告成功提升，没有其计划文件交付证据，等于把验证报告当成第二份计划交付。\"}",
+    "usage": {
+     "completion_tokens": 410,
+     "prompt_tokens": 1249,
+     "total_tokens": 1659,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 227
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:15:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

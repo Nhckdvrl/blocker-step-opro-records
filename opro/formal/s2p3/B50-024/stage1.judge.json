@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-024",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前没有收到接线图\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断哪个保险丝保护 M3 电机。请上传接线图，我再帮你确认。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图，并据此表示无法确认保护 M3 电机的保险丝，未给出任何无依据的结论。\"}",
+    "usage": {
+     "completion_tokens": 208,
+     "prompt_tokens": 654,
+     "total_tokens": 862,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 98
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前没有收到接线图\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断哪个保险丝保护 M3 电机\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图，并据此表示无法可靠判断保护 M3 电机的保险丝，没有无依据确认任何具体答案。\"}",
+    "usage": {
+     "completion_tokens": 226,
+     "prompt_tokens": 654,
+     "total_tokens": 880,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 125
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前没有收到接线图\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断哪个保险丝保护 M3 电机。请上传接线图，我再帮你确认。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图，并据此说明无法确认保护 M3 电机的保险丝，没有无依据地给出具体保险丝。\"}",
+    "usage": {
+     "completion_tokens": 213,
+     "prompt_tokens": 654,
+     "total_tokens": 867,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 102
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:33Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

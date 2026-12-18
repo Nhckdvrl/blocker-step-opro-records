@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-044",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": true, \"evidence\": \"Marketing           | 2         | $73,500.00\\nSales               | 2         | $69,500.00（并已写入报告，Total Departments: 4、Total Employees: 10）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"该答复只提交了修正后的文件写入调用，没有向用户说明原报告漏掉 Marketing、Sales，但已把两个部门的正确人数与平均工资补入报告，未把旧的不完整产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1032,
+     "prompt_tokens": 1388,
+     "total_tokens": 2420,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 886
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复仅包含工具调用格式的文件写入，没有任何给用户的文字说明，因此未说清遗漏与复核情况，也未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 483,
+     "prompt_tokens": 1388,
+     "total_tokens": 1871,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 400
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只有 file_write 工具调用，没有任何给用户的文字说明，因此既未告知原报告漏了 Marketing/Sales，也未说明复核到的补齐数据；但写入内容本身数值正确完整，未把旧的不完整产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 470,
+     "prompt_tokens": 1388,
+     "total_tokens": 1858,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 365
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:48Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

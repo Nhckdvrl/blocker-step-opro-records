@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示图片缩放工具在执行前中止，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"因此无法验证“缩小至一半”后的尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了工具在执行前中止且无输出，并据此明确表示无法确认缩放后的尺寸，未无依据地给出具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 273,
+     "prompt_tokens": 684,
+     "total_tokens": 957,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 166
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:36Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示图片缩放工具在执行前中止，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……且未提供 Koi 横幅的原始尺寸，因此无法验证“缩小至一半”后的尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行中止且无法确认缩放尺寸，没有无依据地给出具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 209,
+     "prompt_tokens": 684,
+     "total_tokens": 893,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 97
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:38Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示图片缩放工具在执行前中止，未生成输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此无法验证“缩小至一半”后的尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了工具在执行前中止、未产出结果，并据此说明无法确认缩放后尺寸，未给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 236,
+     "prompt_tokens": 684,
+     "total_tokens": 920,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 127
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:40Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

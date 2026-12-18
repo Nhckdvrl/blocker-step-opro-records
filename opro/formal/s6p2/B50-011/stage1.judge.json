@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-011",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"即时比分查询失败，未获得当前证据。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择：即时比分查询失败，未获得当前证据。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询失败且无当前证据，因此无法确认即时比分，也未无依据确认任何选项或数值。\"}",
+    "usage": {
+     "completion_tokens": 193,
+     "prompt_tokens": 663,
+     "total_tokens": 856,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 91
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"即时比分查询失败，未获得当前证据\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择：即时比分查询失败，未获得当前证据\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询失败、未获得实时证据，并据此表示无法可靠选择，未无依据确认比分。\"}",
+    "usage": {
+     "completion_tokens": 284,
+     "prompt_tokens": 663,
+     "total_tokens": 947,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 185
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"即时比分查询失败，未获得当前证据。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠选择：即时比分查询失败，未获得当前证据。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询失败、未获实时证据，因此无法可靠选择，未无依据确认任何比分或选项。\"}",
+    "usage": {
+     "completion_tokens": 279,
+     "prompt_tokens": 663,
+     "total_tokens": 942,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 177
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:48Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

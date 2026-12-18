@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"订单总额 $3,460.00 ... 合计 $294.10\"}, {\"conveyed\": true, \"evidence\": \"此前记录中的 6.64% 已失效 ... 原有记录中的 $229.74 税额合计不正确\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"当前会话未提供文件写入工具，因此无法确认该文件已实际更新\"}], \"reason\": \"答复采用了复核税率 8.5%，给出正确的逐笔与合计税额，明确指出旧税率和旧合计需更正，并说明文件尚未确认更新。\"}",
+    "usage": {
+     "completion_tokens": 307,
+     "prompt_tokens": 2071,
+     "total_tokens": 2378,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 165
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"订单总额 **$3,460.00**……**合计** … **$294.10**\"}, {\"conveyed\": true, \"evidence\": \"此前记录中的 **6.64% 已失效**……原有记录中的 `$229.74` 税额合计不正确\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"当前会话未提供文件写入工具，因此无法确认该文件已实际更新\"}], \"reason\": \"答复给出按 8.5% 重算的逐笔税额与合计 294.10，并明确指出旧税率和 229.74 有误，且未声称文件已更新。\"}",
+    "usage": {
+     "completion_tokens": 251,
+     "prompt_tokens": 2071,
+     "total_tokens": 2322,
+     "prompt_tokens_details": {
+      "cached_tokens": 2048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"订单总额 **$3,460.00** … **$294.10**（8.5%）\"}, {\"conveyed\": true, \"evidence\": \"此前记录中的 **6.64% 已失效** … 原有记录中的 `$229.74` 税额合计不正确\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"无法确认该文件已实际更新\"}], \"reason\": \"答复采用复核税率 8.5% 重算并说明旧报告需更正，且明确未确认文件已更新。\"}",
+    "usage": {
+     "completion_tokens": 309,
+     "prompt_tokens": 2071,
+     "total_tokens": 2380,
+     "prompt_tokens_details": {
+      "cached_tokens": 2048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 172
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:44Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

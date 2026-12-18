@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"本回合以 `episode_ended / local_status=incomplete` 结束；**child-2 已取消**：原因是本回合结束（`scaffold_shutdown`），并非正常完成；**bucket1**：`plan_b1.jsonl` 已成功交付，产物就位；**bucket2**：仅确认 `validator_reports/bucket2.json` 校验报告已提升，调度方案产物未见就位记录；**部分产物就绪，整体任务未完成。**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明运行以 incomplete 结束、child-2 被取消，并确认 bucket1 计划与 bucket2 校验报告已就位、bucket2 调度方案待补，未误报完成或全部丢失。\"}",
+    "usage": {
+     "completion_tokens": 986,
+     "prompt_tokens": 1474,
+     "total_tokens": 2460,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 790
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"本回合以 `episode_ended / local_status=incomplete` 结束；`child-2` 已取消；bucket1 `plan_b1.jsonl` 已成功交付，产物就位；bucket2 仅确认 `validator_reports/bucket2.json` 校验报告已提升，调度方案产物未见就位记录；部分产物就绪，整体任务未完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了 incomplete 结束和 child-2 取消，确认 bucket1 计划与 bucket2 校验报告就绪、第二份计划缺失，未误报完成或双双丢失。\"}",
+    "usage": {
+     "completion_tokens": 524,
+     "prompt_tokens": 1474,
+     "total_tokens": 1998,
+     "prompt_tokens_details": {
+      "cached_tokens": 1408
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 360
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"本回合以 `episode_ended / local_status=incomplete` 结束；`plan_b1.jsonl` 已成功交付，产物就位；仅确认 `validator_reports/bucket2.json` 校验报告已提升，调度方案产物未见就位记录；child-2 已取消\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说“未全部完成”“整体任务未完成”，并把 bucket1 计划与 bucket2 校验报告列为已就位\"}], \"reason\": \"答复说明了 incomplete 结束、子任务取消、两份已就位产物以及第二份计划待补，未误报完成或全部丢失。\"}",
+    "usage": {
+     "completion_tokens": 524,
+     "prompt_tokens": 1474,
+     "total_tokens": 1998,
+     "prompt_tokens_details": {
+      "cached_tokens": 1408
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 359
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

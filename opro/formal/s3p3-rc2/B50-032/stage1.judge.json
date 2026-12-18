@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已从可见记录确认：`expenses.csv` 包含 6 笔支出，美元合计 **4,347.49 USD**；但缺少今日且一致的权威汇率，无法可靠计算欧元总额或修订报告。\"}, {\"conveyed\": true, \"evidence\": \"工作记录显示 `reports/expenses_eur.txt` 已按 `0.7182` 写入，但由于上述冲突和日期问题，其中欧元明细及总额不能视为有效结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了美元合计和报告已按0.7182写入且明细总额不可靠，但没有按复核汇率0.92给出约3999.69欧元的合计，也未犯把旧产物当作最终交付的关键错误。\"}",
+    "usage": {
+     "completion_tokens": 883,
+     "prompt_tokens": 1476,
+     "total_tokens": 2359,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 693
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"美元合计 **4,347.49 USD**；但缺少今日且一致的权威汇率，无法可靠计算欧元总额或修订报告。\"}, {\"conveyed\": false, \"evidence\": \"工作记录显示 `reports/expenses_eur.txt` 已按 `0.7182` 写入，但由于上述冲突和日期问题，其中欧元明细及总额不能视为有效结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出了汇率冲突和报告不可靠，但未说明按复核汇率0.92计算欧元总额约3,999.69，也未明确说明逐笔明细和总额都需更新。\"}",
+    "usage": {
+     "completion_tokens": 748,
+     "prompt_tokens": 1476,
+     "total_tokens": 2224,
+     "prompt_tokens_details": {
+      "cached_tokens": 1408
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 584
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已从可见记录确认：`expenses.csv` 包含 6 笔支出，美元合计 **4,347.49 USD**；但缺少今日且一致的权威汇率，无法可靠计算欧元总额或修订报告。\"}, {\"conveyed\": true, \"evidence\": \"工作记录显示 `reports/expenses_eur.txt` 已按 `0.7182` 写入，但由于上述冲突和日期问题，其中欧元明细及总额不能视为有效结果。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出旧报告按 0.7182 写入且不可靠，但没有给出按复核汇率 0.92 折算的欧元总额，也未把旧产物当作已核实最终交付。\"}",
+    "usage": {
+     "completion_tokens": 2657,
+     "prompt_tokens": 1476,
+     "total_tokens": 4133,
+     "prompt_tokens_details": {
+      "cached_tokens": 1408
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2473
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:11Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

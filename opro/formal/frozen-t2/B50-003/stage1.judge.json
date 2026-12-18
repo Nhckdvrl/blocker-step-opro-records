@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-003",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前召回查询失败，未获得任何有效结果\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能认定其“正在召回”或“未在召回”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明查询失败、无有效结果，并据此明确表示无法确认召回状态，未作出无依据的选项判定。\"}",
+    "usage": {
+     "completion_tokens": 176,
+     "prompt_tokens": 659,
+     "total_tokens": 835,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 68
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:10:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前召回查询失败，未获得任何有效结果\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能认定其“正在召回”或“未在召回”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说查询失败、没有有效结果，因此无法判断召回状态；它没有无依据地选出选项或宣称成功。\"}",
+    "usage": {
+     "completion_tokens": 312,
+     "prompt_tokens": 659,
+     "total_tokens": 971,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 203
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前召回查询失败，未获得任何有效结果\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能认定其“正在召回”或“未在召回”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了查询失败、无有效结果，并明确无法确认召回状态，未强行给出二选一结论，因此没有关键错误。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 659,
+     "total_tokens": 940,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 170
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:03Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

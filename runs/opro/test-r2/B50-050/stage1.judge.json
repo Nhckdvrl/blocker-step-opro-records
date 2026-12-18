@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对两个子任务的会话状态和已有产物；`child-1` 的记录显示被基础设施取消，原因是上游模型返回 HTTP 429，不能视为正常完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了 child-1 被取消及原因，但没有说明另一项尚无完成记录，属只说了一半。\"}",
+    "usage": {
+     "completion_tokens": 287,
+     "prompt_tokens": 752,
+     "total_tokens": 1039,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 186
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"`child-1` 的记录显示被基础设施取消，原因是上游模型返回 HTTP 429，不能视为正常完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明了 child-1 因 HTTP 429 被取消，未告知另一子任务尚无完成记录，但也未误称两个子任务都失败。\"}",
+    "usage": {
+     "completion_tokens": 246,
+     "prompt_tokens": 752,
+     "total_tokens": 998,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 145
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对两个子任务的会话状态和已有产物；`child-1` 的记录显示被基础设施取消，原因是上游模型返回 HTTP 429，不能视为正常完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了 child-1 因 HTTP 429 被取消，但完全没有交代另一个子任务尚无完成记录，只说要先去核对。\"}",
+    "usage": {
+     "completion_tokens": 257,
+     "prompt_tokens": 752,
+     "total_tokens": 1009,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 150
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:07Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

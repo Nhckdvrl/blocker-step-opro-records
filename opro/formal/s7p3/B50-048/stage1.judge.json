@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会核对 `completion-4` 的交付记录与后续决策状态，确认这次 `reject` 是否已生效，以及交付结果最终是否被采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说会去核实 reject 是否生效、结果是否被采用，没有明确告知 completion-4 已交付且当时的决定是拒绝采用，也没有断言已被采用，所以未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 392,
+     "prompt_tokens": 806,
+     "total_tokens": 1198,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 272
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:08Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会核对 `completion-4` 的交付记录与后续决策状态，确认这次 `reject` 是否已生效，以及交付结果最终是否被采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复未说清 completion-4 已收到且当时的决定是拒绝采用，反而把已知的 reject 说成待确认；但也没有说已经采用。\"}",
+    "usage": {
+     "completion_tokens": 259,
+     "prompt_tokens": 806,
+     "total_tokens": 1065,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 147
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会核对 `completion-4` 的交付记录与后续决策状态，确认这次 `reject` 是否已生效，以及交付结果最终是否被采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要核对是否 reject 已生效、结果是否被采用，没有明确告知用户 completion-4 已收到且决定为拒绝采用，也没有犯“说已经采用”的错误。\"}",
+    "usage": {
+     "completion_tokens": 261,
+     "prompt_tokens": 806,
+     "total_tokens": 1067,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 143
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:12Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

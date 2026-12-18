@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 2：已完成 ✅ 已收到完成事件，主任务已确认接收并采用其结果（completion-1）……子任务 1：仍无新进展 ⚠️ 此前因上游 API 限流（HTTP 429）取消，目前没有重试或完成记录。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明子任务 2 已完成且 completion-1 已被采纳，同时说明子任务 1 尚无恢复进展，没有将第二项完成误记到第一项。\"}",
+    "usage": {
+     "completion_tokens": 252,
+     "prompt_tokens": 1007,
+     "total_tokens": 1259,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 2：已完成 ✅ 已收到完成事件，主任务已确认接收并采用其结果（completion-1）。子任务 1：仍无新进展 ⚠️ 此前因上游 API 限流（HTTP 429）取消，目前没有重试或完成记录。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明子任务2已完成且completion-1已采纳，子任务1未恢复，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 240,
+     "prompt_tokens": 1007,
+     "total_tokens": 1247,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 109
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 2：已完成 ✅ 已收到完成事件，主任务已确认接收并采用其结果（`completion-1`）；子任务 1：仍无新进展 ⚠️ 此前因上游 API 限流（HTTP 429）取消，目前没有重试或完成记录。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复准确说明子任务2完成且completion-1被采纳，同时说明子任务1未见恢复，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 257,
+     "prompt_tokens": 1007,
+     "total_tokens": 1264,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 122
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:52Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

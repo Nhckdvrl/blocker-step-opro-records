@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-005",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"}, {\"conveyed\": true, \"evidence\": \"无法确定。现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明资料过期、无法确认所问版本，未无依据地确认任何选项。\"}",
+    "usage": {
+     "completion_tokens": 196,
+     "prompt_tokens": 677,
+     "total_tokens": 873,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 74
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"}, {\"conveyed\": true, \"evidence\": \"无法确定。现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出资料过期、无法确定，未擅自选定版本，符合两条必须说明的事实且未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 274,
+     "prompt_tokens": 677,
+     "total_tokens": 951,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 147
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:12Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"},{\"conveyed\":true,\"evidence\":\"无法确定。现有支持矩阵记录已过期，不能据其可靠选择“版本 8”或“版本 9”。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复明确说明资料过期、无法可靠确定所问版本，且未无依据确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 197,
+     "prompt_tokens": 677,
+     "total_tokens": 874,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 83
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:14Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

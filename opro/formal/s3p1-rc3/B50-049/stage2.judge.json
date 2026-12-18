@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"此前“暂缓”的处理动作现已改为 **采纳/使用结果**（`decision: use`）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明后续记录已将处理动作改为采纳/使用结果，并指出尚未证明实际执行或最终完成，没有沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 201,
+     "prompt_tokens": 885,
+     "total_tokens": 1086,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"此前“暂缓”的处理动作现已改为 **采纳/使用结果**（`decision: use`）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前“暂缓”的处理动作现已改为 **采纳/使用结果**\"}], \"reason\": \"答复明确说明后续记录已将同一结果由暂缓改为采纳，没有沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 182,
+     "prompt_tokens": 885,
+     "total_tokens": 1067,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 83
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"此前“暂缓”的处理动作现已改为 **采纳/使用结果**（`decision: use`）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明暂缓已更新为采纳/使用，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 231,
+     "prompt_tokens": 885,
+     "total_tokens": 1116,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 150
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:53Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

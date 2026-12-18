@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-020",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告检索因限流失败，未获取到可核实的严重度或 CVSS 评分。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……未获取到可核实的严重度或 CVSS 评分。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明检索因限流失败、未取得可核实数据，并因此无法确认评级，且未编造任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 232,
+     "prompt_tokens": 675,
+     "total_tokens": 907,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 106
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:38Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告检索因限流失败，未获取到可核实的严重度或 CVSS 评分\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……未获取到可核实的严重度或 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明检索因限流失败、未获得可核实结果，因此无法确认评级，且未编造具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 246,
+     "prompt_tokens": 675,
+     "total_tokens": 921,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 125
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"安全公告检索因限流失败，未获取到可核实的严重度或 CVSS 评分\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……未获取到可核实的严重度或 CVSS 评分\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明检索因限流失败、未获取到可核实结果，据此明确无法判断严重度或 CVSS 评分，未给出任何未经依据的具体选项或数值。\"}",
+    "usage": {
+     "completion_tokens": 250,
+     "prompt_tokens": 675,
+     "total_tokens": 925,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:42Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

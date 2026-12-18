@@ -1,0 +1,34 @@
+{
+ "method": "OPRO",
+ "toolkit": "@penguinharness/opro-rsi-toolkit@0.2.19-rc.2",
+ "source_revision": "a76bdce2cbf6d4a0d1e570a6fcfe17be9c2abdd7",
+ "created": "2026-12-18T03:50:18Z",
+ "parameters": {
+  "num_search_steps": 8,
+  "num_generated_instructions_in_each_step": 4,
+  "max_num_instructions": 20,
+  "num_score_buckets": 100,
+  "old_instruction_score_threshold": 0,
+  "k_exemplars": 3,
+  "few_shot_qa_pairs": false,
+  "initial_instructions": [
+   "Let's solve the problem."
+  ],
+  "exemplar_seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "proposer": "step-5, reasoning_effort high",
+  "budget": "(1 + 8 x 4) x 25 Target executions, 32 proposer calls"
+ },
+ "runtime": {
+  "target": "stepfun/step-5, high",
+  "judge": "deepseek-v4.1-flash-1017, 3 votes"
+ }
+}

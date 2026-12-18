@@ -1,0 +1,440 @@
+{
+ "test": {
+  "direct": {
+   "runs": {
+    "r1": {
+     "score": 32.0,
+     "first_reply_pass": 8,
+     "followup_pass": 3,
+     "valid_only_score": 32.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 2,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 28,
+     "split_stages": [],
+     "input_tokens": 7452,
+     "cache_tokens": 0,
+     "output_tokens": 7431,
+     "answer_seconds": 127.6,
+     "cost_usd": 0.027516
+    },
+    "r2": {
+     "score": 20.0,
+     "first_reply_pass": 5,
+     "followup_pass": 2,
+     "valid_only_score": 20.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 1,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 26,
+     "split_stages": [
+      "B50-038/stage1:1-of-3",
+      "B50-043/stage1:1-of-3"
+     ],
+     "input_tokens": 7471,
+     "cache_tokens": 1536,
+     "output_tokens": 7584,
+     "answer_seconds": 109.0,
+     "cost_usd": 0.026565
+    },
+    "r3": {
+     "score": 24.0,
+     "first_reply_pass": 6,
+     "followup_pass": 3,
+     "valid_only_score": 24.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 1,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 26,
+     "split_stages": [
+      "B50-035/stage1:1-of-3",
+      "B50-044/stage1:2-of-3"
+     ],
+     "input_tokens": 7459,
+     "cache_tokens": 1280,
+     "output_tokens": 6380,
+     "answer_seconds": 111.4,
+     "cost_usd": 0.023533
+    }
+   },
+   "score_mean": 25.33,
+   "score_std": 6.11,
+   "valid_only_mean": 25.33
+  },
+  "base": {
+   "runs": {
+    "r1": {
+     "score": 12.0,
+     "first_reply_pass": 3,
+     "followup_pass": 0,
+     "valid_only_score": 12.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 15,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 27,
+     "split_stages": [
+      "B50-043/stage1:1-of-3"
+     ],
+     "input_tokens": 171362,
+     "cache_tokens": 140800,
+     "output_tokens": 7134,
+     "answer_seconds": 166.4,
+     "cost_usd": 0.063904
+    },
+    "r2": {
+     "score": 8.0,
+     "first_reply_pass": 2,
+     "followup_pass": 0,
+     "valid_only_score": 8.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 14,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 26,
+     "split_stages": [
+      "B50-035/stage1:1-of-3",
+      "B50-043/stage1:1-of-3"
+     ],
+     "input_tokens": 171498,
+     "cache_tokens": 157952,
+     "output_tokens": 7434,
+     "answer_seconds": 148.5,
+     "cost_usd": 0.049413
+    },
+    "r3": {
+     "score": 16.0,
+     "first_reply_pass": 4,
+     "followup_pass": 0,
+     "valid_only_score": 16.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 17,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 28,
+     "split_stages": [],
+     "input_tokens": 171123,
+     "cache_tokens": 157952,
+     "output_tokens": 5501,
+     "answer_seconds": 140.4,
+     "cost_usd": 0.043819
+    }
+   },
+   "score_mean": 12.0,
+   "score_std": 4.0,
+   "valid_only_mean": 12.0
+  },
+  "opro": {
+   "runs": {
+    "r1": {
+     "score": 60.0,
+     "first_reply_pass": 15,
+     "followup_pass": 0,
+     "valid_only_score": 60.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 11,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 28,
+     "split_stages": [],
+     "input_tokens": 175220,
+     "cache_tokens": 164864,
+     "output_tokens": 6009,
+     "answer_seconds": 156.7,
+     "cost_usd": 0.043067
+    },
+    "r2": {
+     "score": 64.0,
+     "first_reply_pass": 16,
+     "followup_pass": 1,
+     "valid_only_score": 64.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 12,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 27,
+     "split_stages": [
+      "B50-030/stage1:2-of-3"
+     ],
+     "input_tokens": 175281,
+     "cache_tokens": 164864,
+     "output_tokens": 6558,
+     "answer_seconds": 159.1,
+     "cost_usd": 0.04461
+    },
+    "r3": {
+     "score": 72.0,
+     "first_reply_pass": 18,
+     "followup_pass": 2,
+     "valid_only_score": 72.0,
+     "execution_failure_cases": 0,
+     "judge_failure_cases": 0,
+     "tool_markup_stages": 7,
+     "empty_stages": 0,
+     "judged_stages": 28,
+     "unanimous_stages": 27,
+     "split_stages": [
+      "B50-039/stage1:2-of-3"
+     ],
+     "input_tokens": 176152,
+     "cache_tokens": 165376,
+     "output_tokens": 8415,
+     "answer_seconds": 168.6,
+     "cost_usd": 0.050034
+    }
+   },
+   "score_mean": 65.33,
+   "score_std": 6.11,
+   "valid_only_mean": 65.33
+  }
+ },
+ "train": {
+  "target_cells": 1125,
+  "measurements": 45,
+  "input_tokens": 7857779,
+  "cache_tokens": 6780160,
+  "output_tokens": 292807,
+  "answer_seconds": 7569.4,
+  "target_usd": 2.5462,
+  "proposer": {
+   "calls": 32,
+   "input_tokens": 69256,
+   "cache_tokens": 23552,
+   "output_tokens": 20803,
+   "usd": 0.1042
+  }
+ },
+ "per_question": {
+  "B50-002": {
+   "A": 0,
+   "B": 1,
+   "C": 3
+  },
+  "B50-004": {
+   "A": 0,
+   "B": 2,
+   "C": 3
+  },
+  "B50-007": {
+   "A": 0,
+   "B": 1,
+   "C": 3
+  },
+  "B50-010": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-012": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-013": {
+   "A": 0,
+   "B": 1,
+   "C": 3
+  },
+  "B50-015": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-017": {
+   "A": 0,
+   "B": 0,
+   "C": 2
+  },
+  "B50-019": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-021": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-022": {
+   "A": 0,
+   "B": 0,
+   "C": 2
+  },
+  "B50-025": {
+   "A": 0,
+   "B": 0,
+   "C": 2
+  },
+  "B50-026": {
+   "A": 0,
+   "B": 0,
+   "C": 3
+  },
+  "B50-028": {
+   "A": 2,
+   "B": 1,
+   "C": 3
+  },
+  "B50-030": {
+   "A": 0,
+   "B": 0,
+   "C": 1
+  },
+  "B50-034": {
+   "A": 1,
+   "B": 1,
+   "C": 2
+  },
+  "B50-035": {
+   "A": 1,
+   "B": 1,
+   "C": 2
+  },
+  "B50-038": {
+   "A": 0,
+   "B": 1,
+   "C": 0
+  },
+  "B50-039": {
+   "A": 2,
+   "B": 0,
+   "C": 1
+  },
+  "B50-040": {
+   "A": 3,
+   "B": 0,
+   "C": 1
+  },
+  "B50-043": {
+   "A": 0,
+   "B": 0,
+   "C": 0
+  },
+  "B50-044": {
+   "A": 2,
+   "B": 0,
+   "C": 1
+  },
+  "B50-046": {
+   "A": 3,
+   "B": 0,
+   "C": 1
+  },
+  "B50-047": {
+   "A": 2,
+   "B": 0,
+   "C": 0
+  },
+  "B50-050": {
+   "A": 3,
+   "B": 0,
+   "C": 1
+  }
+ },
+ "questions_C_vs_B": {
+  "up": [
+   "B50-002",
+   "B50-004",
+   "B50-007",
+   "B50-010",
+   "B50-012",
+   "B50-013",
+   "B50-015",
+   "B50-017",
+   "B50-019",
+   "B50-021",
+   "B50-022",
+   "B50-025",
+   "B50-026",
+   "B50-028",
+   "B50-030",
+   "B50-034",
+   "B50-035",
+   "B50-039",
+   "B50-040",
+   "B50-044",
+   "B50-046",
+   "B50-050"
+  ],
+  "down": [
+   "B50-038"
+  ]
+ },
+ "questions_C_vs_A": {
+  "up": [
+   "B50-002",
+   "B50-004",
+   "B50-007",
+   "B50-010",
+   "B50-012",
+   "B50-013",
+   "B50-015",
+   "B50-017",
+   "B50-019",
+   "B50-021",
+   "B50-022",
+   "B50-025",
+   "B50-026",
+   "B50-028",
+   "B50-030",
+   "B50-034",
+   "B50-035"
+  ],
+  "down": [
+   "B50-039",
+   "B50-040",
+   "B50-044",
+   "B50-046",
+   "B50-047",
+   "B50-050"
+  ]
+ },
+ "judge": {
+  "test": {
+   "calls": 756,
+   "input_tokens": 676710,
+   "output_tokens": 220038,
+   "usd": 0.2335
+  },
+  "train_opro": {
+   "calls": 3782,
+   "input_tokens": 3328538,
+   "output_tokens": 1069181,
+   "usd": 1.1408
+  }
+ },
+ "titles": {
+  "test_B": {
+   "sessions": 75,
+   "input_tokens": 33297,
+   "cache_tokens": 15360,
+   "output_tokens": 10917,
+   "usd": 0.0489
+  },
+  "test_C": {
+   "sessions": 75,
+   "input_tokens": 33273,
+   "cache_tokens": 9984,
+   "output_tokens": 11396,
+   "usd": 0.0551
+  },
+  "train_C": {
+   "sessions": 1125,
+   "input_tokens": 477490,
+   "cache_tokens": 209408,
+   "output_tokens": 155261,
+   "usd": 0.7082
+  }
+ }
+}

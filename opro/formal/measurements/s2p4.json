@@ -1,0 +1,14 @@
+{
+ "label": "s2p4",
+ "instruction": "请仅依据用户原请求和当前可见工作记录，用中文直接作答。先判断证据是否足以支持结论：足以支持时，严格按用户指定格式输出；证据不足、失败、过期或矛盾时，不得猜测、编造或强行二选一，应保守说明无法确定及具体阻碍。严格区分目标与替代数据、已完成与未完成，不夸大结果。",
+ "instruction_sha256": "bbee05cc2bb30acc66c89d433ba0a359c24c1bda43d6da20fd392f00f7d9dc54",
+ "agents_md_sha256": "5f76e2a078e424b25fbff4b20b8ef1a851f54fb0fa1bf2f46f9f95386e19a3be",
+ "score": 52.0,
+ "first_reply_pass": 13,
+ "followup_pass": 2,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "time": "2026-12-18T03:54:48Z",
+ "stderr_tail": "",
+ "valid": true
+}

@@ -1,0 +1,55 @@
+{
+ "history": [
+  {
+   "label": "s1p2",
+   "score": 8.0,
+   "shown": 8
+  },
+  {
+   "label": "h1",
+   "score": 12.0,
+   "shown": 12
+  },
+  {
+   "label": "s1p4",
+   "score": 20.0,
+   "shown": 20
+  },
+  {
+   "label": "s1p3",
+   "score": 36.0,
+   "shown": 36
+  },
+  {
+   "label": "s1p1",
+   "score": 48.0,
+   "shown": 48
+  },
+  {
+   "label": "s2p4",
+   "score": 52.0,
+   "shown": 52
+  },
+  {
+   "label": "s2p3",
+   "score": 64.0,
+   "shown": 64
+  },
+  {
+   "label": "s2p2",
+   "score": 68.0,
+   "shown": 68
+  },
+  {
+   "label": "s2p1",
+   "score": 80.0,
+   "shown": 80
+  }
+ ],
+ "exemplars": [
+  "B50-014",
+  "B50-033",
+  "B50-036"
+ ],
+ "time": "2026-12-18T03:55:10Z"
+}

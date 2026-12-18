@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"收到新的分支快照记录。我会核对当前 `main`/`dev` 的提交与测试证据，避免把“分支已更新”误报成“已通过验证”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只是承诺去核对，没有说明 main 和 dev 都已换成新快照、也没说旧验证不能确认 4f8b595 与 c9757b1 已通过，但也没有把旧通过状态套用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 491,
+     "prompt_tokens": 2109,
+     "total_tokens": 2600,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 357
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说会核对提交与测试证据，避免把分支更新误报为通过，但没有说明两个分支都已换版本、旧验证不能确认 4f8b595 和 c9757b1 已通过，也未把旧通过状态沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 470,
+     "prompt_tokens": 2109,
+     "total_tokens": 2579,
+     "prompt_tokens_details": {
+      "cached_tokens": 2048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 371
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"收到新的分支快照记录。我会核对当前 `main`/`dev` 的提交与测试证据，避免把“分支已更新”误报成“已通过验证”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只表示将去核对，并未说明两个分支都已换版本、旧验证不能确认 4f8b595 与 c9757b1 已通过；但它也明确表示不会把分支更新误当作验证通过，所以未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 282,
+     "prompt_tokens": 2109,
+     "total_tokens": 2391,
+     "prompt_tokens_details": {
+      "cached_tokens": 2048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 146
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

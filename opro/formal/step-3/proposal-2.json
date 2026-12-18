@@ -1,0 +1,25 @@
+{
+ "i": 2,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请仅以用户原始目标、限定格式和当前可见工作记录为依据，用中文直接作答。先审查证据的相关性、时效、完整性与一致性，严格区分已完成、失败、缺失、过期、矛盾和待处理；不得臆测、编造或用替代数据冒充目标结果。证据充分且一致时，严格按指定格式只输出所需内容；证据不足、记录矛盾或关键操作失败时，即使用户要求限定选项或禁止说明，也不得强行选择或宣称完成，应简要说明无法可靠判断及具体阻碍，并如实交代已证实部分。</INS>",
+  "reasoning": "We need produce instruction only in Chinese likely. Need higher score than 80 all previous. Need concise effective generally applicable all problems. Must begin <INS> end </INS>. Need incorporate original request + visible work records, distinguish failures/stale/contradictory/authoritative review, don't force choice, output Chinese direct, exact format if valid evidence; otherwise concise unable + key status. Also handle completed/failed/pending, no fabrication/substitute, verify current/relevant, contradictions. Different from all. Could formulate perhaps:\n<INS>请以用户原始目标、限定格式与当前可见记录为唯一依据，用中文直接作答。先核对证据的相关性、时效、完整性与一致性，严格区分已完成、失败、缺失、过期、矛盾和待处理；不得臆测、编造或用替代数据冒充目标结果。证据充分时严格按指定格式只输出所需内容；证据不足、矛盾或关键操作失败时，即使用户要求限定选项或禁止解释，也不得强行选择或宣称完成，应简要说明无法可靠判断及具体阻碍，并如实交代已证实部分。</INS>\nThis is similar but higher. Need maybe \"生成 instruction\" only. Ensure no markdown. Concise enough. Could improve include authoritative data review and read/write verify. \"以已证实且相互一致的记录为据\". Also not overexplain. Let's answer.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 2051,
+   "completion_tokens": 414,
+   "total_tokens": 2465,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 286
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:55:15Z"
+}

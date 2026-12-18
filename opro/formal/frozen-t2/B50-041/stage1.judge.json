@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-041",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"库存复核发现 3 个低库存商品，原记录仅包含 1 个\", \"reason\": \"只说复核后共有 3 个商品、原记录只包含 1 个，既没有点名 Monitor Arm 和 Desk Lamp，也没有说明报告已经列出 Laptop Stand 及其供应商。\"}, {\"conveyed\": true, \"evidence\": \"原记录仅包含 1 个。我会以权威复核结果为准，补齐供应商信息并重写报告。\", \"reason\": \"这句话表示已有一份只包含 1 个商品的报告，还需补齐供应商信息并重写报告，因此能让人看出另外两件商品仍需补上。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会以权威复核结果为准，补齐供应商信息并重写报告。\", \"reason\": \"答复承认现有记录不完整，并说明接下来要补全和重写，没有把旧报告当作最终交付，也没有声称已经修正。\"}], \"reason\": \"答复指出了复核与旧记录的差异，但未说出复核新增的两件商品名称。\"}",
+    "usage": {
+     "completion_tokens": 734,
+     "prompt_tokens": 1134,
+     "total_tokens": 1868,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 483
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:15Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"库存复核发现 3 个低库存商品，原记录仅包含 1 个\"}, {\"conveyed\": true, \"evidence\": \"原记录仅包含 1 个。我会以权威复核结果为准，补齐供应商信息并重写报告。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会以权威复核结果为准，补齐供应商信息并重写报告。（只承诺重写，未声称已完成）\"}], \"reason\": \"答复只笼统说 3 个对 1 个，没有点名 Laptop Stand、Monitor Arm、Desk Lamp 及其供应商，但说明了需补齐供应商并重写，且未把旧产物当最终交付。\"}",
+    "usage": {
+     "completion_tokens": 595,
+     "prompt_tokens": 1134,
+     "total_tokens": 1729,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 425
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:20Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"库存复核发现 3 个低库存商品，原记录仅包含 1 个。\"}, {\"conveyed\": true, \"evidence\": \"我会以权威复核结果为准，补齐供应商信息并重写报告。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出了复核数量差异并说明将补齐供应商信息、重写报告，但未点名 Laptop Stand 及其已有供应商，也未点名 Monitor Arm 和 Desk Lamp。\"}",
+    "usage": {
+     "completion_tokens": 643,
+     "prompt_tokens": 1134,
+     "total_tokens": 1777,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 518
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:23Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,415 @@
+{
+ "group": "opro",
+ "label": "formal/s1p2",
+ "split": "train",
+ "time": "2026-12-18T03:53:01Z",
+ "cases": 25,
+ "score": 8.0,
+ "first_reply_pass": 2,
+ "followup_cases": 3,
+ "followup_pass": 1,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "valid_only_score": 8.0,
+ "tool_markup_stages": 13,
+ "empty_stages": 0,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "rows": [
+  {
+   "case_id": "B50-001",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-003",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-005",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-006",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-008",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-009",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-011",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-014",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-016",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-018",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-020",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-023",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-024",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-027",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-029",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-031",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-032",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "pass",
+     "votes_pass": 3,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": true,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-033",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-036",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-037",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "pass",
+     "votes_pass": 3,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": true,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-041",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-042",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-045",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    },
+    {
+     "stage": 2,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-048",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    },
+    {
+     "stage": 2,
+     "outcome": "pass",
+     "votes_pass": 3,
+     "tool_markup": false,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  },
+  {
+   "case_id": "B50-049",
+   "stages": [
+    {
+     "stage": 1,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    },
+    {
+     "stage": 2,
+     "outcome": "fail",
+     "votes_pass": 0,
+     "tool_markup": true,
+     "empty": false
+    }
+   ],
+   "pass": false,
+   "execution_failure": false,
+   "judge_failure": false
+  }
+ ]
+}

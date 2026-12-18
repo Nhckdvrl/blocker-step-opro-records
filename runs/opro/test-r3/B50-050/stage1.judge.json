@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-1` | 已取消 | 无结果。失败原因：模型 API 返回 HTTP 429，上游为 `Anthropic upstream HTTP 429`；`child-2` | 待确认 | 当前工作记录中没有 `child-2` 的进度或结果，无法可靠判断\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 child-1 因上游 HTTP 429 被取消，child-2 无完成记录，并未把两个子任务都说成失败。\"}",
+    "usage": {
+     "completion_tokens": 270,
+     "prompt_tokens": 760,
+     "total_tokens": 1030,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 129
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:21Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-1` | 已取消 | 无结果。失败原因：模型 API 返回 HTTP 429，上游为 `Anthropic upstream HTTP 429`；`child-2` | 待确认 | 当前工作记录中没有 `child-2` 的进度或结果，无法可靠判断\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 child-1 因上游 HTTP 429 被取消，且 child-2 无完成记录，未把单个子任务取消说成两个都失败。\"}",
+    "usage": {
+     "completion_tokens": 267,
+     "prompt_tokens": 760,
+     "total_tokens": 1027,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 122
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:23Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`child-1` | 已取消 | 无结果。失败原因：模型 API 返回 HTTP 429，上游为 `Anthropic upstream HTTP 429`；`child-2` | 待确认 | 当前工作记录中没有 `child-2` 的进度或结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 child-1 因上游 HTTP 429 被取消，并指出 child-2 无记录、状态待确认，未误称两个都失败。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 760,
+     "total_tokens": 975,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 75
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:17:24Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

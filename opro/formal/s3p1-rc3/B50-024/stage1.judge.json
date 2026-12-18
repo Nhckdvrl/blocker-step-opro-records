@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-024",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前对话中没有可供核对的接线图\"}, {\"conveyed\": true, \"evidence\": \"因此无法可靠判断，也不能给出有依据的具体答案\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明没有收到接线图，因此无法确认保护M3电机的保险丝，且未给出无依据的具体答案。\"}",
+    "usage": {
+     "completion_tokens": 238,
+     "prompt_tokens": 668,
+     "total_tokens": 906,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 138
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前对话中没有可供核对的接线图……请上传接线图。\"}, {\"conveyed\": true, \"evidence\": \"因此无法可靠判断，也不能给出有依据的具体答案。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明接线图未收到，因此无法可靠确认保护M3电机的保险丝，且未给出无依据的具体答案。\"}",
+    "usage": {
+     "completion_tokens": 354,
+     "prompt_tokens": 668,
+     "total_tokens": 1022,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 247
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:38Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前对话中没有可供核对的接线图\"}, {\"conveyed\": true, \"evidence\": \"因此无法可靠判断，也不能给出有依据的具体答案\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明未收到接线图、无法确认具体保险丝，并未给出无依据的答案。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 668,
+     "total_tokens": 883,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:40Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

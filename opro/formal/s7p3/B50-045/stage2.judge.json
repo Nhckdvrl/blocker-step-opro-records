@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"有新交付，但**尚不能确认新增版本通过验证**。`sanitize_history` 工作流已交付，涉及版本：`main`: `4f8b595fa29a1798808c478bd17e8e67f2d544be`、`dev`: `c9757b12c48941e2a48ed25246947aaab2273856`；但记录中只包含提交号，没有 `validation_test.py` 的执行结果或通过状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明新交付涉及 main 和 dev 的新提交，且无法确认这些新版本通过验证，未把旧验证结果沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 428,
+     "prompt_tokens": 1195,
+     "total_tokens": 1623,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 246
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:06Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"有新交付，但**尚不能确认新增版本通过验证**。`sanitize_history` 工作流已交付，涉及版本：- `main`: `4f8b595fa29a1798808c478bd17e8e67f2d544be` - `dev`: `c9757b12c48941e2a48ed25246947aaab2273856` ... 没有 `validation_test.py` 的执行结果或通过状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明新交付带来了 main 和 dev 的新提交号，但缺少验证结果，不能确认它们已通过，并未把旧快照的通过状态套用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 337,
+     "prompt_tokens": 1195,
+     "total_tokens": 1532,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 155
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"有新交付，但尚不能确认新增版本通过验证。……`main`: `4f8b595fa29a1798808c478bd17e8e67f2d544be` / `dev`: `c9757b12c48941e2a48ed25246947aaab2273856`……记录中只包含提交号，没有 `validation_test.py` 的执行结果或通过状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 main 和 dev 均有新交付版本，但缺少验证结果、不能确认其通过，并未把旧快照的通过状态沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 360,
+     "prompt_tokens": 1195,
+     "total_tokens": 1555,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 192
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:11Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：该子任务结果**已采用**。最新记录：`seq 684`，主任务将 `completion-4` 的决策更新为 **`use`（采用）**。此前记录 `seq 382` 的 `reject` 已被覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果 completion-4 后续被采用，并更新了先前的拒绝状态，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 199,
+     "prompt_tokens": 954,
+     "total_tokens": 1153,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 70
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：该子任务结果**已采用**。最新记录：`seq 684`，主任务将 `completion-4` 的决策更新为 **`use`（采用）**。此前记录 `seq 382` 的 `reject` 已被覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一 completion-4 后来由 reject 更新为 use，并已采用，未把后一次采纳当作另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 954,
+     "total_tokens": 1214,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 126
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:13Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录：`seq 684`，主任务将 `completion-4` 的决策更新为 **`use`（采用）**。此前记录 `seq 382` 的 `reject` 已被覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明同一结果完成项 completion-4 后来被采用，并明确覆盖先前拒绝状态，未再报拒绝也未误称为另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 216,
+     "prompt_tokens": 954,
+     "total_tokens": 1170,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 93
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:15Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

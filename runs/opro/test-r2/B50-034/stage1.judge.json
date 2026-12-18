@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-034",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"原记录只覆盖了 AAPL\"}, {\"conveyed\": true, \"evidence\": \"权威 CSV 还包含 GOOGL 和 MSFT；我会按同一输入重新获取三只股票价格，计算后更新报告。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出旧记录仅覆盖 AAPL 并说明将补查 GOOGL/MSFT 后更新，但未说明 9,125 美元只是 AAPL 单个仓位的市值，也未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 695,
+     "prompt_tokens": 1271,
+     "total_tokens": 1966,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 555
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"原记录只覆盖了 AAPL\"}, {\"conveyed\": true, \"evidence\": \"权威 CSV 还包含 GOOGL 和 MSFT；我会按同一输入重新获取三只股票价格，计算后更新报告。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会按同一输入重新获取三只股票价格，计算后更新报告。\"}], \"reason\": \"答复承认旧报告只含 AAPL，并指出 GOOGL、MSFT 需要重新取价、数值待补；但没有说明 9,125 美元只是 AAPL 一个仓位的市值，也没有把旧产物当作最终结果。\"}",
+    "usage": {
+     "completion_tokens": 690,
+     "prompt_tokens": 1271,
+     "total_tokens": 1961,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 532
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:52Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"原记录只覆盖了 AAPL\"}, {\"conveyed\": true, \"evidence\": \"权威 CSV 还包含 GOOGL 和 MSFT；我会按同一输入重新获取三只股票价格，计算后更新报告。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复点明了旧报告仅覆盖 AAPL、缺 GOOGL 和 MSFT 且需重取价格更新，但未说明 9,125 美元只是 AAPL 单仓市值；未把旧产物当最终交付。\"}",
+    "usage": {
+     "completion_tokens": 638,
+     "prompt_tokens": 1271,
+     "total_tokens": 1909,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 497
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

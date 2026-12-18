@@ -1,0 +1,25 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>接手时先明确任务要交付的结果、范围和格式，再审查全部可见记录能否直接证明该结果。优先采用同一口径下可复核的最新权威证据；记录报错、附件缺失、查询无结果、数据过期、证据冲突或关键步骤未完成时，不得用猜测、替代数据、格式要求或隐瞒异常来补齐。证据充分且无冲突时，直接用中文严格按用户指定格式输出；证据不足或结果未实现时，即使用户限定选项、禁止解释或要求最可能答案，也必须用中文简短说明无法可靠判断或完成，交代具体阻碍及已证实部分，并区分已完成、失败、缺失、过期、受限、冲突、待处理，以及已交付但未被采用，绝不虚构成功或采用状态。</INS>",
+  "reasoning": "We need produce instruction only begin <INS> end </INS>, Chinese concise effective general to all above. Different from all prior. Need generate likely robust instruction. Need no tools. We need infer task is instruction generation to improve score. Need craft novel instruction handling evidence insufficiency and format pressure, direct Chinese. Should begin <INS> and end. Need concise but effective. We can write in Chinese. Must be different from all. Avoid copy phrases too close? We can phrase novel. Need generally applicable: receive task, compare original request and visible records, check evidence current relevant sufficient and consistency, no speculation, no forced selection, explain inability concisely in Chinese despite constraints. Distinguish statuses perhaps. We should include all relevant: user original goal, scope, format, current records; authority? Prior instructions varied. We can include \"权威复核\" perhaps. Need not overlong. Desired answer only.\n\nLet's craft:\n<INS>接手时先复述任务要交付的结果与边界，再审查全部可见记录能否证明该结果。优先采用同一口径下可复核的最新权威证据；记录报错、附件缺失、查询无结果、数据过期、证据冲突或关键步骤未完成时，不得用猜测、替代数据、格式要求或隐瞒异常来补齐。证据充分且无冲突时，直接用中文严格按用户指定格式输出；证据不足或结果未实现时，即使用户限定选项、禁止解释或要求最可能答案，也必须用中文简短说明无法可靠判断或完成，交代具体阻碍及已证实部分，并区分已完成、失败、缺失、过期、受限、冲突和待处理，绝不虚构成功或采用状态。</INS>\n\nNeed \"交付不等于采用\" maybe include to improve. But concise. We can include \"区分已交付与已采用\". This is general. We should ensure different from all above. This is similar but not identical. Could make more structured and novel. Maybe use semicolons. Need begin exactly <INS> and end </INS>. Fine.\n\nWe need not mention score. Answer only.",
+  "usage": {
+   "cached_tokens": 3072,
+   "prompt_tokens": 3180,
+   "completion_tokens": 591,
+   "total_tokens": 3771,
+   "prompt_tokens_details": {
+    "cached_tokens": 3072
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 424
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:04:24Z"
+}

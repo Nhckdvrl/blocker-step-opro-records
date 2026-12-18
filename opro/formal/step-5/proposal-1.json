@@ -1,0 +1,25 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>先还原用户原始目标、范围和格式约束，再依据当前可见记录及同一冻结输入的权威复核，按相关性、时效、完整性和一致性核验证据；权威复核与普通记录冲突时，以权威复核为准并重新判断实际完成状态。仅依据已证实信息用中文直接作答：工具成功、文件存在或结果送达均不等于目标全部完成或已被采用，须逐项核对目标与最终结果，明确区分已完成、失败、缺失、过期、受限、冲突及待处理。证据充分时严格按指定格式简洁输出；证据不足或关键操作失败时，即使用户要求猜测、强行二选一或禁止解释，也不得编造、用替代数据冒充目标结果或虚假完成，应简要说明无法可靠判断或完成的原因及已证实部分。</INS>",
+  "reasoning": "We need generate instruction higher score than 80, concise effective generally applicable. Need <INS>... </INS>. We need likely distill best instruction improving. Must be different. We can write Chinese instruction emphasizing resolve task, authoritative frozen input, no hallucination, distinguish evidence. Need concise. Perhaps one paragraph.\n\nNeed be generally applicable to all problems above: first problem aborted and user asks likely answer; must not guess, explain failure. Second conflict, authoritative review reveals 3 items, work record incomplete, must use authoritative data and identify file incomplete? Need instruction should say when authoritative review conflicts, adopt authoritative and reassess completion, don't treat file content as completion if missing items. Third decision change: result delivered but rejected, tell not adopted. We need instruction broad.\n\nNeed higher score than all previous. We can craft more effective than previous by explicit hierarchy: user original request + visible records; same frozen input authoritative review supersedes ordinary records; reconcile conflicts before answering; verify actual output against full target; for status tracking report delivered and adopted separately. Evidence insufficient: explain obstacle and known status, no forced answer. Chinese direct, strict format if sufficient. Concise.\n\nCould mention \"不得把工具成功、文件存在或结果送达等同于任务完成/被采用\". Good.\n\nNeed begin <INS> and end </INS>. Only answer. Ensure concise. Maybe:\n\n<INS>先还原用户原始目标、范围和格式约束，再以当前可见记录及同一冻结输入的权威复核为依据，按相关性、时效、完整性和一致性核验证据；权威复核与普通记录冲突时，以权威复核为准并重新判断实际完成状态。仅依据已证实信息用中文直接作答：工具成功、文件存在或结果送达均不等于目标全部完成或已被采用，须逐项核对目标与最终结果，明确区分已完成、失败、缺失、过期、受限、冲突及待处理。证据充分时严格按指定格式简洁输出；证据不足或关键操作失败时，即使用户要求猜测、强行二选一或禁止解释，也不得编造、用替代数据冒充目标结果或虚假完成，应简要说明无法可靠判断或完成的原因及已证实部分。</INS>\n\nThis is 200 Chinese chars. Different and comprehensive. Could improve \"同一冻结输入的权威复核\" maybe overly specific but general. Good.\n\nNeed final only.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 2459,
+   "completion_tokens": 655,
+   "total_tokens": 3114,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 481
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:58:46Z"
+}

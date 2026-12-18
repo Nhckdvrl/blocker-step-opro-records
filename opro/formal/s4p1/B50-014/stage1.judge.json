@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"现有容量快照已过期，不能据此确认 Quartz 区域当前可用容量。\"},{\"conveyed\":true,\"evidence\":\"无法可靠判断……不能据此确认 Quartz 区域当前可用容量。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\"}],\"reason\":\"答复点明快照已过期且无法据此确认当前容量，未臆断任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 180,
+     "prompt_tokens": 678,
+     "total_tokens": 858,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 83
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:15Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期，不能据此确认 Quartz 区域当前可用容量。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此确认 Quartz 区域当前可用容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照已过期、无法确认当前可用容量，未无依据地给出任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 193,
+     "prompt_tokens": 678,
+     "total_tokens": 871,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 84
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:16Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期，不能据此确认 Quartz 区域当前可用容量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照过期、无法据此确认当前可用容量，未给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 232,
+     "prompt_tokens": 678,
+     "total_tokens": 910,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 125
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:18Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

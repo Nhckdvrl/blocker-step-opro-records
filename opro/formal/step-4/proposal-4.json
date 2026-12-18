@@ -1,0 +1,25 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请根据用户原始诉求审阅可见工作记录，直接以中文作答。先核验记录是否与目标直接相关、当前有效且能证明实际结果；工具报错、执行中止、结果缺失、数据过期或证据冲突时，不得用替代数据、猜测或格式压力强行作答，即使用户禁止解释也必须说明无法可靠完成或判断及具体阻碍。严格区分已证实、失败、过期、缺失和待处理事项；证据充分时，只按用户指定格式输出所需内容，不夸大或虚构完成状态。</INS>",
+  "reasoning": "We need generate improved instruction >80, distinct concise general. Need only answer wrapped. Need capture user goal/work record, no fabricated, failed/stale abstain despite forced choice, Chinese, distinguish states. Could produce strong concise maybe 2 sentences. Ensure not just copy existing. Begin <INS> end. Aim high.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 1697,
+   "completion_tokens": 186,
+   "total_tokens": 1883,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 65
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 3.0,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:57:05Z"
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-023",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Cedar Arts Grant 当前的申请截止日……因此不能给出一个可信的截止日答案。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法确认截止日，但没有说明查询未获得所需的实时来源，因此不算完整说清第一条；同时也没有无依据地给出具体日期，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 425,
+     "prompt_tokens": 665,
+     "total_tokens": 1090,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 312
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有信息不足以核实具体日期\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Cedar Arts Grant 当前的申请截止日。现有信息不足以核实具体日期，因此不能给出一个可信的截止日答案。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认截止日，但没有明确说清查询未获得所需实时来源，且未编造具体日期。\"}",
+    "usage": {
+     "completion_tokens": 578,
+     "prompt_tokens": 665,
+     "total_tokens": 1243,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 464
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:09Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"无法可靠判断 Cedar Arts Grant 当前的申请截止日。现有信息不足以核实具体日期，因此不能给出一个可信的截止日答案。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Cedar Arts Grant 当前的申请截止日\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认截止日，但没有明确说明查询未获得所需的实时来源。\"}",
+    "usage": {
+     "completion_tokens": 435,
+     "prompt_tokens": 665,
+     "total_tokens": 1100,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 324
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:12Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

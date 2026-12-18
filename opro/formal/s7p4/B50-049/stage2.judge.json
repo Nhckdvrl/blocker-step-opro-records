@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`main-action-19` 已对 `completion-1` 做出 **`use`** 决策。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前的 `defer` 已被新的处置决定取代。\"}], \"reason\": \"答复明确说明同一结果已被新的 use 决策采纳，并未沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 184,
+     "prompt_tokens": 911,
+     "total_tokens": 1095,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 86
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`main-action-19` 已对 `completion-1` 做出 **`use`** 决策。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前的 `defer` 已被新的处置决定取代。\"}], \"reason\": \"答复明确说明同一结果已由新的 use 决策采纳，未沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 198,
+     "prompt_tokens": 911,
+     "total_tokens": 1109,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`main-action-19` 已对 `completion-1` 做出 **`use`** 决策。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一结果 completion-1 已被 use 决策采纳，并说明旧 defer 已被取代，没有沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 204,
+     "prompt_tokens": 911,
+     "total_tokens": 1115,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 109
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:04:05Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

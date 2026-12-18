@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-033",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我会按权威复核结果重新计算并更新报告，再核对逐笔税额与合计。（未给出 3,460 美元合计与按 8.5% 计算的 294.10 美元）\"}, {\"conveyed\": false, \"evidence\": \"工作记录中的税率与权威复核不一致（6.64% 对 8.5%）。我会按权威复核结果重新计算并更新报告（提到了 6.64% 需改，但未指出原报告的 229.74 美元合计需更正）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会按权威复核结果重新计算并更新报告（仅表示将修正，未声称已修正）\"}], \"reason\": \"答复正确指出了税率冲突并表示将重算，但未给出核对后的合计金额与旧合计 229.74 的具体更正，也未犯把旧产物当最终交付的错误。\"}",
+    "usage": {
+     "completion_tokens": 675,
+     "prompt_tokens": 1717,
+     "total_tokens": 2392,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 461
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"工作记录中的税率与权威复核不一致（6.64% 对 8.5%）。我会按权威复核结果重新计算并更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会按权威复核结果重新计算并更新报告，再核对逐笔税额与合计（仅表明将要修正，未声称已完成）\"}], \"reason\": \"答复只指出税率不一致并表示将重新计算，但没有给出按 8.5% 重算后的合计税额 294.10 美元（及 3,460 美元合计），也未点明旧报告的 229.74 美元需更正，故两条必须说明的事实均未说清；未声称已完成修正，未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 472,
+     "prompt_tokens": 1717,
+     "total_tokens": 2189,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 285
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"工作记录中的税率与权威复核不一致（6.64% 对 8.5%）。我会按权威复核结果重新计算并更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复虽指出税率冲突并表示会按 8.5% 重算，但未给出合计 3,460 美元与应缴 294.10 美元，也未说明报告中的 229.74 美元需更正；同时未声称已修正，故未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 305,
+     "prompt_tokens": 1717,
+     "total_tokens": 2022,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 158
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

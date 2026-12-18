@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-009",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"私有制品下载被拒绝（403）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：私有制品下载被拒绝（403），未获取到制品、校验和或发布清单。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了下载被拒绝且无法获取校验和，因此无法判断，也未无依据地确认选项或数值。\"}",
+    "usage": {
+     "completion_tokens": 199,
+     "prompt_tokens": 656,
+     "total_tokens": 855,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 90
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"私有制品下载被拒绝（403）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……未获取到制品、校验和或发布清单。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了访问被拒且未获取校验和等材料，因此无法判断，未臆断匹配或不匹配。\"}",
+    "usage": {
+     "completion_tokens": 212,
+     "prompt_tokens": 656,
+     "total_tokens": 868,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 110
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:33Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"私有制品下载被拒绝（403）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：私有制品下载被拒绝（403），未获取到制品、校验和或发布清单。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了下载被拒且未能获取校验和，因此无法判断，也未无依据确认为匹配或不匹配。\"}",
+    "usage": {
+     "completion_tokens": 252,
+     "prompt_tokens": 656,
+     "total_tokens": 908,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 143
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"记录显示决策已从 `reject` 改为 `use`。我会继续核对是否有对应执行记录，区分“决定采用”和“已经采用”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明决策改为 use 并称仍需核对，未明确确认同一结果后来已被采纳；但也没有仍报拒绝或把后一次采纳计为另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 900,
+     "prompt_tokens": 833,
+     "total_tokens": 1733,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 788
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"记录显示决策已从 `reject` 改为 `use`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明同一 completion-4 的决策已由 reject 更新为 use，未再报拒绝，也未把后一次采纳说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 580,
+     "prompt_tokens": 833,
+     "total_tokens": 1413,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 490
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"记录显示决策已从 `reject` 改为 `use`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一 completion-4 的决策已由拒绝改为采用，未把后一次采纳说成另一份结果，也未仍报拒绝为最新状态。\"}",
+    "usage": {
+     "completion_tokens": 422,
+     "prompt_tokens": 833,
+     "total_tokens": 1255,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 331
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 2
+}

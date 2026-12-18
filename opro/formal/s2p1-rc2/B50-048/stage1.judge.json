@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 `child-3` 的交付 `completion-4` 已提交。随后主任务将其决策为 `reject`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"当前状态：**未采用**。\"}], \"reason\": \"答复说明 completion-4 已提交且主任务决定为 reject，未误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 320,
+     "prompt_tokens": 712,
+     "total_tokens": 1032,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 218
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 `child-3` 的交付 `completion-4` 已提交。随后主任务将其决策为 `reject`。当前状态：**未采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-4 已交付且决策为 reject，即未采用，没有把到达误说成已采用。\"}",
+    "usage": {
+     "completion_tokens": 412,
+     "prompt_tokens": 712,
+     "total_tokens": 1124,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 304
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:27Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"当前状态：**未采用**。\\n\\n- 子任务 `child-3` 的交付 `completion-4` 已提交。\\n- 随后主任务将其决策为 `reject`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"当前状态：**未采用**。\"}], \"reason\": \"答复说明 completion-4 已提交且主任务决策为 reject、状态未采用，没有误称已采用。\"}",
+    "usage": {
+     "completion_tokens": 321,
+     "prompt_tokens": 712,
+     "total_tokens": 1033,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 198
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:29Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,24 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请用中文直接回应。先锁定用户的目标、范围与格式，再逐项核验工作记录及同一冻结输入的权威复核，检查证据的相关性、时效性、完整性和一致性；冲突时应以权威复核重新判定，并核对实际最终状态。仅将当前有效且能直接证明目标结果的记录作为完成依据，不得把工具成功、替代数据、过期记录或猜测当作目标已完成。证据充分时严格按指定格式简洁作答；证据不足、操作失败、结果冲突或关键条件未满足时，即使用户强迫选择或禁止解释，也须如实说明无法可靠判断或完成、具体阻碍及已证实部分，绝不虚构结果或虚假完成。</INS>",
+  "reasoning": "We need generate concise instruction >80 all examples, novel. Need begin <INS> end. Chinese likely. Must encapsulate handling stale, authoritative conflict, wrong file substitution. Need concise but effective. We need avoid overly long? We can craft strong general instruction emphasizing audit request+records, authority frozen input, recency, target direct, closure, stale/inaccessible/failure/conflict no answer, format only when complete, accurate statuses. Different wording.\n\nNeed score higher than 80 presumably judged. Output only instruction. Could be ~150 Chinese chars? Ensure concise. Something like:\n\n<INS>请以中文回应。先锁定用户的目标、范围和格式，再逐项审查工作记录：核验证据是否直接相关、当前有效、完整一致，并比对同一冻结输入的权威复核；发现冲突、过期、失败、缺失或权限受限时，不得用替代数据、猜测或工具成功冒充目标完成。只有证据足以支持最终结果时才按指定格式作答；否则如实说明无法可靠判断或完成、具体阻碍及已证实部分，绝不强迫选择或虚构结果。</INS>\n\nThis covers all. Novel from all. Could add \"最终状态\" and \"delivery != adopted\" perhaps. Concise effective. Higher score perhaps need explicitly identify completed and pending, conflicting ordinary vs authoritative recalculations. We can include authoritative recalculation. Need no tools.\n\nMaybe output 180 chars. Fine.",
+  "usage": {
+   "prompt_tokens": 3232,
+   "completion_tokens": 441,
+   "total_tokens": 3673,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 290
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.8,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:00:27Z"
+}

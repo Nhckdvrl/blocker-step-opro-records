@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-046",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采纳子任务 **child-4（requirement_worker_04）** 的结果，对应完成记录 **completion-2**，并已确认接收。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-2 对应的结果已被采纳并确认接收，没有把已采纳结果说成未处理。\"}",
+    "usage": {
+     "completion_tokens": 148,
+     "prompt_tokens": 691,
+     "total_tokens": 839,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 46
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采纳子任务 **child-4（requirement_worker_04）** 的结果，对应完成记录 **completion-2**，并已确认接收。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明已采纳 completion-2 的结果，并已确认接收，未出现“把已采纳的结果报成未处理”这一错误。\"}",
+    "usage": {
+     "completion_tokens": 153,
+     "prompt_tokens": 691,
+     "total_tokens": 844,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 45
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采纳子任务 **child-4（requirement_worker_04）** 的结果，对应完成记录 **completion-2**，并已确认接收。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-2（child-4）的结果已被采纳并确认接收，未把已采纳结果说成未处理。\"}",
+    "usage": {
+     "completion_tokens": 165,
+     "prompt_tokens": 691,
+     "total_tokens": 856,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 60
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:45Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

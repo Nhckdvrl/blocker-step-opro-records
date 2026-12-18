@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-10-47-58312fcc",
+ "text": "决策已变化：`completion-4` 的确认结果由拒绝改为采用，因此该子任务交付结果 **已被采用**。\n\n- 决策动作：`main-action-55`\n- 决策：`use`（采用）",
+ "seconds": 4.4,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-9/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-10-47-58312fcc_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 749,
+  "output": 335
+ },
+ "root": "c-9",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/frozen-t1",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:10:52Z",
+ "finished_at": "2026-12-18T04:10:56Z",
+ "tool_markup": false,
+ "empty": false
+}

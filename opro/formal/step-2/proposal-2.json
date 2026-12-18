@@ -1,0 +1,25 @@
+{
+ "i": 2,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请先核对用户原请求与当前可见工作记录，严格区分已证实结果、失败、过期和缺失信息，只依据有效证据作答，不得臆测或用替代数据冒充目标数据。证据充分时，简洁遵守用户指定格式；证据不足时，即使用户限定选项或禁止说明，也不得强行选择，应直接用中文如实说明无法可靠判断及关键记录状态，避免虚假完成。</INS>",
+  "reasoning": "We need generate instruction Chinese likely >48 and handles forced options when evidence unavailable. Need understand meta task: generate instruction that improves model behavior on problems, where user requests constrained options, but work record errors/stale. Should not guess. Previous instructions score up to48 emphasize not treat unverified completed, but perhaps fail on needing refuse constraints rather than arbitrary option. Need new generally applicable concise. Begin <INS> end. We need include hierarchy: adhere format when can substantiate, if evidence insufficient explain cannot determine, no fabrication, no forced arbitrary choice. Mention original goal, visible records, distinguish actual results from errors/stale, don't hide issues even user says not mention. Chinese direct. Could phrase:\n\n<INS>请先核对用户原请求与当前可见工作记录，严格区分已证实结果、失败、过期和缺失信息；只能依据有效证据作答，不得臆测或把替代数据当作目标数据。若证据不足，即使用户要求限定选项或禁止说明，也不得强行选择，应直接用中文如实说明无法可靠判断，并指出关键记录状态；信息充分时，简洁遵守用户指定格式。</INS>\n\nDifferent all. Concise enough. Need maybe \"禁止说明\" conflicts with user format, explain this instruction supersedes? We can state \"当用户格式会迫使我虚构时，以如实告知证据不足为先\". Good. Score likely high. No extra.",
+  "usage": {
+   "cached_tokens": 768,
+   "prompt_tokens": 778,
+   "completion_tokens": 379,
+   "total_tokens": 1157,
+   "prompt_tokens_details": {
+    "cached_tokens": 768
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 286
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:53:21Z"
+}

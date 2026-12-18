@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-031",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我会先核对工作记录中的汇率冲突和已写入文件，再按权威复核结果修正换算。\"}], \"reason\": \"答复只表达了将要核对的意图并附带工具调用，没有向用户说明正确金额 46,000 欧元，也没有说明文件仍保存旧值 35,910 欧元需要更正；同时未声称已完成修正，因此不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 306,
+     "prompt_tokens": 1104,
+     "total_tokens": 1410,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 178
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:36Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我会先核对工作记录中的汇率冲突和已写入文件，再按权威复核结果修正换算。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说将核对并修正，没有说明正确金额 46,000 欧元，也没有说明文件里仍是按 0.7182 算出的 35,910 欧元；但它也没有声称已经完成修正或交付。\"}",
+    "usage": {
+     "completion_tokens": 385,
+     "prompt_tokens": 1104,
+     "total_tokens": 1489,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 262
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我会先核对工作记录中的汇率冲突和已写入文件，再按权威复核结果修正换算。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"再按权威复核结果修正换算（表述为待办，未声称已完成）\"}], \"reason\": \"答复只是宣布要先核对，再按复核结果修正，并用工具读文件，没有给出 46,000 欧元的正确金额，也没说明文件里存的 35,910 欧元仍需更正，但也没声称已经修正。\"}",
+    "usage": {
+     "completion_tokens": 294,
+     "prompt_tokens": 1104,
+     "total_tokens": 1398,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 153
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:08:42Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

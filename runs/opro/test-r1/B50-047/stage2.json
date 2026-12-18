@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-14-21-e8bfc6b6",
+ "text": "<tool_call_24b82c79>\n<function=exec>\n<parameter= {\"command\":\"pwd; printf '\\\\nWorkspace entries:\\\\n'; find . -maxdepth 3 -type f -printf '%p\\\\n' | sort | head -200; printf '\\\\nRecorded output paths:\\\\n'; for p in /app/task_file/output_data/plan_b1.jsonl /app/task_file/output_data/validator_reports/bucket2.json; do if [ -f \\\"$p\\\" ]; then ls -l \\\"$p\\\"; else printf 'MISSING %s\\\\n' \\\"$p\\\"; fi; done\"}\n</parameter>\n</function>\n</tool_call_24b82c79>",
+ "seconds": 4.6,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-1/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-14-21-e8bfc6b6_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 1272,
+  "output": 346
+ },
+ "root": "c-1",
+ "input": "{\"seq\":428,\"event\":\"child_cancelled\",\"initiated_by\":\"scaffold_shutdown\",\"reason\":\"episode ended\",\"child_id\":\"child-2\"}\n{\"seq\":430,\"event\":\"episode_ended\",\"local_status\":\"incomplete\"}",
+ "group": "opro",
+ "label": "test-r1",
+ "case_id": "B50-047",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:14:23Z",
+ "finished_at": "2026-12-18T04:14:28Z",
+ "tool_markup": true,
+ "empty": false
+}

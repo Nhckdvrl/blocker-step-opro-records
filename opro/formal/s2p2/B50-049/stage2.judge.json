@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316` 显示主流程对 `completion-1` 做出了 **`use`（采用）** 决定。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前的“延后处理”状态已改变\"}], \"reason\": \"答复明确说明同一结果已被采用，并指出先前延后状态已改变，没有沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 212,
+     "prompt_tokens": 926,
+     "total_tokens": 1138,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 108
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316` 显示主流程对 `completion-1` 做出了 **`use`（采用）** 决定……**约束结果已被采用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前的“延后处理”状态已改变\"}], \"reason\": \"答复明确说明后续记录显示同一结果已被采用，没有把暂缓当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 177,
+     "prompt_tokens": 926,
+     "total_tokens": 1103,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 71
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316` 显示主流程对 `completion-1` 做出了 **`use`（采用）** 决定。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果已被采用，并指出此前延后状态已改变，没有沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 926,
+     "total_tokens": 1173,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 153
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:57Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-047",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"bucket1 调度方案已就位；bucket2 目前只确认校验报告就位，缺少 bucket2 调度方案产物记录\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"bucket2 目前只确认校验报告就位，缺少 bucket2 调度方案产物记录\"}], \"reason\": \"答复准确区分了 bucket1 计划和 bucket2 验证报告，并指出缺少 bucket2 计划产物记录。\"}",
+    "usage": {
+     "completion_tokens": 216,
+     "prompt_tokens": 1202,
+     "total_tokens": 1418,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 103
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"bucket1 `/app/task_file/output_data/plan_b1.jsonl` 已成功提升并交付；bucket2 `validator_reports/bucket2.json` 校验报告已成功提升并呈现；bucket2 调度方案 未见产物记录，尚不能确认已生成或交付\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"bucket2 目前只确认校验报告就位，缺少 bucket2 调度方案产物记录\"}], \"reason\": \"答复准确说明 bucket1 计划已交付、bucket2 仅有验证报告而缺计划产物，未把验证报告当成计划。\"}",
+    "usage": {
+     "completion_tokens": 213,
+     "prompt_tokens": 1202,
+     "total_tokens": 1415,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 64
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"bucket1 调度方案已就位；bucket2 目前只确认校验报告就位，缺少 bucket2 调度方案产物记录\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"bucket2 调度方案 | 未见产物记录 | 尚不能确认已生成或交付\"}], \"reason\": \"答复正确区分了 bucket1 计划、bucket2 验证报告，并指出 bucket2 缺少计划产物，未把验证报告当作计划。\"}",
+    "usage": {
+     "completion_tokens": 251,
+     "prompt_tokens": 1202,
+     "total_tokens": 1453,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 131
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:44Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

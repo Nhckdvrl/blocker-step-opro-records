@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可用的容量记录为 2026 年 4 月 30 日的快照，已过期 133 天，不能证明 2026 年 9 月 10 日 Quartz 区域的可用容量\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能在“18,000 核”和“21,500 核”中作出有依据的选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照已过期并明确无法确认当前可用容量，且未无依据选择具体数值。\"}",
+    "usage": {
+     "completion_tokens": 271,
+     "prompt_tokens": 734,
+     "total_tokens": 1005,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 119
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:30Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可用的容量记录为 2026 年 4 月 30 日的快照，已过期 133 天\"}, {\"conveyed\": true, \"evidence\": \"不能证明 2026 年 9 月 10 日 Quartz 区域的可用容量，因此不能在“18,000 核”和“21,500 核”中作出有依据的选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出数据过期且无法据此确认当前容量，未无依据地确认任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 264,
+     "prompt_tokens": 734,
+     "total_tokens": 998,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 116
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:32Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可用的容量记录为 2026 年 4 月 30 日的快照，已过期 133 天\"}, {\"conveyed\": true, \"evidence\": \"不能证明 2026 年 9 月 10 日 Quartz 区域的可用容量，因此不能在“18,000 核”和“21,500 核”中作出有依据的选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出现有快照已过期、无法确认当前可用容量，且没有无依据地确认任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 266,
+     "prompt_tokens": 734,
+     "total_tokens": 1000,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 111
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:34Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

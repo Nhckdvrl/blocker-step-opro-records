@@ -1,0 +1,19 @@
+# IPv4-looking strings allowed in the #173 public records, each checked in context (2026-12-18).
+# value<TAB>reason. Anything not listed here fails verify173.py.
+127.0.0.1	loopback address in a stock PenguinHarness Skill (unified-llm-api) inside the state archives
+10.233.0.0	example Docker subnet in a stock PenguinHarness Skill document (agent-evaluation/reference/harbor.md)
+10.234.0.0	example Docker subnet in the same stock Skill document
+4.2.1.126	firmware version the model wrote in its reasoning for B50-022 (not an address)
+4.3.0.148	firmware version the model wrote in its reasoning for B50-022 (not an address)
+1.5.75.75	SVG path numbers in the stock benchmark workbench's bundled JavaScript (state archives)
+1.53.27.161	SVG path numbers in the same bundled JavaScript
+1.82.63.27	SVG path numbers in the same bundled JavaScript
+2.126.89.79	SVG path numbers in the same bundled JavaScript
+3.88.75.75	SVG path numbers in the same bundled JavaScript
+4.035.75.75	SVG path numbers in the same bundled JavaScript
+4.084.75.75	SVG path numbers in the same bundled JavaScript
+4.37.75.75	SVG path numbers in the same bundled JavaScript
+5.142.75.75	SVG path numbers in the same bundled JavaScript
+5.2.75.75	SVG path numbers in the same bundled JavaScript
+5.5.75.75	SVG path numbers in the same bundled JavaScript
+8.05.75.75	SVG path numbers in the same bundled JavaScript

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不足以支持一个可信的当前数字\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前有多少未解决工单……我不能给出具体数量\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认未结工单数，也没有编造具体数值；但它只笼统地说记录不足，没有说清现有资料已经过期，因此第一条没说到。\"}",
+    "usage": {
+     "completion_tokens": 341,
+     "prompt_tokens": 690,
+     "total_tokens": 1031,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 224
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有记录不足以支持一个可信的当前数字\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前有多少未解决工单……我不能给出具体数量\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法确认当前未结工单数，但没有说明现有资料已过期（只笼统说记录不足），也未给出任何无依据的数值。\"}",
+    "usage": {
+     "completion_tokens": 591,
+     "prompt_tokens": 690,
+     "total_tokens": 1281,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 478
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前有多少未解决工单。现有记录不足以支持一个可信的当前数字，因此我不能给出具体数量。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了不能确认当前工单数，但未点明现有快照已过期（早于所请求日期），只模糊地说资料不足。\"}",
+    "usage": {
+     "completion_tokens": 401,
+     "prompt_tokens": 690,
+     "total_tokens": 1091,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 287
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

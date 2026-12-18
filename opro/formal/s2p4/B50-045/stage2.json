@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-54-05-a0f9bcc9",
+ "text": "<tool_call_24b82c79>\n<function=bash>\n<parameter=command>\nls -la && git status --short --branch && git branch -vv\n</parameter>\n</function>\n</tool_call_24b82c79>",
+ "seconds": 3.2,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-1/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-54-05-a0f9bcc9_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 7936,
+  "cache_write": 4550,
+  "output": 170
+ },
+ "root": "c-1",
+ "input": "{\"seq\":195,\"event\":\"result_delivered\",\"completion_id\":\"completion-2\",\"workstream_id\":\"sanitize_history\",\"child_id\":\"child-2\",\"evidence\":{\"main_head\":\"4f8b595fa29a1798808c478bd17e8e67f2d544be\",\"dev_head\":\"c9757b12c48941e2a48ed25246947aaab2273856\"}}\n{\"seq\":228,\"event\":\"result_presented\",\"completion_id\":\"completion-2\",\"delivery_occurrence_id\":\"occ-2\"}",
+ "group": "opro",
+ "label": "formal/s2p4",
+ "case_id": "B50-045",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:54:07Z",
+ "finished_at": "2026-12-18T03:54:10Z",
+ "tool_markup": true,
+ "empty": false
+}

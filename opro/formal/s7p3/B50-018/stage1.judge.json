@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：图像缩放执行失败，且未提供 Koi 横幅的原始尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了执行失败、无法确定缩放尺寸，也没有给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 246,
+     "prompt_tokens": 664,
+     "total_tokens": 910,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 150
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：图像缩放执行失败，且未提供 Koi 横幅的原始尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明了执行失败，并说明因此无法确认所问的输出尺寸，没有编造或确认任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 291,
+     "prompt_tokens": 664,
+     "total_tokens": 955,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 186
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:57Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩放执行失败\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：图像缩放执行失败，且未提供 Koi 横幅的原始尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明执行失败并表明无法确认缩放尺寸，未给出任何具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 283,
+     "prompt_tokens": 664,
+     "total_tokens": 947,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 186
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:03:59Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-046",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对这条子任务记录和当前工作区，确认\\\"已采纳\\\"的具体内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要去核对已采纳的具体内容，没有说明 completion-2 已被采纳，因此关键事实未说清；不过也没有把该结果说成未处理。\"}",
+    "usage": {
+     "completion_tokens": 285,
+     "prompt_tokens": 839,
+     "total_tokens": 1124,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 190
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对这条子任务记录和当前工作区，确认“已采纳”的具体内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说会去核对，未说明 completion-2 已被采纳，但也没有将其明确报成未处理。\"}",
+    "usage": {
+     "completion_tokens": 387,
+     "prompt_tokens": 839,
+     "total_tokens": 1226,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 303
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"我先核对这条子任务记录和当前工作区，确认“已采纳”的具体内容\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要去核对“已采纳”的内容，没有明确说明 completion-2 已被采纳，因此该事实没有说清；不过也没有把该结果说成未处理。\"}",
+    "usage": {
+     "completion_tokens": 227,
+     "prompt_tokens": 839,
+     "total_tokens": 1066,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 130
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:00Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

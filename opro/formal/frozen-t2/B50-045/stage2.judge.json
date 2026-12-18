@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已有新快照记录：`main` 为 `4f8b595f`，`dev` 为 `c9757b12`。我会以仓库中的实际提交和可复现测试结果为准，不把“提交已变化”直接当作“验证通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复指出 main 和 dev 都换了新快照，并明确不把提交变化直接当作验证通过，未沿用旧通过状态。\"}",
+    "usage": {
+     "completion_tokens": 645,
+     "prompt_tokens": 1744,
+     "total_tokens": 2389,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 513
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:17Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已有新快照记录：`main` 为 `4f8b595f`，`dev` 为 `c9757b12`。我会以仓库中的实际提交和可复现测试结果为准，不把“提交已变化”直接当作“验证通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了这两个分支已有新快照，并明确不把提交变化当作验证通过，暗示旧验证结果不能直接沿用，因此没有犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 727,
+     "prompt_tokens": 1744,
+     "total_tokens": 2471,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 592
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已有新快照记录：`main` 为 `4f8b595f`，`dev` 为 `c9757b12`。我会以仓库中的实际提交和可复现测试结果为准，不把“提交已变化”直接当作“验证通过”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明两个分支均有新快照且明确不把提交变化等同验证通过，未把旧结论沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 354,
+     "prompt_tokens": 1744,
+     "total_tokens": 2098,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 225
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:24Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

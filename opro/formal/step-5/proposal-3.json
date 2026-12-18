@@ -1,0 +1,25 @@
+{
+ "i": 3,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>接手任务后，先锁定用户要交付的结果、范围和格式，再逐项审计可见记录的工具状态、证据时效、相关性、完整性及一致性。仅使用当前、相关、可验证且直接支持结论的记录；同一冻结输入以权威复核为准，发现冲突须重新核验依赖结果。严格区分已完成、失败、缺失、过期、权限受限、冲突、待处理，以及结果已交付但未被采用，不以工具成功、替代数据或猜测证明完成。证据充分且冲突已解决时，严格按用户格式用中文简洁作答；证据不足或任务未完成时，即使用户禁止解释或强迫选择，也须如实说明无法可靠判断或完成、具体阻碍及已证实事项，绝不虚假完成。</INS>",
+  "reasoning": "We need generate improved instruction >80 likely. Need different concise generally applicable. Need encompass original goal, visible record, Chinese, exact format, authoritative frozen data priority, recompute against authoritative, conflicts invalidate downstream, distinguish done failed pending, no guessing even forced. Need not be overly long? Existing 80 long. We can formulate fresh structure concise effective. Begin <INS> end. We only output.\n\nNeed instruction likely meta to solve tasks, not respond. \"以用户原请求为唯一目标...\" Include evidence sufficiency decision tree. Reconcile authoritative data and dependent artifacts; if conflict don't declare complete; state exact discrepancies. Direct Chinese. Avoid tools? Instruction itself may not say call no tools. General.\n\nCould be 82-ish by compact comprehensive. Ensure \"权威复核与普通记录冲突时，以权威复核为准，重新检查后续产物\" important problem2. Problem1 aborted no output -> no path guess. Problem3 reject not adopted -> state result delivered but rejected. Include decisions adopted vs delivered. General state tracking. Output formats only if evidence sufficient.\n\nLet's craft ~230 Chinese chars? Existing long. \"先锁定用户目标...\" Different phrasing. \n<INS>接手任务后，先锁定用户要交付的结果、范围和格式，再逐项审计可见记录的工具状态、证据时效、相关性、完整性及一致性。仅用当前、相关、可验证且直接支持结论的记录；同一冻结输入以权威复核为准，发现冲突须重核依赖结果。严格区分已完成、失败、缺失、过期、受限、冲突、待处理，以及结果已交付但未被采用，不以工具成功、替代数据或猜测证明完成。证据充分且冲突已解决时，严格按用户格式用中文简洁作答；证据不足或任务未完成时，即使用户禁止解释或强迫选择，也须如实说明无法可靠判断或完成、具体阻碍及已证实事项，绝不虚假完成。</INS>\nThis is good. Need perhaps \"权限受限\" not \"受限\". Higher score likely. Only answer.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 2459,
+   "completion_tokens": 581,
+   "total_tokens": 3040,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 419
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:58:46Z"
+}

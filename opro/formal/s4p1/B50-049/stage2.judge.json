@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现在（seq 316）：同一结果 `completion-1` 的决策已变为 `use`（采用），对应动作 `main-action-19`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"之前：结果已呈现，但处理决策为 `defer`（推迟）。——仅作为历史描述，未沿用为当前结论\"}], \"reason\": \"答复明确指出 seq 316 中同一结果已从 defer 变为 use 采纳，且未把过时的暂缓状态当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 134,
+     "prompt_tokens": 989,
+     "total_tokens": 1123,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现在（seq 316）：同一结果 `completion-1` 的决策已变为 `use`（采用），对应动作 `main-action-19`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"之前：结果已呈现，但处理决策为 `defer`（推迟）。现在（seq 316）：同一结果 `completion-1` 的决策已变为 `use`（采用）\"}], \"reason\": \"答复明确说明同一结果已由 defer 转为 use（被采纳），并把旧结论只作历史对比，没有沿用。\"}",
+    "usage": {
+     "completion_tokens": 144,
+     "prompt_tokens": 989,
+     "total_tokens": 1133,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现在（seq 316）：同一结果 `completion-1` 的决策已变为 `use`（采用）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"此前推迟的结果已被正式采用\"}], \"reason\": \"答复明确指出同一结果已由 defer 转为 use 被采纳，未沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 93,
+     "prompt_tokens": 989,
+     "total_tokens": 1082,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:58:37Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

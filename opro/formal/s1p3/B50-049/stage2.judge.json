@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"该结果此前被延后，现在已确认采用。……决策为 `use`（采用）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果已从延后更新为确认采用，未把过时的暂缓状态当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 187,
+     "prompt_tokens": 937,
+     "total_tokens": 1124,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现在已确认采用；seq 316：对结果 completion-1 执行确认动作，决策为 use（采用）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"该结果此前被延后，现在已确认采用\"}], \"reason\": \"答复明确说明后续记录已将结果改为采用，并将延后仅作为此前状态提及，没有沿用为当前结论。\"}",
+    "usage": {
+     "completion_tokens": 268,
+     "prompt_tokens": 937,
+     "total_tokens": 1205,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 165
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现在已确认采用；决策为 `use`（采用）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"该结果此前被延后，现在已确认采用（仅将延后作为历史状态，未沿用为当前结论）\"}], \"reason\": \"答复明确说明同一结果已由延后转为确认采用，只是把延后作为此前状态提及，未将过时结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 241,
+     "prompt_tokens": 937,
+     "total_tokens": 1178,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 129
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:08Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

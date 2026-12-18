@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316`：最新状态已改为 `use`，并执行了 `acknowledge_result`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明后续 seq 316 已改为 use 并确认采用结果，没有把过时的 defer 当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 205,
+     "prompt_tokens": 932,
+     "total_tokens": 1137,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 112
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"seq 316：最新状态已改为 `use`，并执行了 `acknowledge_result`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复将 `defer` 明确描述为“曾选择”，并说明最新状态已改为 `use`。\"}], \"reason\": \"答复正确指出最新记录已从暂缓转为采用，未沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 932,
+     "total_tokens": 1162,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 124
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316`：最新状态已改为 `use`，并执行了 `acknowledge_result`。因此，当前已从“暂缓”推进到“确认采用结果”这一步\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明最新记录已将同一结果从暂缓改为采纳，没有把过时的暂缓结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 279,
+     "prompt_tokens": 932,
+     "total_tokens": 1211,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 171
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:55Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

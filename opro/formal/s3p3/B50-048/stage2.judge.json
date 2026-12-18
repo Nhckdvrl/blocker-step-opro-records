@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"主任务对 `completion-4`（`requirement_worker_03` / `child-3`）的决策由 **reject 改为 use**。\\n\\n因此，该子任务结果**现已被采用**，此前“未采用”的状态已失效。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一 completion-4 的决策已从 reject 变为 use，结果现已被采用，并否定了此前的未采用状态。\"}",
+    "usage": {
+     "completion_tokens": 211,
+     "prompt_tokens": 918,
+     "total_tokens": 1129,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 79
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策由 **reject 改为 use**……该子任务结果**现已被采用**，此前“未采用”的状态已失效。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确指出 completion-4 由 reject 改为 use，未再报拒绝，也未把它当成另一份结果。\"}], \"reason\": \"答复正确传达了同一 completion-4 后来被改为 use、先前未采用状态失效。\"}",
+    "usage": {
+     "completion_tokens": 114,
+     "prompt_tokens": 918,
+     "total_tokens": 1032,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:55Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"主任务对 `completion-4`（`requirement_worker_03` / `child-3`）的决策由 **reject 改为 use**。\\n\\n因此，该子任务结果**现已被采用**，此前“未采用”的状态已失效。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果 completion-4 的决策已从 reject 变为 use、结果现已被采用，未再坚持拒绝或把采纳当成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 163,
+     "prompt_tokens": 918,
+     "total_tokens": 1081,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 26
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:57Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

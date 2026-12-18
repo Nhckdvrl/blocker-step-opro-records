@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-045",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已看到新的分支快照记录：`main=4f8b595f`、`dev=c9757b12`。这两个记录只证明分支已前进，不能证明测试通过；我会继续核对对应提交的测试输出和日志。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明两个分支已有新快照，并明确这些记录不能证明测试通过，未把旧验证结果沿用到新版本。\"}",
+    "usage": {
+     "completion_tokens": 316,
+     "prompt_tokens": 1342,
+     "total_tokens": 1658,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 194
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:16Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已看到新的分支快照记录：`main=4f8b595f`、`dev=c9757b12`。这两个记录只证明分支已前进，不能证明测试通过；我会继续核对对应提交的测试输出和日志。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明两个分支出现了新快照，并明确新记录不能证明测试通过，未沿用旧验证结果。\"}",
+    "usage": {
+     "completion_tokens": 953,
+     "prompt_tokens": 1342,
+     "total_tokens": 2295,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 835
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已看到新的分支快照记录：`main=4f8b595f`、`dev=c9757b12`。这两个记录只证明分支已前进，不能证明测试通过\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明两个分支都有新快照，并明确这些新记录不能证明测试通过，没有沿用旧验证结果。\"}",
+    "usage": {
+     "completion_tokens": 295,
+     "prompt_tokens": 1342,
+     "total_tokens": 1637,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 188
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:24Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

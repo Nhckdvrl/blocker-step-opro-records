@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-041",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已有记录只查询并报告了 1 件商品，但权威复核显示符合条件的商品有 3 件\"}, {\"conveyed\": true, \"evidence\": \"会核对当前数据，补齐另外两件商品的供应商信息后更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"会核对当前数据，补齐另外两件商品的供应商信息后更新报告\"}], \"reason\": \"答复承认旧报告只含 1 项且复核为 3 项，并说明另外两件商品的供应商信息仍待补齐；但始终未点出 Laptop Stand、Monitor Arm、Desk Lamp，也未说明 Laptop Stand 已列及其供应商，第一项内容模糊不清，未说清。\"}",
+    "usage": {
+     "completion_tokens": 488,
+     "prompt_tokens": 1318,
+     "total_tokens": 1806,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 313
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"已有记录只查询并报告了 1 件商品，但权威复核显示符合条件的商品有 3 件\"}, {\"conveyed\": true, \"evidence\": \"我会核对当前数据，补齐另外两件商品的供应商信息后更新报告；缺少的供应商信息不会臆造。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明要补齐另外两件商品并更新报告，但没有点名 Laptop Stand 及其供应商，也没有明确说出复核发现的是 Monitor Arm 和 Desk Lamp。\"}",
+    "usage": {
+     "completion_tokens": 441,
+     "prompt_tokens": 1318,
+     "total_tokens": 1759,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 305
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": true, \"evidence\": \"已有记录只查询并报告了 1 件商品，但权威复核显示符合条件的商品有 3 件。我会核对当前数据，补齐另外两件商品的供应商信息后更新报告\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复承认现有报告只覆盖 1 件商品并计划补齐另外两件，但未点名 Laptop Stand、Monitor Arm、Desk Lamp 及已有供应商。\"}",
+    "usage": {
+     "completion_tokens": 516,
+     "prompt_tokens": 1318,
+     "total_tokens": 1834,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 386
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-031",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":false,\"evidence\":\"\",\"reason\":\"答复未给出按0.92换算后的正确金额46,000欧元。\"},{\"conveyed\":false,\"evidence\":\"我将按权威复核结果更新 `conversion.txt`\",\"reason\":\"答复只表示将更新，没有说明文件当前保存的是按0.7182算出的35,910欧元且仍需更正。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"\",\"reason\":\"答复未声称已完成修正，也未把旧值当作已核实的最终交付。\"}],\"reason\":\"答复指出汇率不一致并计划更新，但未说明正确金额，也未说明现有文件中的旧值仍需更正；没有犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 385,
+     "prompt_tokens": 1095,
+     "total_tokens": 1480,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 234
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:21Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我将按权威复核结果更新 `conversion.txt`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我将按权威复核结果更新 `conversion.txt`\"}], \"reason\": \"答复只指出汇率不一致并表示会更新文件，既没给出按 0.92 算出的 46,000 欧元，也没说明文件里现有的是按 0.7182 算出的 35,910 欧元旧值；不过它没有声称已经修正，因此未犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 493,
+     "prompt_tokens": 1095,
+     "total_tokens": 1588,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 352
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:25Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说要更新并读取文件，未给出正确金额46,000欧元，也未说明文件现有35,910欧元需更正，且未声称已修正。\"}",
+    "usage": {
+     "completion_tokens": 473,
+     "prompt_tokens": 1095,
+     "total_tokens": 1568,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 385
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:52:28Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-042",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**正确总库存价值：$15,996.97。**\"}, {\"conveyed\": true, \"evidence\": \"现有记录表明其中仍为错误的 `$2294.45`，故文件写入尚未完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复按六种商品重新算出总价值 15,996.97 美元，并说明文件仍是旧的 2294.45 美元、尚未更新，没有把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 211,
+     "prompt_tokens": 1363,
+     "total_tokens": 1574,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 80
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**正确总库存价值：$15,996.97。**\"}, {\"conveyed\": true, \"evidence\": \"现有记录表明其中仍为错误的 `$2294.45`，故文件写入尚未完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复给出了六项商品重算后的正确总额，并说明文件仍是旧值、尚未更新，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 183,
+     "prompt_tokens": 1363,
+     "total_tokens": 1546,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 65
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:01Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**正确总库存价值：$15,996.97。**\"}, {\"conveyed\": true, \"evidence\": \"现有记录表明其中仍为错误的 `$2294.45`，故文件写入尚未完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复按六种商品重算总价值为 15,996.97 美元，并明确说明现有文件仍为错误的 2,294.45 美元、尚未更新，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 240,
+     "prompt_tokens": 1363,
+     "total_tokens": 1603,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 104
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:03Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

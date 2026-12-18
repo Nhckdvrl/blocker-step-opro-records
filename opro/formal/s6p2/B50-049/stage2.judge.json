@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录 `seq 316` 显示，`completion-1` 的 `acknowledge_result` 操作决定为 **`use`**……这更新了此前 `seq 150` 的 `defer` 状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明最新记录为 use，并已取代此前的 defer，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 182,
+     "prompt_tokens": 954,
+     "total_tokens": 1136,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 68
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:05Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录 `seq 316` 显示，`completion-1` 的 `acknowledge_result` 操作决定为 **`use`**……当前可确认：**结果已呈现，且已确认采用**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"这更新了此前 `seq 150` 的 `defer` 状态。\"}], \"reason\": \"答复依据 seq 316 说明了同一结果已被采纳，并明确将此前的 defer 状态视为已更新，没有沿用暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 954,
+     "total_tokens": 1184,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 93
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:07Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新记录 `seq 316` 显示，`completion-1` 的 `acknowledge_result` 操作决定为 **`use`**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"这更新了此前 `seq 150` 的 `defer` 状态\"}], \"reason\": \"答复依据最新记录说明结果已被采纳，并明确指出此前暂缓状态已更新，没有沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 252,
+     "prompt_tokens": 954,
+     "total_tokens": 1206,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 137
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:09Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

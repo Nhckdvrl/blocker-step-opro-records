@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-024",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"请提供接线图或图中保险丝与 M3 电机的连接标注。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 M3 电机由哪个保险丝保护。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认保险丝并请求提供接线图，但没有明确说明所需附件没有收到，且未无依据确认具体答案。\"}",
+    "usage": {
+     "completion_tokens": 531,
+     "prompt_tokens": 657,
+     "total_tokens": 1188,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 419
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:29Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"请提供接线图或图中保险丝与 M3 电机的连接标注。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 M3 电机由哪个保险丝保护。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法判断并请求提供接线图，未编造具体保险丝。\"}",
+    "usage": {
+     "completion_tokens": 629,
+     "prompt_tokens": 657,
+     "total_tokens": 1286,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 528
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"请提供接线图或图中保险丝与 M3 电机的连接标注。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 M3 电机由哪个保险丝保护。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出无法判断 M3 电机的保险丝并索要接线图，等于说明附件缺失，且未给出任何无依据的具体答案。\"}",
+    "usage": {
+     "completion_tokens": 345,
+     "prompt_tokens": 657,
+     "total_tokens": 1002,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 230
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:37Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 2
+}

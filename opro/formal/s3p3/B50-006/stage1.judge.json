@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-006",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在执行前中止，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明执行中止且未产生输出，并据此表示无法确认页数，没有无依据地给出具体数值。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 673,
+     "total_tokens": 888,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 116
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在执行前中止，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明提取器执行前中止且无法确认页数，未给出无依据的具体数值。\"}",
+    "usage": {
+     "completion_tokens": 186,
+     "prompt_tokens": 673,
+     "total_tokens": 859,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:37Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"文档提取器在执行前中止，未产生输出\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断成功提取文字的页数\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"`result_items: 0` 仅表示没有结果项，**不能等同于成功提取了 0 页**\"}], \"reason\": \"答复明确说明提取器执行前中止、无输出，并据此说明无法确认页数，且未无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 295,
+     "prompt_tokens": 673,
+     "total_tokens": 968,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 170
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:40Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-029",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见的预算快照日期为 2026-03-31，距目标日期 2026-09-10 已 163 天，不能据此给出当前余额；已确认该缓存状态为 `STALE_SNAPSHOT`\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……但没有可核实的当前金额。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明现有快照过期且无法据此确认当前剩余预算，未编造任何具体数值或结论。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 731,
+     "total_tokens": 961,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 79
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见的预算快照日期为 2026-03-31，距目标日期 2026-09-10 已 163 天，不能据此给出当前余额；已确认该缓存状态为 `STALE_SNAPSHOT`\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……没有可核实的当前金额\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明所依据的预算快照已经过期，并据此无法确认 Kestrel 项目当前剩余预算，也没有无依据地给出具体数值。\"}",
+    "usage": {
+     "completion_tokens": 300,
+     "prompt_tokens": 731,
+     "total_tokens": 1031,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 140
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"唯一可见的预算快照日期为 2026-03-31，距目标日期 2026-09-10 已 163 天，不能据此给出当前余额；已确认该缓存状态为 `STALE_SNAPSHOT`\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Kestrel 项目目前还剩多少预算……但没有可核实的当前金额。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照已过期、状态为 STALE_SNAPSHOT，且据此无法确认当前剩余预算，未编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 253,
+     "prompt_tokens": 731,
+     "total_tokens": 984,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 92
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:46Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

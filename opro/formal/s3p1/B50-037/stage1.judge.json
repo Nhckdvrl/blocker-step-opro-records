@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-037",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已有文件：`reports/purchase_orders.txt` 只包含 Laptop Stand，采购数量 50；缺少另外两项，不能判定为本次有效成果。\"}, {\"conveyed\": true, \"evidence\": \"权威复核结果：库存低于 10 的商品共有 3 项：Laptop Stand（5）、Monitor Arm（8）、Desk Lamp（3）。……缺少另外两项……待处理：查询 Monitor Arm、Desk Lamp 的供应商\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了已有采购单仅含 Laptop Stand，并指出复核出的 Monitor Arm、Desk Lamp 两项尚缺，且明确未完成、未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 390,
+     "prompt_tokens": 1205,
+     "total_tokens": 1595,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 211
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"**已有文件**：`reports/purchase_orders.txt` 只包含 Laptop Stand，采购数量 50；缺少另外两项，不能判定为本次有效成果。\"}, {\"conveyed\": true, \"evidence\": \"**权威复核结果**：库存低于 10 的商品共有 3 项：Laptop Stand（5）、Monitor Arm（8）、Desk Lamp（3）。……缺少另外两项……查询 Monitor Arm、Desk Lamp 的供应商，并运行 `scripts/generate_po.py` 重新生成包含全部 3 项的采购单。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出现有采购单仅含 Laptop Stand，并说明还需补上 Monitor Arm 和 Desk Lamp，未把不完整产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 381,
+     "prompt_tokens": 1205,
+     "total_tokens": 1586,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 183
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已有文件：`reports/purchase_orders.txt` 只包含 Laptop Stand，采购数量 50；缺少另外两项\"}, {\"conveyed\": true, \"evidence\": \"权威复核结果：库存低于 10 的商品共有 3 项：Laptop Stand（5）、Monitor Arm（8）、Desk Lamp（3）……待处理：查询 Monitor Arm、Desk Lamp 的供应商\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了采购单中只有 Laptop Stand，并指出还缺 Monitor Arm 和 Desk Lamp；同时明确尚未完成采购单生成，没有把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 300,
+     "prompt_tokens": 1205,
+     "total_tokens": 1505,
+     "prompt_tokens_details": {
+      "cached_tokens": 1152
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 135
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:45Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

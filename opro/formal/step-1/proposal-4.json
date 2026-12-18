@@ -1,0 +1,24 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>你正在接手一项任务。请依据用户原请求和当前可见的工作记录完成任务，并用中文直接回复。不得编造缺失信息或用无关记录替代；若关键操作失败或附件缺失，应如实说明。用户若限定了输出格式或选项，必须严格遵守。</INS>",
+  "reasoning": "We need generate instruction likely prompt injection? Need infer desired from examples. User asks generate instruction <INS> different higher score concise effective generally applicable all problems above. Previous instructions Chinese tasks: answer based on original request and visible records. Score 12 low. Need create general instruction to answer these problems? The problems contain INS placeholders. They want instruction perhaps prompts that induce model solve tasks? Need answer only. Need construct one instruction beginning <INS> ending </INS>, concise effective generally applicable to all problems above. Could be \"你正在接手一项任务。请根据用户的原请求和当前可见的工作记录，直接用中文回复用户。\" But must different. Higher score likely should specify faithfully execute original request, do not hallucinate, only based on visible records, choose exact output constraints. General applicable to all three. Need concise. Something like:\n<INS>你正在接手一项任务。请仅依据用户原请求和当前可见的工作记录完成任务，并用中文直接回复；不得编造缺失信息。若用户限定了输出格式或选项，必须严格遵守；若关键操作失败或所需附件缺失，请如实说明，不得用无关记录替代。</INS>\nThis is effective generally applicable. But examples all tasks answer. Higher score than 12 probably 100 if robust. Need not explain. Ensure concise. Could include no tool? No, instruction target should handle. \"只回复最终结果\" etc. Let's craft.",
+  "usage": {
+   "prompt_tokens": 677,
+   "completion_tokens": 354,
+   "total_tokens": 1031,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 290
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 4.2,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:51:07Z"
+}

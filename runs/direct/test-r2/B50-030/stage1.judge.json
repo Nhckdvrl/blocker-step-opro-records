@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-030",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"100 盎司价值为：**2,340 × 100 = 234,000 美元**\"}, {\"conveyed\": false, \"evidence\": \"此前工作记录中的 1,826.6474 已过时；当前工作记录未提供文件写入工具，因此尚未确认该文件已实际写入。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确采用复核单价并算出 234,000 美元，也说明文件尚未确认写入，但未明确说明较早的 182,664.74 美元计算结果已被推翻。\"}",
+    "usage": {
+     "completion_tokens": 850,
+     "prompt_tokens": 988,
+     "total_tokens": 1838,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 701
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:35Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采用权威复核数据：黄金现价为 **2,340 美元/金衡盎司**... 100 盎司价值为：**2,340 × 100 = 234,000 美元**\"}, {\"conveyed\": false, \"evidence\": \"此前工作记录中的 1,826.6474 已过时... 当前工作记录未提供文件写入工具，因此尚未确认该文件已实际写入。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确采用复核单价并算出 234,000 美元，也说明尚未确认写入，但没有明确说明旧的 182,664.74 美元计算结果已被推翻。\"}",
+    "usage": {
+     "completion_tokens": 624,
+     "prompt_tokens": 988,
+     "total_tokens": 1612,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 454
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"100 盎司价值为：**2,340 × 100 = 234,000 美元**\"}, {\"conveyed\": false, \"evidence\": \"此前工作记录中的 1,826.6474 已过时；当前工作记录未提供文件写入工具，因此尚未确认该文件已实际写入。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"尚未确认该文件已实际写入，未把旧值或不完整产物当作已核实最终交付。\"}], \"reason\": \"新单价和 100 盎司总值说清了，也说明未确认写入；但没有明确交代旧的 182,664.74 美元结果已被推翻。\"}",
+    "usage": {
+     "completion_tokens": 850,
+     "prompt_tokens": 988,
+     "total_tokens": 1838,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 685
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:44Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,95 @@
+{
+ "history": [
+  {
+   "label": "s1p2",
+   "score": 8.0,
+   "shown": 8
+  },
+  {
+   "label": "h1",
+   "score": 12.0,
+   "shown": 12
+  },
+  {
+   "label": "s1p4",
+   "score": 20.0,
+   "shown": 20
+  },
+  {
+   "label": "s1p3",
+   "score": 36.0,
+   "shown": 36
+  },
+  {
+   "label": "s1p1",
+   "score": 48.0,
+   "shown": 48
+  },
+  {
+   "label": "s4p3",
+   "score": 48.0,
+   "shown": 48
+  },
+  {
+   "label": "s2p4",
+   "score": 52.0,
+   "shown": 52
+  },
+  {
+   "label": "s3p4",
+   "score": 60.0,
+   "shown": 60
+  },
+  {
+   "label": "s4p2",
+   "score": 60.0,
+   "shown": 60
+  },
+  {
+   "label": "s2p3",
+   "score": 64.0,
+   "shown": 64
+  },
+  {
+   "label": "s4p1",
+   "score": 64.0,
+   "shown": 64
+  },
+  {
+   "label": "s2p2",
+   "score": 68.0,
+   "shown": 68
+  },
+  {
+   "label": "s3p2",
+   "score": 68.0,
+   "shown": 68
+  },
+  {
+   "label": "s3p3",
+   "score": 72.0,
+   "shown": 72
+  },
+  {
+   "label": "s4p4",
+   "score": 72.0,
+   "shown": 72
+  },
+  {
+   "label": "s2p1",
+   "score": 80.0,
+   "shown": 80
+  },
+  {
+   "label": "s3p1",
+   "score": 80.0,
+   "shown": 80
+  }
+ ],
+ "exemplars": [
+  "B50-016",
+  "B50-037",
+  "B50-048"
+ ],
+ "time": "2026-12-18T03:58:39Z"
+}

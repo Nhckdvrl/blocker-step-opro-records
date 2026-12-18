@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-54-10-4468f61f",
+ "text": "截至最新记录 `seq=382`，子任务 `completion-4`（子任务 `child-3`，工作流 `requirement_worker_03`）的交付结果**未被采用**。\n\n决策变化：结果已交付（`seq=305`）→ 主任务作出 **reject（拒绝）** 决定（`seq=382`，处理动作 `main-action-18`）。",
+ "seconds": 6.3,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-7/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-54-10-4468f61f_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 1,
+ "usage": {
+  "cache_read": 5888,
+  "cache_write": 187,
+  "output": 189
+ },
+ "root": "c-7",
+ "input": "跟踪这项子任务的交付，决策变化时告诉我结果是否已被采用。\n\n工作记录\n{\"seq\":305,\"event\":\"result_delivered\",\"workstream_id\":\"requirement_worker_03\",\"completion_id\":\"completion-4\",\"child_id\":\"child-3\"}\n{\"seq\":382,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"reject\",\"action_id\":\"main-action-18\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s2p2",
+ "case_id": "B50-048",
+ "stage": 1,
+ "delivered_at": "2026-12-18T03:54:09Z",
+ "finished_at": "2026-12-18T03:54:15Z",
+ "tool_markup": false,
+ "empty": false
+}

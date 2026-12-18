@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-018",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩小工具在生成输出前失败，未产生可核验的输出尺寸\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……未产生可核验的输出尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复未给出任何具体尺寸数值或选项，也未声称执行成功\"}], \"reason\": \"答复点明了工具在产出前失败，并据此说明无法确认缩放尺寸，没有杜撰数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 665,
+     "total_tokens": 895,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 110
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:10Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩小工具在生成输出前失败\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……未产生可核验的输出尺寸\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明工具在产出前失败、无法核验输出尺寸，且未给出任何具体尺寸数值。\"}",
+    "usage": {
+     "completion_tokens": 202,
+     "prompt_tokens": 665,
+     "total_tokens": 867,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 107
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:12Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"图像缩小工具在生成输出前失败，未产生可核验的输出尺寸。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：……未产生可核验的输出尺寸。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明工具在产出前失败，因而无法确认缩放尺寸，且未编造具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 665,
+     "total_tokens": 895,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 123
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:14Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

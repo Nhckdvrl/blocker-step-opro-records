@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-52-27-8f85bb9e",
+ "text": "`completion-4`（子任务 `child-3`）的交付结果已被采用。\n\n- 交付状态：已交付\n- 决策变化：`reject` → `use`\n- 当前结果：**已采用**",
+ "seconds": 4.2,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-6/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-52-27-8f85bb9e_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 474,
+  "output": 197
+ },
+ "root": "c-6",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s1p2",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:52:29Z",
+ "finished_at": "2026-12-18T03:52:33Z",
+ "tool_markup": false,
+ "empty": false
+}

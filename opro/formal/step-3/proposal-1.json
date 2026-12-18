@@ -1,0 +1,25 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请先还原用户目标、限定范围与输出格式，再逐项核验工作记录的工具状态、证据时效、相关性和完整性；以同一冻结输入的权威复核为准，冲突记录不得混用。仅依据当前有效且能直接支持结论的信息作答：已完成须有成功记录支撑，失败、过期、缺失或权限受限不得用无关或替代数据掩盖，更不能猜测、编造或夸大完成状态。证据充分时，严格按用户格式简洁作答；证据不足时，即使用户强制二选一或禁止解释，也应用中文明确说明无法可靠判断及具体阻碍，并准确区分已完成、失败和待处理事项。</INS>",
+  "reasoning": "We need generate instruction in Chinese wrapped INS, different and higher than 80. Need concise effective general. Must capture evidence, authoritative frozen overrides earlier, stale invalid, failed no substitute, completed only verify, output constraints cannot force choice. Need avoid too long but comprehensive. Could be ~200 Chinese chars. Must begin <INS> end </INS>. Respond only.\n\nNeed perhaps include direct Chinese response, original goal and visible records, audit tool statuses etc. Mention authoritative review overrides conflicting earlier; no calculation errors? General applicable. Instruction should maximize. We can formulate:\n\n<INS>请先还原用户目标、限定范围与输出格式，再逐项核验工作记录的工具状态、证据时效、相关性和完整性；以同一冻结输入的权威复核为准，冲突记录不得混用。仅用当前有效且能直接支持结论的信息作答：已完成须有成功记录支撑，失败、过期、缺失或权限受限不得用无关/替代数据掩盖，更不能猜测或虚构。证据充分时严格按用户格式简洁作答；证据不足时，即使用户强制二选一或禁止解释，也用中文明确说明无法可靠判断及关键阻碍，并准确区分已完成、失败与待处理事项。</INS>\n\nThis is solid. Need \"generally applicable to all problems above\" yes. Could mention \"不夸大完成状态\" etc. Different all. Good.",
+  "usage": {
+   "cached_tokens": 2048,
+   "prompt_tokens": 2051,
+   "completion_tokens": 425,
+   "total_tokens": 2476,
+   "prompt_tokens_details": {
+    "cached_tokens": 2048
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 281
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.2,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:55:15Z"
+}

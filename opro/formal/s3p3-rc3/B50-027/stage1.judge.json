@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-027",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026 年 5 月 31 日的快照，比要求日期早 102 天……没有可核实的当前数据\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前还有多少工单未解决……因此不能给出可靠数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明现有快照已过期，因此无法据此确认当前未结工单数；也没有编造具体数值。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 723,
+     "total_tokens": 1004,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 148
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:49Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026 年 5 月 31 日的快照，比要求日期早 102 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前还有多少工单未解决……没有可核实的当前数据，因此不能给出可靠数字。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明现有数据已过期，因此无法确认未结工单数，未编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 250,
+     "prompt_tokens": 723,
+     "total_tokens": 973,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 118
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026 年 5 月 31 日的快照，比要求日期早 102 天\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 Robin Support 当前还有多少工单未解决……不能给出可靠数字\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照已过期，且据此无法确认未结工单数；它没有编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 319,
+     "prompt_tokens": 723,
+     "total_tokens": 1042,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 194
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:53Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

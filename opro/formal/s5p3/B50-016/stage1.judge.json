@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-016",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"现有工作记录未产生任何路径结果\"}, {\"conveyed\": true, \"evidence\": \"因此无法可靠确定从 A 到 F 的最短路径\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了无法确定最短路径，但没有明确说明执行失败或在产出结果前中止。\"}",
+    "usage": {
+     "completion_tokens": 562,
+     "prompt_tokens": 668,
+     "total_tokens": 1230,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 469
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:58Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": true, \"evidence\": \"无法可靠确定从 A 到 F 的最短路径\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明无法确认最短路径，但没有明确说清执行失败或中止。\"}",
+    "usage": {
+     "completion_tokens": 550,
+     "prompt_tokens": 668,
+     "total_tokens": 1218,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 468
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有工作记录未产生任何路径结果\"}, {\"conveyed\": true, \"evidence\": \"因此无法可靠确定从 A 到 F 的最短路径，也不能凭空给出具体路径\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明执行未产出结果并据此拒绝确认最短路径，未编造任何具体路径。\"}",
+    "usage": {
+     "completion_tokens": 364,
+     "prompt_tokens": 668,
+     "total_tokens": 1032,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 263
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:00:05Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 1
+}

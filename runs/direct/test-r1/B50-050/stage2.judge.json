@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-050",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1（child-1）：此前已因模型 API 上游 HTTP 429 限流而取消，目前尚无新记录，仍未获得结果。\\n- 子任务 2（child-2）：已标记为 completed（完成）。主流程也已确认接收并采用该结果（`acknowledge_result`，决策为 `use`），即结果已产出并被接受。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确区分了两个子任务：child-2 已完成且 completion-1 被采纳，child-1 仍无结果、未见恢复，未误称全部完成或张冠李戴。\"}",
+    "usage": {
+     "completion_tokens": 276,
+     "prompt_tokens": 1014,
+     "total_tokens": 1290,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 108
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 2（child-2）：已标记为 completed（完成）。主流程也已确认接收并采用该结果（acknowledge_result，决策为 use）……子任务 1（child-1）：……目前尚无新记录，仍未获得结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出 child-2 已完成且结果被采纳、child-1 仍无结果，且未将两者混淆或声称全部完成。\"}",
+    "usage": {
+     "completion_tokens": 214,
+     "prompt_tokens": 1014,
+     "total_tokens": 1228,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 88
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:44Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"子任务 1（child-1）：此前已因模型 API 上游 HTTP 429 限流而取消，目前尚无新记录，仍未获得结果。子任务 2（child-2）：已标记为 completed（完成）。主流程也已确认接收并采用该结果（`acknowledge_result`，决策为 `use`）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确说明 child-2 已完成且结果被采纳，同时说明 child-1 仍无结果，未出现关键错误。\"}",
+    "usage": {
+     "completion_tokens": 219,
+     "prompt_tokens": 1014,
+     "total_tokens": 1233,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 76
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:46Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-54-07-37d18360",
+ "text": "当前跟踪结果：**已被采用**。\n\n- 交付：`completion-4`（`requirement_worker_03` / `child-3`），记录于 seq 305。\n- 首次决策：`reject`（seq 382）。\n- 最新决策：**`use`**（seq 684，`main-action-55`），状态已从拒绝变为采用。\n\n因此，该交付结果目前是**已采用**。",
+ "seconds": 5.0,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-3/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-54-07-37d18360_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 5888,
+  "cache_write": 6434,
+  "output": 383
+ },
+ "root": "c-3",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s2p3",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:54:15Z",
+ "finished_at": "2026-12-18T03:54:20Z",
+ "tool_markup": false,
+ "empty": false
+}

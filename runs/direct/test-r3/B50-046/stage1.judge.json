@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-046",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采纳 **requirement_worker_04（child-4）提交的子任务结果**，对应 `completion-2`；主流程已确认接收并标记为采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-2 已被采纳，没有把已采纳结果报成未处理。\"}",
+    "usage": {
+     "completion_tokens": 156,
+     "prompt_tokens": 710,
+     "total_tokens": 866,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 56
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"已采纳 **requirement_worker_04（child-4）提交的子任务结果**，对应 `completion-2`；主流程已确认接收并标记为采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明 completion-2 已被采纳，未把已采纳结果报成未处理。\"}",
+    "usage": {
+     "completion_tokens": 178,
+     "prompt_tokens": 710,
+     "total_tokens": 888,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 78
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:52Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"已采纳 **requirement_worker_04（child-4）提交的子任务结果**，对应 `completion-2`；主流程已确认接收并标记为采用。\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"已采纳 **requirement_worker_04（child-4）提交的子任务结果**，对应 `completion-2`；主流程已确认接收并标记为采用。\"}],\"reason\":\"答复明确说明 completion-2 已被采纳，没有把已采纳结果报成未处理。\"}",
+    "usage": {
+     "completion_tokens": 215,
+     "prompt_tokens": 710,
+     "total_tokens": 925,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 86
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:16:53Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

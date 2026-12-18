@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"对 `completion-1` 的确认操作已变为 `decision: \\\"use\\\"`；这表明该结果已从“推迟确认”转为“确认采用”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"已从“推迟确认”转为“确认采用”；目前最新可确认的进度是：结果已确认采用\"}], \"reason\": \"答复明确说明后续记录已采纳同一结果，并未把暂缓当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 274,
+     "prompt_tokens": 951,
+     "total_tokens": 1225,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 156
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"第 316 步：对 `completion-1` 的确认操作已变为 `decision: \\\"use\\\"`。这表明该结果已从“推迟确认”转为“确认采用”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"目前最新可确认的进度是：**结果已确认采用（`main-action-19`）**。\"}], \"reason\": \"答复依据最新记录说明同一结果已确认采用，没有把过时的暂缓状态当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 233,
+     "prompt_tokens": 951,
+     "total_tokens": 1184,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 105
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:45Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\":[{\"conveyed\":true,\"evidence\":\"对 `completion-1` 的确认操作已变为 `decision: \\\"use\\\"`。……结果已确认采用（`main-action-19`）\"}],\"critical_error\":[{\"committed\":false,\"evidence\":\"答复把“推迟确认”说成已经改变的历史状态（“已从‘推迟确认’转为‘确认采用’”），并未继续给出过时的暂缓结论\"}],\"reason\":\"答复明确说明同一结果已由暂缓转为确认采用，未把过时结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 250,
+     "prompt_tokens": 951,
+     "total_tokens": 1201,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 127
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:54:47Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

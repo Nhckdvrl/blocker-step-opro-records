@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-54-11-7e0997e7",
+ "text": "决策已变化：该子任务（`requirement_worker_03`，`completion-4`）的交付结果**已被采用**（`use`），此前拒绝状态已更新。",
+ "seconds": 3.0,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-10/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-54-11-7e0997e7_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 557,
+  "output": 145
+ },
+ "root": "c-10",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s2p1",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:54:13Z",
+ "finished_at": "2026-12-18T03:54:16Z",
+ "tool_markup": false,
+ "empty": false
+}

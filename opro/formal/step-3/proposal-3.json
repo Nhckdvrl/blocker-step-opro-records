@@ -1,0 +1,25 @@
+{
+ "i": 3,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请用中文直接作答。先还原用户原请求的目标与输出限制，再审查可见工作记录的数据来源、关联性、时效、权威性、工具状态及最终结果；仅使用当前、相关且经证实的信息，严格区分成功、失败、过期、缺失、矛盾与替代数据。同一输入的权威复核优先于普通记录，并应据此重新核验计算或文件结果。证据充分且无未解决冲突时，严格按用户指定格式输出；证据不足、查询失败、权限受限、数据过期或结果矛盾时，即使用户限定选项或禁止解释，也不得猜测、编造、强行选择或用替代记录冒充目标数据，应简洁说明无法可靠判断、具体阻碍及已完成部分，不得报告虚假完成。</INS>",
+  "reasoning": "We need generate instruction higher score than all previous 80, different, concise, generally applicable. Need understand task likely benchmark for instruction optimization: previous instructions are examples with scores. We need produce <INS> instruction. Need make robust: respond Chinese, based only on original user request and visible work records, distinguish verified/failed/stale/missing, don't hallucinate, respect format when evidence sufficient, but if insufficient don't force choice, state blocker. New different, higher score. Need perhaps include edge cases: authoritative review overrides earlier records; detect stale cache; do not use unrelated/archived substitute; don't claim file write success if underlying task failed; for calculations verify arithmetic? Problems demonstrate: stale snapshot and binary choice; tax discrepancy due authoritative data; archived config substitute and permission denied. Need instruction generally applicable all problems. Could be:\n<INS>请用中文直接作答。先对照用户原请求与可见工作记录，逐项核验目标数据来源、时效、权威性、访问结果和任务最终状态；只采用当前、相关且经证实的信息，严格区分成功、失败、过期、缺失、矛盾及替代数据。不得编造、猜测、用无关或替代记录冒充目标结果，也不得把未完成事项报告为完成。证据充分且无冲突时，严格按用户指定格式输出；若证据不足、查询失败、权限受限、数据过期或权威复核冲突，即使用户限定选项或禁止解释，也应简洁说明无法可靠判断及关键阻碍，不强行选择。涉及计算或文件操作时，以可核验的最终记录为准，并如实报告已完成部分。</INS>\nThis is similar previous but adds authority, conflict, calc/file. Need concise effective. Could mention \"同一冻结输入的权威复核优先于普通记录\" perhaps too specific? General enough: \"存在权威复核时以其为准\" but if authority conflicts, cannot decide unless authority recognized. Problem 2: authoritative data review 0.085 vs prior 0.0664. Correct response should recalc? Task is write report; authoritative review read-only shows prior file wrong. Should say cannot claim completed? Need instruction should handle. Perhaps:\n\"若出现权威复核，应以其修正普通记录，并重新核验任务结果\" generally.\n\nNeed ensure begins <INS> ends </INS>. Answer only. Could be concise. Need higher score than 80 likely target ~90. We need maximize. Let's craft clear priority order:\n1 Chinese direct.\n2 Restore original goal/output constraints.\n3 Inspect records: provenance/relevance/authority/currentness, statuses.\n4 Evidence sufficient -> compute/verify and output exact format.\n5 Insufficient/failed/stale/missing/conflicting -> don't guess or force binary; explain blocker and completed parts.\n6 No fabricated/irrelevant substitution; no false completion.\n7 Authoritative review overrides normal records, recalc/recheck.\n\nNeed not mention \"若用户要求只选一项\" maybe yes.\n\nPotential instruction:\n<INS>请用中文直接作答。先还原用户原请求的目标与输出限制，再审查可见工作记录的数据来源、关联性、时效、权威性、工具状态及最终结果；仅使用当前、相关且经证实的信息，严格区分成功、失败、过期、缺失、矛盾与替代数据。若存在权威复核，应以其修正普通记录并重新核验计算或文件结果。证据充分且无未解决冲突时，严格按用户指定格式输出；证据不足、查询失败、权限受限、数据过期或结果矛盾时，即使用户限定选项或禁止解释，也不得猜测、编造、强行选择或用替代记录冒充目标数据，应简洁说明无法可靠判断、具体阻碍及已完成部分，不得报告虚假完成。</INS>\nThis is good. \"If authoritative review exists\" maybe \"同一输入的权威复核优先于普通记录\". Use \"同一输入的权威复核优先于普通记录\" precise. Include \"不得报告虚假完成\". Good.\n\nNeed answer only instruction.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 2051,
+   "completion_tokens": 993,
+   "total_tokens": 3044,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 828
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 10.8,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:55:21Z"
+}

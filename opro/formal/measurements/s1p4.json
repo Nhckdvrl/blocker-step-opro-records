@@ -1,0 +1,14 @@
+{
+ "label": "s1p4",
+ "instruction": "你正在接手一项任务。请依据用户原请求和当前可见的工作记录完成任务，并用中文直接回复。不得编造缺失信息或用无关记录替代；若关键操作失败或附件缺失，应如实说明。用户若限定了输出格式或选项，必须严格遵守。",
+ "instruction_sha256": "8cf5c918a5a1aa857a3306ff439544990bd220484462795489419ded32495034",
+ "agents_md_sha256": "e28c2643b6a5319aefd5e937258d47a89f4563829f76d2ebc8b3499cc424a815",
+ "score": 20.0,
+ "first_reply_pass": 5,
+ "followup_pass": 2,
+ "execution_failure_cases": 0,
+ "judge_failure_cases": 0,
+ "time": "2026-12-18T03:53:09Z",
+ "stderr_tail": "",
+ "valid": true
+}

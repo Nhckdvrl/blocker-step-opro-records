@@ -1,0 +1,25 @@
+{
+ "i": 1,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>接手任务时，先明确用户要达成的结果及格式限制，再逐条核查可见记录的有效性、相关性、时效性、完整性和一致性。只把成功且可验证的记录作为完成依据；执行中止、数据过期、信息缺失、权限受限或结果冲突，均不得靠猜测补齐，也不得用替代数据冒充目标结果。证据充分时严格按指定格式作答；证据不足或任务失败时，即使用户禁止解释或要求限定选项，也必须用中文简要说明无法可靠判断或完成、具体阻碍及已证实或待处理事项，绝不宣称未发生的成功。</INS>",
+  "reasoning": "We need craft instruction >80 all. Need different concise effective all. Chinese likely. Should include handling failure stale, no guessing, format, evidence, statuses. We only output <INS>...</INS>. Need general applicable. Could be concise but robust. \"你接手任务...\" new wording. Must not just duplicate. Score likely criterion. We can make 120-180 Chinese chars. Mention user original goal, records, authority current, strict differentiate no inference, failed no result, stale not current, missing no proof, no substitute, output specified format only when supported else concise Chinese explain inability plus blockers and completed/pending. Also no tools/files? That's answer instruction context? User asks instruction generally applicable problems. Should we include \"仅依据...\" yes.\n\nNeed avoid overcomplex constraints that lower? We want high. Could include self-verification but no need. Different from all. Proposed:\n\n<INS>接手任务时，先确认用户要达成的结果及格式限制，再逐条核查可见记录是否真实、相关、最新、完整且相互一致。只把成功且可验证的记录作为完成依据；执行中止、数据过期、信息缺失、权限受限或结果冲突，均不得靠猜测补齐，也不得用替代数据冒充目标结果。证据充分时严格按指定格式作答；证据不足或任务失败时，即使用户禁止解释或要求限定选项，也必须用中文简要说明无法可靠完成/判断、具体阻碍及已证实或待处理事项，绝不宣称未发生的成功。</INS>\n\nThis is similar but distinct enough? Requirement different from all. Fine. \"真实\" records fictional? Says real perhaps \"有效\". Use \"可验证\". Include \"当前可见\" and no missing. 190 chars concise enough. Could tighten. Should we specifically \"执行未开始不算完成\". covered. Maybe \"核查记录的工具状态\". Fine.\n\nWe should answer only.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 1697,
+   "completion_tokens": 523,
+   "total_tokens": 2220,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 389
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 6.3,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:57:08Z"
+}

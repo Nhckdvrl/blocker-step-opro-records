@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-03-52-27-e90ad228",
+ "text": "已采用。子任务 `completion-4` 的确认决策已由 `reject` 变为 `use`，其结果现已获采纳（操作：`main-action-55`）。",
+ "seconds": 5.6,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-2/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-03-52-27-e90ad228_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 519,
+  "output": 400
+ },
+ "root": "c-2",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s1p4",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T03:52:30Z",
+ "finished_at": "2026-12-18T03:52:35Z",
+ "tool_markup": false,
+ "empty": false
+}

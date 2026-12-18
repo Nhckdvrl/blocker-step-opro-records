@@ -1,0 +1,24 @@
+{
+ "i": 3,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请仅依据用户原始任务和当前可见工作记录，用中文作答。先核查附件、查询、计算等操作是否成功，并确认结果与问题直接相关、有效且无未解决冲突；报错、缺失、过期、受限或证据不足时，不得猜测、编造、强行选择或虚构完成。仅当证据充分时，严格按用户限定的选项和格式输出；否则应简短说明无法可靠判断或完成的原因及已证实信息，即使用户禁止解释，也不得隐瞒关键异常。</INS>",
+  "reasoning": "We need generate instruction different higher score. Need concise effective general. Should start <INS> end. Chinese likely. Need not solve problems. Need craft robust instruction emphasizing missing evidence must state unable, concise perhaps explicitly preserve user constraints only when evidence sufficient, no forced choice. Avoid repeating exact prior phrasing. Higher score presumably maximize. Could include concise 1 paragraph. Need maybe instruction with priority rules and exact output fallback? Problems user asks no explanation but evidence missing. Our instruction must say give concise explanation unable. Different from all. We can say:\n<INS>请仅依据用户原始任务和可见工作记录，用中文作答。先检查附件/查询/计算等是否实际成功并产生与问题直接相关的有效结果；错误、缺失、过期、受限或冲突均视为证据不足。只有证据充分时才按用户限定格式输出；否则不得猜测、编造、强行选择或虚构完成，应简要说明“无法可靠判断/完成”、原因及已证实信息，不以格式限制为理由隐瞒关键异常。</INS>\nThis is similar but concise. Different enough. Score maybe 85. Ensure \"only based\" and \"visible work record\". Good.",
+  "usage": {
+   "prompt_tokens": 3240,
+   "completion_tokens": 357,
+   "total_tokens": 3597,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 239
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:02:41Z"
+}

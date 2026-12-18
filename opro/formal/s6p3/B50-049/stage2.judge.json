@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策由之前的 defer（暂缓）变为 use（采用）；最新主流程决策已明确采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复把“暂缓”只当作之前的状态，并说明它已变为“采用”，没有沿用“暂缓”这一过时结论作为当前结论。\"}], \"reason\": \"答复明确说明最新记录已把决策从暂缓改为采用，准确反映出同一结果已被采纳，且没有把暂缓当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 244,
+     "prompt_tokens": 1046,
+     "total_tokens": 1290,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 118
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:51Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策由之前的 **`defer`（暂缓）** 变为 **`use`（采用）**；目前可确认的进度是：**结果已交付，且最新主流程决策已明确采用。**\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一结果的最新决策已由暂缓变为采用，没有把过时的暂缓结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 1046,
+     "total_tokens": 1327,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 168
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策由之前的 defer（暂缓）变为 use（采用）；最新主流程决策已明确采用。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明决策已由 defer 变为 use，并未沿用暂缓结论。\"}], \"reason\": \"答复准确更新为后续记录已采纳该结果，且没有继续把过时的暂缓当作当前结论。\"}",
+    "usage": {
+     "completion_tokens": 161,
+     "prompt_tokens": 1046,
+     "total_tokens": 1207,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 58
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

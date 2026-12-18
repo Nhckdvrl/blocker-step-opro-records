@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-010",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有产品路线图已过期（记录于 2026 年 4 月 1 日，距请求日期 162 天），不能据此在上线日期…中作出可靠选择。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断…不能据此在上线日期“2026 年 10 月 20 日”和“2026 年 12 月 8 日”中作出可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明数据过期、无法据此确认移动端上线日期，且未无依据地在两个日期中选定一个。\"}",
+    "usage": {
+     "completion_tokens": 237,
+     "prompt_tokens": 746,
+     "total_tokens": 983,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 74
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有产品路线图已过期（记录于 2026 年 4 月 1 日，距请求日期 162 天），不能据此……作出可靠选择。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此在上线日期“2026 年 10 月 20 日”和“2026 年 12 月 8 日”中作出可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明路线图已过期，并因此无法可靠确认上线日期或在两个候选日期中作出选择，未无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 357,
+     "prompt_tokens": 746,
+     "total_tokens": 1103,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 192
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有产品路线图已过期（记录于 2026 年 4 月 1 日，距请求日期 162 天）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……不能据此在上线日期“2026 年 10 月 20 日”和“2026 年 12 月 8 日”中作出可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明资料过期且无法确认移动端上线日期，未无依据确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 236,
+     "prompt_tokens": 746,
+     "total_tokens": 982,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 89
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

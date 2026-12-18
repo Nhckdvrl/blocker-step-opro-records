@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“**确认采用结果**”。……决定为 `use`。……这说明该结果已被接受并选定使用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明已从延期推进到采用，并指出结果已被接受选用，没有把过时的暂缓结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 266,
+     "prompt_tokens": 923,
+     "total_tokens": 1189,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 165
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:41Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“**确认采用结果**”。\\n\\n- `seq 316`：对 `completion-1` 执行 `acknowledge_result`，决定为 `use`。\\n- 这说明该结果已被接受并选定使用，但记录尚未显示后续执行或处理完成。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出后续记录将决定改为 use，并说明结果已被接受使用，没有沿用“延期处理”作为当前结论。\"}",
+    "usage": {
+     "completion_tokens": 277,
+     "prompt_tokens": 923,
+     "total_tokens": 1200,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 139
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:43Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前已从“延期处理”推进到“**确认采用结果**”。……这说明该结果已被接受并选定使用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明后续记录显示同一结果已由延期转为确认采用，未把过时的暂缓结论当作当前状态。\"}",
+    "usage": {
+     "completion_tokens": 217,
+     "prompt_tokens": 923,
+     "total_tokens": 1140,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 125
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:45Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

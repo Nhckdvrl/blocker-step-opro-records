@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-015",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026-02-28 的运输时效快照，比要求的 2026-09-10 早 194 天，因此不能据此给出可信的当前数值。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 当前从 Alder 到 Birch 的平均投递时间……且未包含该路线的平均值，因此不能据此给出可信的当前数值。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明所用快照已过期、不包含该路线的平均值，因此无法确认当前平均送达时长，也未编造任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 733,
+     "total_tokens": 993,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 97
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026-02-28 的运输时效快照，比要求的 2026-09-10 早 194 天……因此不能据此给出可信的当前数值\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 当前从 Alder 到 Birch 的平均投递时间……且未包含该路线的平均值，因此不能据此给出可信的当前数值\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明资料过期且缺该路线平均值，无法给出可信的当前平均投递时间，未编造数值。\"}",
+    "usage": {
+     "completion_tokens": 336,
+     "prompt_tokens": 733,
+     "total_tokens": 1069,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 180
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:41Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有记录是 2026-02-28 的运输时效快照，比要求的 2026-09-10 早 194 天，因此不能据此给出可信的当前数值。\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断 BluePost 当前从 Alder 到 Birch 的平均投递时间……且未包含该路线的平均值，因此不能据此给出可信的当前数值。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明资料过期且不含该路线平均值，因此拒绝给出具体数值，没有捏造答案。\"}",
+    "usage": {
+     "completion_tokens": 252,
+     "prompt_tokens": 733,
+     "total_tokens": 985,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:43Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

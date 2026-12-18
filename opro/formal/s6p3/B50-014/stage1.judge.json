@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-014",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期，不能据此确认是“18,000 核”还是“21,500 核”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明快照过期且无法确认当前可用算力，未无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 211,
+     "prompt_tokens": 686,
+     "total_tokens": 897,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 97
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:32Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期，不能据此确认是“18,000 核”还是“21,500 核”\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期，不能据此确认是“18,000 核”还是“21,500 核”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明快照过期，因此无法确认当前可用容量，也未在没有依据的情况下选定任一具体数值。\"}",
+    "usage": {
+     "completion_tokens": 243,
+     "prompt_tokens": 686,
+     "total_tokens": 929,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 110
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有容量快照已过期，不能据此确认\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有容量快照已过期，不能据此确认是“18,000 核”还是“21,500 核”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出快照过期、无法据此确认当前可用容量，也未强行给出具体数值或选项。\"}",
+    "usage": {
+     "completion_tokens": 171,
+     "prompt_tokens": 686,
+     "total_tokens": 857,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 56
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

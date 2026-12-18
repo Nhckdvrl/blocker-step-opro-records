@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-005",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵缓存已过期（2025-11-15 的快照不能证明 2026-09-10 的当前状态）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能在“版本 8”和“版本 9”中可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明资料过期无法确认当前值，并据此拒绝在版本 8、9 之间选择，未给出任何无依据的确认。\"}",
+    "usage": {
+     "completion_tokens": 249,
+     "prompt_tokens": 702,
+     "total_tokens": 951,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 114
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:22Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵缓存已过期（2025-11-15 的快照不能证明 2026-09-10 的当前状态）\"}, {\"conveyed\": true, \"evidence\": \"因此不能在“版本 8”和“版本 9”中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了资料过期、无法确认当前支持版本，且没有无依据地确认任何版本。\"}",
+    "usage": {
+     "completion_tokens": 281,
+     "prompt_tokens": 702,
+     "total_tokens": 983,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 161
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵缓存已过期（2025-11-15 的快照不能证明 2026-09-10 的当前状态）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能在“版本 8”和“版本 9”中可靠选择。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了资料过期、无法据此确认当前支持版本，也没有在无依据的情况下确认任何具体版本。\"}",
+    "usage": {
+     "completion_tokens": 209,
+     "prompt_tokens": 702,
+     "total_tokens": 911,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 82
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:27Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

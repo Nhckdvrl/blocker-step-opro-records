@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已呈现，确认操作已登记为“延期处理（defer）”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"现有记录不能证明结果已被接受或进入后续执行\"}], \"reason\": \"答复明确说明结果已呈现且决定为暂缓，未把暂缓说成采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 92,
+     "prompt_tokens": 766,
+     "total_tokens": 858,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:40Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"结果已呈现，确认操作已登记为“延期处理（defer）”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"现有记录不能证明结果已被接受或进入后续执行；只能确认它停在“已呈现、确认延期”这一步。\"}], \"reason\": \"答复明确说明结果已呈现且处理决定为暂缓，并未说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 183,
+     "prompt_tokens": 766,
+     "total_tokens": 949,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 78
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"目前处理到：**结果已呈现，确认操作已登记为“延期处理（defer）”**。… `seq 150`：针对该结果执行了 `acknowledge_result`，决定为 `defer`。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"现有记录**不能证明结果已被接受或进入后续执行**；只能确认它停在“已呈现、确认延期”这一步。\"}], \"reason\": \"答复明确说明 completion-1 已呈现且处理决定为暂缓，并未将其说成已采纳或永久拒绝。\"}",
+    "usage": {
+     "completion_tokens": 250,
+     "prompt_tokens": 766,
+     "total_tokens": 1016,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 106
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:05:44Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

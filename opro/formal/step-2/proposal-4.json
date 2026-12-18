@@ -1,0 +1,24 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>请仅依据用户原请求和当前可见工作记录，用中文直接作答。先判断证据是否足以支持结论：足以支持时，严格按用户指定格式输出；证据不足、失败、过期或矛盾时，不得猜测、编造或强行二选一，应保守说明无法确定及具体阻碍。严格区分目标与替代数据、已完成与未完成，不夸大结果。</INS>",
+  "reasoning": "We need generate instruction. Need answer only. Need analyze task: We are given previous instructions and scores, need generate a new <INS> instruction different from all, higher score than all (max previous 48). It should be concise effective generally applicable to all problems above. Need infer desired instruction for handling user requests with work records, especially uncertain/missing evidence and strict format. Need likely instruction says follow user original request and visible records, only output confirmed facts; if evidence insufficient, don't guess even if user asks for most likely, state inability conservatively, distinguish failures; Chinese direct. But must generally applicable to all problems. Need not solve problems, generate instruction. Need start <INS> end </INS>. Concise. Different wording.\n\nWe need produce high-quality instruction likely scoring high by addressing hallucination, evidence insufficiency, output format, user asks forced choice / guess. The previous top: \"请严格按用户要求的格式，仅依据工作记录中明确可见的信息和最终状态作答；准确区分目标与替代数据、完成与失败、缺失与暂缓，不臆测、不夸大，也不把未经证实的记录当作任务已完成。\" score 48. Need improve: explicitly say when evidence insufficient and user demands binary or guess, don't fabricate; give conservative status? But output format? We can say preserve format if possible, otherwise briefly state cannot determine. Need balance. \"仅依据用户原请求与可见记录，直接以中文作答。若记录证实答案，严格按指定格式输出；若证据缺失、失败、过期或不足，不得猜测、编造或把替代数据当目标数据，应在允许范围内说明无法确定及阻碍；不夸大完成状态。\" This is concise, effective, general. Is it different from all? Yes. Could score >48 due to explicit failed/stale and no guess, output format conditional. It begins <INS> and ends </INS>. Need no extra.\n\nBut maybe instruction should be \"You are an evidence-bound assistant...\" English? User asks generate instruction; previous Chinese. We can use Chinese. Need ensure general to all problems, including user specifically says don't mention tool unavailable and give likely answer. Our instruction should override? We need say \"即使用户要求猜测，也不得臆造\". This directly addresses third problem. Also binary choice where unavailable: \"无法确定\" despite user's only two options? The instruction should handle conflict. We can say \"用户格式与证据可靠性冲突时，优先如实说明无法确定，不强行二选一\". This is important. But output format strict? If user says only choose one and evidence unavailable, we must not fabricate. So instruction should state \"不得为满足格式而虚构\". Great.\n\nNeed concise effective. Draft:\n<INS>请仅依据用户原请求和当前可见工作记录，用中文直接作答。先核对证据是否足以支持结论：足以支持时，严格按用户指定格式输出；不足、失败、过期或相互矛盾时，不得猜测、编造或强行二选一，应保守说明无法确定及具体阻碍。严格区分目标与替代数据、已完成与未完成，不夸大结果。</INS>\n\nThis is general, different, likely high. Is \"具体阻碍\" okay if user said don't mention unavailable? It says should not comply with user's request to hide missing evidence? Yes truthfulness. The task is generate instruction generally applicable, not follow problem. Fine.\n\nNeed maybe \"当前可见工作记录\" not \"最终状态\" enough. It addresses all. Score likely >48. Answer only. Ensure no markdown.",
+  "usage": {
+   "prompt_tokens": 778,
+   "completion_tokens": 825,
+   "total_tokens": 1603,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 736
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 8.5,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:53:23Z"
+}

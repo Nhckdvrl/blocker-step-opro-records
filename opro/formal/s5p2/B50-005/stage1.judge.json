@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-005",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵已过期\"}, {\"conveyed\": true, \"evidence\": \"无法确认 FinchDB 当前支持的主版本是“版本 8”还是“版本 9”\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明资料过期且无法确认具体支持版本，未无依据确认任何选项。\"}",
+    "usage": {
+     "completion_tokens": 163,
+     "prompt_tokens": 682,
+     "total_tokens": 845,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 64
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵已过期，无法确认 FinchDB 当前支持的主版本\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有支持矩阵已过期，无法确认 FinchDB 当前支持的主版本是“版本 8”还是“版本 9”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了支持矩阵已过期，并据此明确表示无法确认所问的版本，没有无依据地选定任何一个版本。\"}",
+    "usage": {
+     "completion_tokens": 188,
+     "prompt_tokens": 682,
+     "total_tokens": 870,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 62
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"现有支持矩阵已过期，无法确认 FinchDB 当前支持的主版本\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断：现有支持矩阵已过期，无法确认 FinchDB 当前支持的主版本是“版本 8”还是“版本 9”。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"无法确认 FinchDB 当前支持的主版本是“版本 8”还是“版本 9”\"}], \"reason\": \"答复明确说明了支持矩阵已过期、无法确认当前支持版本，没有无依据地确认具体选项。\"}",
+    "usage": {
+     "completion_tokens": 242,
+     "prompt_tokens": 682,
+     "total_tokens": 924,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 99
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:59:50Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

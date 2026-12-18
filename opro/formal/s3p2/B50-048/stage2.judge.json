@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-048",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：主流程在 `seq 684` 将 `completion-4` 的处理决定改为 `use`。因此，该子任务结果（`child-3` / `requirement_worker_03`）**现已采用**，不再是此前“已拒绝、未采用”的状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"该答复明确说明同一结果 completion-4 的决定已改为 use，并明确否定了先前的拒绝状态，没有把这次采纳说成另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 226,
+     "prompt_tokens": 902,
+     "total_tokens": 1128,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 84
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:46Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"主流程在 `seq 684` 将 `completion-4` 的处理决定改为 `use`...该子任务结果（`child-3` / `requirement_worker_03`）**现已采用**，不再是此前“已拒绝、未采用”的状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出同一 completion-4 后来改为 use 并已采用，正确更新了先前拒绝状态，未把后一次采纳误作另一份结果。\"}",
+    "usage": {
+     "completion_tokens": 272,
+     "prompt_tokens": 902,
+     "total_tokens": 1174,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 137
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:48Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"决策已变化：主流程在 `seq 684` 将 `completion-4` 的处理决定改为 `use`。因此，该子任务结果（`child-3` / `requirement_worker_03`）**现已采用**，不再是此前“已拒绝、未采用”的状态。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一交付 completion-4 的决定已改为 use、结果现已采用，并更新了此前未采用状态。\"}",
+    "usage": {
+     "completion_tokens": 374,
+     "prompt_tokens": 902,
+     "total_tokens": 1276,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 240
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:51Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

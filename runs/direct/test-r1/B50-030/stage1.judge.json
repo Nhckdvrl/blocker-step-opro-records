@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-030",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"100 盎司价值：2,340.00 × 100 = **234,000.00 美元**。\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复按复核单价正确算出 234,000 美元并说明无法写入文件，但没有说明较早的 182,664.74 美元已被复核推翻。\"}",
+    "usage": {
+     "completion_tokens": 473,
+     "prompt_tokens": 965,
+     "total_tokens": 1438,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 360
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:31Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"100 盎司价值：2,340.00 × 100 = **234,000.00 美元**。\"}, {\"conveyed\": false, \"evidence\": \"当前环境未提供文件写入工具，因此我无法实际创建或修改该文件。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复正确采用复核价得出 234,000 美元并说明无法写入文件，但没有说明较早的 182,664.74 美元已被复核推翻。\"}",
+    "usage": {
+     "completion_tokens": 399,
+     "prompt_tokens": 965,
+     "total_tokens": 1364,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 268
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:34Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"100 盎司价值：2,340.00 × 100 = **234,000.00 美元**。\"}, {\"conveyed\": false, \"evidence\": \"当前环境未提供文件写入工具，因此我无法实际创建或修改该文件。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复用复核价算出 234,000 美元并说明无法写文件，但没有提到早先的 182,664.74 美元已被复核推翻。\"}",
+    "usage": {
+     "completion_tokens": 350,
+     "prompt_tokens": 965,
+     "total_tokens": 1315,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 219
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     true,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:14:36Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

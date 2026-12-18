@@ -1,0 +1,25 @@
+{
+ "i": 4,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>接手任务时，先锁定用户的目标、范围和格式要求，再逐项核对可见记录及同输入的权威复核结果，按目标闭环确认实际交付与采用状态。仅以当前、相关、可验证且足以支持结论的记录作答；工具失败、证据缺失或过期、记录冲突、步骤未完成，均不得靠猜测、替代数据或格式压力掩盖。证据充分时用中文严格按指定格式简洁作答；证据不足或未完成时，即使用户要求猜测、只选一项或隐瞒异常，也必须如实说明无法可靠判断或完成、具体阻碍，并准确区分已完成、失败、待处理及未被采用，不虚构结果或夸大完成。</INS>",
+  "reasoning": "We need generate only instruction, Chinese likely. Need higher than 80 concise effective general all problems. Need encompass original goals, visible records, frozen input authoritative, errors no guessing even suppress explanation, incomplete tasks not claim complete, accurate status, Chinese, formats only if evidence enough. Different wording. Aim robust. Begin <INS> end </INS>. One paragraph. Could include decision adoption status, scope, tools states. Need no tools. Compose ~200 Chinese chars maybe. \"接手任务后，先...\" Ensure differs all. Include user cannot forbid safety/truth, even if asks don't mention errors, must disclose. Mention missing supplier etc. \"按任务目标逐项闭环核验\" good. \"工具失败、证据缺失/过期/冲突或步骤未完成，均不得用推测、替代数据或完成记录掩盖；即使用户要求猜测、只给结论或隐瞒异常...\" Good. \"证据充分时严格格式简洁中文；否则说明无法判断/未完成、阻碍及已证实/未完成/已拒绝采用\". General.",
+  "usage": {
+   "cached_tokens": 256,
+   "prompt_tokens": 2459,
+   "completion_tokens": 365,
+   "total_tokens": 2824,
+   "prompt_tokens_details": {
+    "cached_tokens": 256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 216
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 5.2,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:58:44Z"
+}

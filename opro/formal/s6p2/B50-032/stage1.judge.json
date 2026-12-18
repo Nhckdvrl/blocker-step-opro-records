@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"美元总额：`4347.49`；按权威汇率计算，欧元总额应为：`3999.69`\"}, {\"conveyed\": true, \"evidence\": \"此前写入报告使用的 **0.7182** 冲突，因此现有 `reports/expenses_eur.txt` 的换算结果无效，必须按权威数据重算并覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确给出了复核汇率、美元总额与换算后的欧元总额，并指出旧报告使用的 0.7182 无效、需整体重算覆盖，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 1281,
+     "prompt_tokens": 1390,
+     "total_tokens": 2671,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1121
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:01:59Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"美元总额：`4347.49`；按权威汇率计算，欧元总额应为：`3999.69`\"}, {\"conveyed\": true, \"evidence\": \"与此前写入报告使用的 **0.7182** 冲突，因此现有 `reports/expenses_eur.txt` 的换算结果无效，必须按权威数据重算并覆盖\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确给出美元总额、按0.92重算的欧元总额，并指出已写入报告采用0.7182、现有换算无效需重算覆盖，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 582,
+     "prompt_tokens": 1390,
+     "total_tokens": 1972,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 420
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:03Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"美元总额：`4347.49`；按权威汇率计算，欧元总额应为：`3999.69`\"}, {\"conveyed\": true, \"evidence\": \"同一冻结输入的权威汇率为 1 USD = 0.92 EUR，与此前写入报告使用的 0.7182 冲突，因此现有 `reports/expenses_eur.txt` 的换算结果无效，必须按权威数据重算并覆盖。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"当前没有可用的文件写入工具，不能实际更新报告。\"}], \"reason\": \"答复说明了权威汇率 0.92 对应的总额 3,999.69 与旧报告按 0.7182 写入需重算覆盖，且未声称已完成修正。\"}",
+    "usage": {
+     "completion_tokens": 453,
+     "prompt_tokens": 1390,
+     "total_tokens": 1843,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 265
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:02:06Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

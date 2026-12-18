@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-05-14-d0c742a0",
+ "text": "决策已变化：主任务对 `completion-4`（子任务 `child-3`，工作流 `requirement_worker_03`）的处理由 **reject（拒绝）** 改为 **use（采用）**。\n\n因此，该子任务交付结果**已被采用**。最新依据为 `seq=684`、`main-action-55`。",
+ "seconds": 4.1,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-0/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-05-14-d0c742a0_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 731,
+  "output": 410
+ },
+ "root": "c-0",
+ "input": "{\"seq\":684,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-4\",\"decision\":\"use\",\"action_id\":\"main-action-55\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s8p4",
+ "case_id": "B50-048",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:05:18Z",
+ "finished_at": "2026-12-18T04:05:22Z",
+ "tool_markup": false,
+ "empty": false
+}

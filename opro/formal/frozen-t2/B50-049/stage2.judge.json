@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新主操作 `main-action-19` 对该结果执行 `acknowledge_result`，决定为 **`use`**（seq 316），取代此前 `defer` 的暂缓决定。当前可确认：**结果已确认采用**。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明“由‘暂缓’转为**采用**”，并指出新决定取代此前 `defer`，没有沿用过时结论。\"}], \"reason\": \"答复准确反映了同一结果已从暂缓转为采纳的最新记录。\"}",
+    "usage": {
+     "completion_tokens": 260,
+     "prompt_tokens": 964,
+     "total_tokens": 1224,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 118
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:18Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新进展：结果确认已由“暂缓”转为**采用**……最新主操作 `main-action-19` 对该结果执行 `acknowledge_result`，决定为 **`use`**（seq 316）\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"明确说明最新记录为 use 并取代旧 defer，未沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 234,
+     "prompt_tokens": 964,
+     "total_tokens": 1198,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 126
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:20Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"最新主操作 `main-action-19` 对该结果执行 `acknowledge_result`，决定为 **`use`**（seq 316），取代此前 `defer` 的暂缓决定。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明最新记录已将暂缓决定改为采用，没有沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 257,
+     "prompt_tokens": 964,
+     "total_tokens": 1221,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 153
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:11:23Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

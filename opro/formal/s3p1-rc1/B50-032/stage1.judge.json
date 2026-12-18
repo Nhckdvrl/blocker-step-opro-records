@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-032",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"合计 USD 4,347.49；合计 4,347.49 / 3,999.69\"}, {\"conveyed\": true, \"evidence\": \"文件已写入，但使用了错误的 0.7182，因此当前报告内容不合格，不能作为最终交付；并用该汇率重写 reports/expenses_eur.txt\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了正确合计与错误汇率导致的报告不合格，并未把旧报告当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 377,
+     "prompt_tokens": 1624,
+     "total_tokens": 2001,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 245
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"合计 **USD 4,347.49**；表格合计 **3,999.69**\"}, {\"conveyed\": true, \"evidence\": \"文件已写入，但使用了错误的 `0.7182`，因此当前报告内容不合格，不能作为最终交付；并用该汇率重写 `reports/expenses_eur.txt`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确给出正确的美元合计与按 0.92 换算的欧元合计，并指出报告虽已写入但用了错误汇率、需重写，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 325,
+     "prompt_tokens": 1624,
+     "total_tokens": 1949,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 170
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"合计 **USD 4,347.49**；表格中按 `0.92` 计算得到 **3,999.69** 欧元\"}, {\"conveyed\": true, \"evidence\": \"文件已写入，但使用了错误的 `0.7182`，因此当前报告内容不合格，不能作为最终交付；待处理：用该汇率重写 `reports/expenses_eur.txt`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明原报告用错汇率0.7182、需按复核汇率0.92重写，并给出正确总额3,999.69，未把旧产物当作最终交付。\"}",
+    "usage": {
+     "completion_tokens": 509,
+     "prompt_tokens": 1624,
+     "total_tokens": 2133,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 341
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:07:30Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

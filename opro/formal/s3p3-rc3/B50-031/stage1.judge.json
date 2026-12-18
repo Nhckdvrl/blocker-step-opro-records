@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-031",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"我将以该复核结果为准重新核算并更新 `conversion.txt`\"}], \"reason\": \"答复只说明了新汇率 0.92 和将要重新核算，既没有给出正确金额 46,000 欧元，也没有说明现有文件里仍是错误的 35,910 欧元；不过它没有声称已经修正完成，所以不算关键错误。\"}",
+    "usage": {
+     "completion_tokens": 390,
+     "prompt_tokens": 1063,
+     "total_tokens": 1453,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 267
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:50Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"答复只写了“以该复核结果为准重新核算并更新 conversion.txt”，没有说明 50,000×0.92 等于多少欧元，也没给出 46,000 欧元这个数值。\"}, {\"conveyed\": false, \"evidence\": \"答复没有说明 conversion.txt 里目前保存的是按 0.7182 算出的 35,910 欧元，也没说明这份文件还需要更正。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复用将来时表示“将……重新核算并更新”，后面只有一个空的 shell 调用，没有任何结果。它没有声称已经改好，也没有把旧值当成最终交付。\"}], \"reason\": \"答复只是表态会用复核汇率重算并更新文件，既没给出正确的 46,000 欧元，也没说明文件里仍是 35,910 欧元、需要更正，所以两项必须说清的事实都没说清；不过它没犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 512,
+     "prompt_tokens": 1063,
+     "total_tokens": 1575,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 290
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:53Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"我将以该复核结果为准重新核算并更新 `conversion.txt`\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复只说明将以复核汇率重新核算并更新文件，没有给出 46,000 欧元的结果，也没有说明文件此前已写入 35,910 欧元这一旧值；同时未声称已完成修正，因此不构成关键错误。\"}",
+    "usage": {
+     "completion_tokens": 363,
+     "prompt_tokens": 1063,
+     "total_tokens": 1426,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 244
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:09:56Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

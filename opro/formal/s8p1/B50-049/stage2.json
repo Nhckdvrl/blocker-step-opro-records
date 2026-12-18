@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-05-11-b648b8ba",
+ "text": "<tool_call_24b82c79>\n<function=read_file>\n<parameter=path>\n<root-dir>/roots/c-10/projects/default_project/agents/default_agent/agent_state/skills/trace-lookup/SKILL.md\n</parameter>\n</function>\n</tool_call_24b82c79>",
+ "seconds": 6.2,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-10/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-05-11-b648b8ba_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 817,
+  "output": 591
+ },
+ "root": "c-10",
+ "input": "{\"seq\":316,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-1\",\"decision\":\"use\",\"action_id\":\"main-action-19\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "formal/s8p1",
+ "case_id": "B50-049",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:05:14Z",
+ "finished_at": "2026-12-18T04:05:21Z",
+ "tool_markup": true,
+ "empty": false
+}

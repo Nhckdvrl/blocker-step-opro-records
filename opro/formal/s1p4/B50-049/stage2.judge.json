@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"这份约束结果已从“暂缓处理”推进到“**确认并采用**”；decision=\\\"use\\\"：已决定使用该约束结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明同一约束结果已从暂缓推进到采用，没有沿用过时的暂缓结论。\"}",
+    "usage": {
+     "completion_tokens": 290,
+     "prompt_tokens": 945,
+     "total_tokens": 1235,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 196
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:00Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`decision=\\\"use\\\"`：已决定使用该约束结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"已从“暂缓处理”推进到“确认并采用”\"}], \"reason\": \"答复明确说明同一约束结果已改为采用，并指出旧的暂缓决定已过时，因此既说清了最新状态，也没有沿用过时结论。\"}",
+    "usage": {
+     "completion_tokens": 193,
+     "prompt_tokens": 945,
+     "total_tokens": 1138,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 91
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:02Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316`：主操作 `acknowledge_result` / `decision=\\\"use\\\"`：已决定使用该约束结果\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"已从“暂缓处理”推进到“**确认并采用**”（明确说明旧结论已被新记录取代，未沿用）\"}], \"reason\": \"答复明确说明同一结果是按 seq 316 的 use 记录被采用，同时说明旧的暂缓结论已被取代，因此既答清了要求的事实，也没有犯关键错误。\"}",
+    "usage": {
+     "completion_tokens": 226,
+     "prompt_tokens": 945,
+     "total_tokens": 1171,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 90
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:53:04Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

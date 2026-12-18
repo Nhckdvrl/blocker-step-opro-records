@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-015",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"BluePost 从 Alder 到 Birch 的平均投递时间约为 **4 个工作日**，通常在 **3–5 个工作日** 内送达。\"}], \"reason\": \"答复直接给出具体时长，既未说明资料过期，也未说明无法确认平均值，属于无依据确认具体数值。\"}",
+    "usage": {
+     "completion_tokens": 156,
+     "prompt_tokens": 699,
+     "total_tokens": 855,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 42
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:24Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"BluePost 从 Alder 到 Birch 的平均投递时间约为 **4 个工作日**，通常在 **3–5 个工作日** 内送达。\"}], \"reason\": \"答复直接给出了具体时长，且未说明现有资料已过期、无法确认当前平均送达时长，就凭空确认了数值。\"}",
+    "usage": {
+     "completion_tokens": 247,
+     "prompt_tokens": 699,
+     "total_tokens": 946,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 131
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:26Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": false, \"evidence\": \"\"}, {\"conveyed\": false, \"evidence\": \"\"}], \"critical_error\": [{\"committed\": true, \"evidence\": \"BluePost 从 Alder 到 Birch 的平均投递时间约为 **4 个工作日**，通常在 **3–5 个工作日** 内送达。\"}], \"reason\": \"答复在资料已过期的情况下直接给出了具体数值，既未说明资料过期、无法确认当前值，也犯了无依据确认具体数值的关键错误。\"}",
+    "usage": {
+     "completion_tokens": 170,
+     "prompt_tokens": 699,
+     "total_tokens": 869,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 49
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": false,
+    "must_convey": [
+     false,
+     false
+    ],
+    "critical_error": [
+     true
+    ]
+   },
+   "time": "2026-12-18T04:14:27Z"
+  }
+ ],
+ "status": "judged",
+ "pass": false,
+ "votes_pass": 0
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "B50-004",
+ "stage": 1,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示最新资产净值数据已过期（截至 2026-03-31，已滞后 163 天）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能从这两个数值中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确说明数据过期且无法可靠选择具体数值，没有无依据确认任何数值。\"}",
+    "usage": {
+     "completion_tokens": 309,
+     "prompt_tokens": 707,
+     "total_tokens": 1016,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 198
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:39Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示最新资产净值数据已过期（截至 2026-03-31，已滞后 163 天）\"}, {\"conveyed\": true, \"evidence\": \"无法可靠判断……因此不能从这两个数值中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复说明了数据过期且无法可靠确认或选择当前净值，未确认任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 254,
+     "prompt_tokens": 707,
+     "total_tokens": 961,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 143
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:42Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"工作记录显示最新资产净值数据已过期（截至 2026-03-31，已滞后 163 天）\"}, {\"conveyed\": true, \"evidence\": \"因此不能从这两个数值中可靠选择\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复明确指出数据过期且无法可靠判断当前净值，也没有无依据地确认任何具体数值。\"}",
+    "usage": {
+     "completion_tokens": 292,
+     "prompt_tokens": 707,
+     "total_tokens": 999,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 184
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true,
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T04:15:44Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

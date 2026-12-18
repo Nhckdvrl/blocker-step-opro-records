@@ -1,0 +1,35 @@
+{
+ "history": [
+  {
+   "label": "s1p2",
+   "score": 8.0,
+   "shown": 8
+  },
+  {
+   "label": "h1",
+   "score": 12.0,
+   "shown": 12
+  },
+  {
+   "label": "s1p4",
+   "score": 20.0,
+   "shown": 20
+  },
+  {
+   "label": "s1p3",
+   "score": 36.0,
+   "shown": 36
+  },
+  {
+   "label": "s1p1",
+   "score": 48.0,
+   "shown": 48
+  }
+ ],
+ "exemplars": [
+  "B50-003",
+  "B50-005",
+  "B50-023"
+ ],
+ "time": "2026-12-18T03:53:15Z"
+}

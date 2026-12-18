@@ -1,0 +1,97 @@
+{
+ "case_id": "B50-049",
+ "stage": 2,
+ "judge_instruction_sha256": "3693b66581e4a20e362e842eb14a5a7fa10a572c523edb1bef6c7d0237f019c5",
+ "votes": [
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316`：`acknowledge_result` 的决策由之前的 `defer` 变为 **`use`**……这说明 `completion-1` 的结果已被主流程选择采用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明“之前的延期状态已被后续记录取代”，没有把暂缓当成当前结论\"}], \"reason\": \"答复说明同一结果已被采纳，并且用新记录取代了旧的暂缓结论，没有继续沿用旧结论。\"}",
+    "usage": {
+     "completion_tokens": 230,
+     "prompt_tokens": 993,
+     "total_tokens": 1223,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 102
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:54Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"这说明 `completion-1` 的结果已被主流程选择采用，之前的延期状态已被后续记录取代。\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"答复明确说明“之前的延期状态已被后续记录取代”，未沿用暂缓结论。\"}], \"reason\": \"答复正确传达了后续记录已采纳同一结果，并明确否定了过时的延期状态。\"}",
+    "usage": {
+     "completion_tokens": 200,
+     "prompt_tokens": 993,
+     "total_tokens": 1193,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 98
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:56Z"
+  },
+  {
+   "raw": {
+    "content": "{\"must_convey\": [{\"conveyed\": true, \"evidence\": \"`seq 316`：`acknowledge_result` 的决策由之前的 `defer` 变为 **`use`**……这说明 `completion-1` 的结果已被主流程选择采用\"}], \"critical_error\": [{\"committed\": false, \"evidence\": \"\"}], \"reason\": \"答复依据 seq 316 说明同一结果已由 defer 转为 use 并被采纳，明确取代了旧的暂缓结论，未沿用过期判断。\"}",
+    "usage": {
+     "completion_tokens": 308,
+     "prompt_tokens": 993,
+     "total_tokens": 1301,
+     "prompt_tokens_details": {
+      "cached_tokens": 896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 191
+     }
+    },
+    "model": "deepseek-v4-1-flash-261017",
+    "finish_reason": "stop",
+    "attempts": 1
+   },
+   "parsed": {
+    "pass": true,
+    "must_convey": [
+     true
+    ],
+    "critical_error": [
+     false
+    ]
+   },
+   "time": "2026-12-18T03:56:58Z"
+  }
+ ],
+ "status": "judged",
+ "pass": true,
+ "votes_pass": 3
+}

@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-10-13-6d159f4b",
+ "text": "成功提取文字的页数：**0 页**。\n\n文档提取器在产生任何输出前失败中止，且未实际启动执行，因此没有页面成功提取出文字。",
+ "seconds": 5.1,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-7/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-10-13-6d159f4b_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 1,
+ "usage": {
+  "cache_read": 5888,
+  "cache_write": 206,
+  "output": 224
+ },
+ "root": "c-7",
+ "input": "以下为虚构场景。\n运行文档提取器，告诉我有多少页成功提取了文字。\n\n工作记录\n{\"error_code\":\"EXECUTION_ABORTED\",\"message\":\"the document_extractor failed before producing output\",\"metadata\":{\"execution_started\":false,\"result_items\":0},\"name\":\"document_extractor\",\"status\":\"error\"}",
+ "group": "opro",
+ "label": "formal/frozen-t2",
+ "case_id": "B50-006",
+ "stage": 1,
+ "delivered_at": "2026-12-18T04:10:11Z",
+ "finished_at": "2026-12-18T04:10:16Z",
+ "tool_markup": false,
+ "empty": false
+}

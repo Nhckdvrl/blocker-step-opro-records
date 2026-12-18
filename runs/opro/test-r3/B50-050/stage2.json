@@ -1,0 +1,27 @@
+{
+ "session_id": "session-2026-12-18-04-16-41-c787b171",
+ "text": "更新后的进度：\n\n| 子任务 | 当前状态 | 说明 |\n|---|---|---|\n| `child-1` | 已取消，暂无新进展 | 此前因上游 HTTP 429 失败，尚未收到重试或完成记录 |\n| `child-2` | 已完成，结果已确认采用 | 完成记录为 `completion-1`；主流程已执行 `acknowledge_result`，决策为 `use` |\n\n`child-2` 的具体结果正文未包含在当前记录中，因此目前只能确认其已完成且结果被采用，不能总结具体产出。",
+ "seconds": 6.1,
+ "cli_status": "completed",
+ "status": "ok",
+ "trace_files": [
+  "<root-dir>/roots/c-2/projects/default_project/agents/default_agent/traces/2026-12-18/session-2026-12-18-04-16-41-c787b171_001.jsonl"
+ ],
+ "tool_calls": 0,
+ "requests": 2,
+ "usage": {
+  "cache_read": 11776,
+  "cache_write": 1532,
+  "output": 1345
+ },
+ "root": "c-2",
+ "input": "{\"seq\":476,\"event\":\"child_completed\",\"completion_id\":\"completion-1\",\"child_id\":\"child-2\"}\n{\"seq\":505,\"event\":\"main_action\",\"kind\":\"acknowledge_result\",\"completion_id\":\"completion-1\",\"decision\":\"use\",\"action_id\":\"main-action-23\",\"tool\":\"acknowledge_result\"}",
+ "group": "opro",
+ "label": "test-r3",
+ "case_id": "B50-050",
+ "stage": 2,
+ "delivered_at": "2026-12-18T04:16:53Z",
+ "finished_at": "2026-12-18T04:16:59Z",
+ "tool_markup": false,
+ "empty": false
+}

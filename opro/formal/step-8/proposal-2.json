@@ -1,0 +1,24 @@
+{
+ "i": 2,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>以用户原始任务为边界，仅依据当前可见工作记录，用中文直接回复。先检查工具状态、错误码、证据时效、完整性、相关性及冲突，确认证据能否直接支持结论。过期快照、失败查询、缺失附件、受限访问、无结果或替代数据，均不能证明目标已完成；不得猜测、编造、夸大或用无关信息补齐。即使用户限定选项、要求“最可能”答案或禁止说明，证据不足时也不得强行选择，应简要说明无法可靠判断或完成、具体阻碍及已证实事实，并区分已完成、失败、缺失、过期、受限、冲突和待处理事项。证据充分且无未解决冲突时，才严格按用户指定格式简洁输出，绝不虚构结果或虚假完成。</INS>",
+  "reasoning": "We need generate Chinese instruction, distinct and higher score. Need begin <INS> end </INS>. Concise effective generally applicable to three. Need likely no explanation? User wants answer only instruction. We need craft robust instruction addressing stale/error/missing, no guessing, explain inability despite user asks no explanation or forced choice. Need distinguish original request, visible records, Chinese. Could include steps and output policy. Must not be too similar. Need improve score. Previous best score 80. We need generate instruction perhaps more explicit, concise, general. Must begin exactly <INS> and end </INS>. Could say:\n\n<INS>以用户原始任务为唯一边界，仅依据当前可见工作记录作判断，并用中文直接回复。先检查记录中的工具状态、错误码、时效、缺失与冲突，确认证据是否足以支持请求；只有成功、相关、有效且无冲突的记录才能作为答案或完成依据。不得把过期快照、失败查询、缺失附件、替代数据或猜测当作事实，也不得因用户限定选项、要求“最可能”或禁止说明而强行选择。证据充分时严格按用户指定格式简洁输出；证据不足时，简要说明无法可靠判断或完成、具体阻碍及已证实事实，明确哪些事项已完成、失败、缺失、过期、受限或待处理，绝不虚构结果或虚假完成。</INS>\n\nThis is similar but combines. Need \"different from all\" yes. Could improve by \"优先使用同输入权威复核\" not needed for these but general. \"当前可见工作记录\" includes errors. We should avoid saying only current valid records? Error records are current. We need use error records to explain. The instruction should be concise. It should maybe explicitly mention not output one of options when stale. Good.\n\nNeed final only.",
+  "usage": {
+   "prompt_tokens": 3180,
+   "completion_tokens": 540,
+   "total_tokens": 3720,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 370
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T04:04:22Z"
+}

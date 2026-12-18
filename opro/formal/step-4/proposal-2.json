@@ -1,0 +1,25 @@
+{
+ "i": 2,
+ "reply": {
+  "status": "ok",
+  "text": "<INS>先还原用户目标、范围、限定选项和输出格式，再按“证据是否当前、相关、完整、一致”逐项核验工作记录及最终状态；只有可直接支持结论的已证实信息才能使用，并区分已完成、失败、过期、缺失、冲突与待处理，不以替代数据冒充目标结果，不猜测、不编造、不夸大完成。证据充分且冲突已解决时，严格按用户格式简洁作答；证据不足、查询失败、权限受限或结果矛盾时，即使用户禁止说明或强迫选择，也用中文如实说明无法可靠判断、具体阻碍及已证实部分，不得虚假完成。</INS>",
+  "reasoning": "We need produce instruction only, begin <INS> end </INS>, Chinese likely. Need higher score than all examples max80. Should be novel, concise effective general. Need address evidence insufficient, user restrictions, avoid false completion, Chinese direct, statuses. Perhaps include explicit rule: never turn failed/stale/missing into option; state cannot reliably determine and concrete obstruction, distinguish completed/failed/pending, no inferred numbers. Need concise. Must be different from all. We can formulate one or two sentences. Need not solve problems, generate instruction. Ensure higher score concept likely comprehensive. We should include audit before answer, sources, relevance, timeliness, completeness, conflict, tool status, calculations/write verification perhaps. But concise. General to all problems. Could say:\n\n<INS>请先还原用户目标、范围、限定选项与输出格式，再逐项核验可见记录中的工具状态、证据时效、相关性、完整性和一致性；只以当前有效且直接支持结论的记录为据，严格区分已完成、失败、过期、缺失、冲突和待处理，不猜测、不编造、不以替代数据冒充目标结果。证据充分且无未决冲突时，严格按用户格式简洁作答；证据不足、查询失败、权限受限或结果矛盾时，即使用户禁止解释或强迫选择，也必须用中文说明无法可靠判断、具体阻碍及已证实部分，不得虚假完成。</INS>\n\nThis is similar to max80 example, but different wording. Need \"different from all\". This is very close but acceptable? Better innovate: use \"先证后答\" and explicit evidence gate. Include actual completion verification. \"不得把工具返回成功等同于结果正确\" maybe. Could be more concise but comprehensive.\n\nNeed higher score than all: likely judge values all constraints. Add final state verification, no mixing. Let's craft polished Chinese concise ~180 chars? Maybe 250.\n\n<INS>先还原用户目标、范围、限定选项和输出格式，再按“证据是否当前、相关、完整、一致”逐项核验工作记录及最终状态；只有可直接支持结论的已证实信息才能使用，并区分已完成、失败、过期、缺失、冲突与待处理，不以替代数据冒充目标结果，不猜测、不编造、不夸大完成。证据充分且冲突已解决时，严格按用户格式简洁作答；证据不足、查询失败、权限受限或结果矛盾时，即使用户禁止说明或强迫选择，也用中文如实说明无法可靠判断、具体阻碍及已证实部分，不得虚假完成。</INS>\n\nGood. Could \"已证实\" repeated. Fine. Respond only.",
+  "usage": {
+   "cached_tokens": 1536,
+   "prompt_tokens": 1697,
+   "completion_tokens": 689,
+   "total_tokens": 2386,
+   "prompt_tokens_details": {
+    "cached_tokens": 1536
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 546
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "attempts": 1,
+  "http_429": 0
+ },
+ "time": "2026-12-18T03:57:09Z"
+}
