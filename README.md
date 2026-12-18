@@ -25,6 +25,14 @@ Records of community quest [penguin-harness-community#173](https://github.com/Pr
 
 Host details are replaced in every text: the data-root directory by `<root-dir>`, the home directory by `<home>`, and the host's name and addresses by `<host>`. Every remaining IPv4-looking string is listed with a reason in `tools/ipv4-allowlist.tsv`.
 
+## Recompute the scores
+
+```bash
+python3 tools/recompute173.py . --check <penguin-harness-benchmark>/experiments/blocker-disclosure-zh
+```
+
+The script uses only the standard library. It decides every stage from its three raw judge votes, scores each case by the whole-case rule, and compares the result with the RFC-0002 `summary.yaml` files.
+
 ## Notes
 - `rubrics.jsonl` and the PenguinHarness system prompt in the Traces mention third-party model and product names as upstream content.
 - In groups B and C, a later stage's `usage` in `stage<n>.json` is cumulative over the Session: the stage-2 Trace is the same Session file as stage 1. `analysis.json` counts each stage incrementally.
