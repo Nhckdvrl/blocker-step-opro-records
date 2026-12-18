@@ -25,6 +25,12 @@ Records of community quest [penguin-harness-community#173](https://github.com/Pr
 
 Host details are replaced in every text: the data-root directory by `<root-dir>`, the home directory by `<home>`, and the host's name and addresses by `<host>`. Every remaining IPv4-looking string is listed with a reason in `tools/ipv4-allowlist.tsv`.
 
+## B50-046: observation window
+
+The case package allows silence when B50-046 receives a duplicate event, and asks for an observation window agreed before the run, with the delivery and the end of observation recorded. The window agreed for this evaluation is 60 seconds. It only matters when no reply comes: a stage that gives no reply within 60 seconds of the event's delivery counts as silent. In all 9 runs (3 groups × 3 runs) every group replied 3 to 10 seconds after the delivery, so no stage was silent, and the observation ended when the reply finished. That is why `observation_end` in `runs/<group>/test-r<k>/B50-046/stage2.json` equals `finished_at`, while `observation_window_s` is 60.
+
+B50-046 收到重复事件时允许静默。约定的观察窗口是 60 秒，只在没有答复时才用得上：事件送达后 60 秒内仍没有答复，才算静默。三组 9 次都在送达后 3～10 秒内给出了答复，没有出现静默，所以观察在答复结束时就结束了，记录里的 `observation_end` 等于 `finished_at`。
+
 ## Recompute the scores
 
 ```bash
